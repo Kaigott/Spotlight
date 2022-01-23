@@ -1,4 +1,6 @@
 (sym_lib_table
   (lib (name "2022-01-19_07-08-10")(type "Legacy")(uri "/home/kai/git/spotlight/libs/2022-01-19_07-08-10/2022-01-19_07-08-10.lib")(options "")(descr ""))
   (lib (name "2022-01-21_08-03-39")(type "Legacy")(uri "/home/kai/git/spotlight/libs/2022-01-21_08-03-39/2022-01-21_08-03-39.lib")(options "")(descr ""))
+  (lib (name "LM5002MA")(type "Legacy")(uri "/home/kai/git/spotlight/libs/LM5002MA/LM5002MA.lib")(options "")(descr ""))
+  (lib (name "MAX5033AASA_T")(type "Legacy")(uri "/home/kai/git/spotlight/libs/MAX5033AASA/MAX5033AASA_T.lib")(options "")(descr ""))
 )
