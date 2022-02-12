@@ -1,0 +1,6 @@
+(fp_lib_table
+  (lib (name "MAX5033AASA")(type "KiCad")(uri "/home/kai/git/spotlight/libs/MAX5033AASA")(options "")(descr ""))
+  (lib (name "LM5002MA")(type "KiCad")(uri "/home/kai/git/spotlight/libs/LM5002MA")(options "")(descr ""))
+  (lib (name "footprints")(type "KiCad")(uri "/home/kai/git/spotlight/libs/2022-01-21_08-03-39/footprints.pretty")(options "")(descr ""))
+  (lib (name "footprints-DRIVER")(type "KiCad")(uri "/home/kai/git/spotlight/libs/2022-01-19_07-08-10/footprints.pretty")(options "")(descr ""))
+)
