@@ -3,4 +3,5 @@
   (lib (name "LM5002MA")(type "KiCad")(uri "/home/kai/git/spotlight/libs/LM5002MA")(options "")(descr ""))
   (lib (name "footprints")(type "KiCad")(uri "/home/kai/git/spotlight/libs/2022-01-21_08-03-39/footprints.pretty")(options "")(descr ""))
   (lib (name "footprints-DRIVER")(type "KiCad")(uri "/home/kai/git/spotlight/libs/2022-01-19_07-08-10/footprints.pretty")(options "")(descr ""))
+  (lib (name "EAST1616")(type "KiCad")(uri "/home/kai/git/spotlight/libs/EAST1616")(options "")(descr ""))
 )
