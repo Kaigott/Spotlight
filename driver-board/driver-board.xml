@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/kai/git/spotlight/driver-board/driver-board.kicad_sch</source>
-    <date>Sat 12 Feb 2022 01:26:23 PM PST</date>
+    <date>Wed 16 Feb 2022 01:13:39 PM PST</date>
     <tool>Eeschema (6.0.1)</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -197,6 +197,7 @@
     </comp>
     <comp ref="D3">
       <value>LED_RGBA</value>
+      <footprint>EAST1616:LED_EAST1616RGBA3</footprint>
       <libsource lib="Device" part="LED_RGBA" description="RGB LED, red/green/blue/anode"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
@@ -214,7 +215,7 @@
     </comp>
     <comp ref="J1">
       <value>Screw_Terminal_01x02</value>
-      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <footprint>Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal</footprint>
       <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
@@ -348,7 +349,7 @@
       <tstamps>5de3e408-23cf-4ba5-81ce-34cee05eb723</tstamps>
     </comp>
     <comp ref="R9">
-      <value>400m</value>
+      <value>150m</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
@@ -438,7 +439,7 @@
       <tstamps>7b14fea4-fa40-4e15-8c7f-a09772a30582</tstamps>
     </comp>
     <comp ref="R19">
-      <value>120k</value>
+      <value>20k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
@@ -447,7 +448,7 @@
       <tstamps>0367769f-d077-46f1-bd7a-2e3a5081dcd4</tstamps>
     </comp>
     <comp ref="R20">
-      <value>10k</value>
+      <value>1k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
@@ -580,6 +581,78 @@
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>61552163-4761-4a1c-b2d6-fa35886f0193</tstamps>
+    </comp>
+    <comp ref="TP12">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c64f8292-22aa-481b-9a56-fbf019fed7da</tstamps>
+    </comp>
+    <comp ref="TP13">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d05848d9-b703-4f33-927a-33e1dbd422f2</tstamps>
+    </comp>
+    <comp ref="TP14">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8aadb536-0912-41b6-8947-16dafe2b9123</tstamps>
+    </comp>
+    <comp ref="TP15">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04006a3b-e45e-4755-ba59-2e53d81dc15e</tstamps>
+    </comp>
+    <comp ref="TP16">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d31f923-8ff9-4802-bca6-01f86c6c40e8</tstamps>
+    </comp>
+    <comp ref="TP17">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc2a1509-ad5f-416f-96c7-14370948709b</tstamps>
+    </comp>
+    <comp ref="TP18">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c081b96e-0b0f-4ef0-bf28-677d9edbaf46</tstamps>
+    </comp>
+    <comp ref="TP19">
+      <value>TestPoint_Small</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64481622-026a-4d73-b295-d39fefb14e90</tstamps>
     </comp>
     <comp ref="U1">
       <value>MPQ24833-BGN-AEC1</value>
@@ -949,6 +1022,7 @@
       <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
       <node ref="L4" pin="2" pinfunction="2" pintype="passive"/>
       <node ref="RV1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP19" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="4" pinfunction="VDD/VDDA" pintype="power_in"/>
       <node ref="U4" pin="4" pinfunction="FB" pintype="input"/>
     </net>
@@ -956,9 +1030,11 @@
       <node ref="C12" pin="1" pintype="passive"/>
       <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
       <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="TP12" pin="1" pinfunction="1" pintype="passive"/>
     </net>
     <net code="3" name="/BUZZ">
       <node ref="BZ1" pin="1" pinfunction="-" pintype="passive"/>
+      <node ref="TP17" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="12" pinfunction="PA5" pintype="bidirectional"/>
     </net>
     <net code="4" name="/LED-">
@@ -974,18 +1050,22 @@
     </net>
     <net code="6" name="/LEDB">
       <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="TP15" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="10" pinfunction="PA3" pintype="bidirectional"/>
     </net>
     <net code="7" name="/LEDG">
       <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="TP14" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="9" pinfunction="PA2" pintype="bidirectional"/>
     </net>
     <net code="8" name="/LEDR">
       <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="TP13" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="8" pinfunction="PA1" pintype="bidirectional"/>
     </net>
     <net code="9" name="/POT">
       <node ref="RV1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="TP16" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="11" pinfunction="PA4" pintype="bidirectional"/>
     </net>
     <net code="10" name="/SWCLK">
@@ -997,6 +1077,7 @@
     <net code="12" name="/VS">
       <node ref="R19" pin="2" pintype="passive"/>
       <node ref="R20" pin="1" pintype="passive"/>
+      <node ref="TP18" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="7" pinfunction="PA0" pintype="bidirectional"/>
     </net>
     <net code="13" name="GND">
@@ -1012,7 +1093,7 @@
       <node ref="C7" pin="2" pintype="passive"/>
       <node ref="C9" pin="1" pintype="passive"/>
       <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
-      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
       <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
       <node ref="J3" pin="4" pinfunction="Pin_4" pintype="passive"/>
       <node ref="L2" pin="2" pinfunction="2" pintype="passive"/>
@@ -1181,7 +1262,7 @@
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
       <node ref="C5" pin="1" pintype="passive"/>
-      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
       <node ref="L1" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="R19" pin="1" pintype="passive"/>
       <node ref="R2" pin="1" pintype="passive"/>

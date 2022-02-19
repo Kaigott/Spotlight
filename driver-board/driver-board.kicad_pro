@@ -55,7 +55,17 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        "silk_overlap|137604761|129726190|98ebec09-9bd9-48ab-a517-b8d220a08157|56dd17d9-bc13-4420-ab6a-108dbe197efb",
+        "silk_overlap|139533333|138478571|9215ff53-7a11-48bc-a1d5-54066cef4fa8|5000f751-91d9-48da-89ab-c7b598e18f8e",
+        "silk_overlap|141847619|124926190|7d7aa774-072f-44a6-b599-05c671fce22d|3af298b3-51d8-457d-b4d2-6866d70091b7",
+        "silk_overlap|142138095|139326190|42888177-a914-4733-a604-d5397966e2d6|49f8ff43-a7a2-4dd4-8cb3-0fd0c052a9c8",
+        "silk_overlap|144080952|136426190|051119e3-6901-4aef-9044-6683b3d16224|ede295bb-3f94-4cf8-aba0-e54054d61f07",
+        "silk_overlap|144493158|124965126|609fb760-a4a8-48f1-9148-3cb5d0ef3345|7a4db53f-264c-4513-adf9-7dc22e686ece",
+        "silk_overlap|148185714|137126190|fcb6471b-fc8e-48ea-9e69-0237a8063839|672b91d7-ea6d-4bd6-b852-808387ac1a20",
+        "silk_overlap|149580952|130430952|a85593bd-8247-4258-996a-f26de604329a|691de1d2-7a3e-4431-b1ba-57dcf7645f20",
+        "silk_overlap|149957142|125378571|028f6ff8-a15a-452c-b354-d832e2efd818|b39b1cec-61b8-4a0f-a5af-5d8a540f85a7"
+      ],
       "meta": {
         "version": 2
       },
