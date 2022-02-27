@@ -1,0 +1,101 @@
+Info: Processing symbol 'R18:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'TP1:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'SW1:Button_Switch_SMD:SW_SPST_TL3305A'.
+Info: Processing symbol 'RV1:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical'.
+Info: Processing symbol 'R25:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R24:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R23:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R22:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R21:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R20:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R19:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'TP2:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'BZ1:Buzzer_Beeper:Buzzer_Murata_PKMCS0909E'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R12:Diode_SMD:D_1206_3216Metric'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R10:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R9:Diode_SMD:D_1206_3216Metric'.
+Info: Processing symbol 'TP14:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'U4:MAX5033AASA:SOIC127P600X175-8N'.
+Info: Processing symbol 'U3:footprints:STM32G030F6P6'.
+Info: Processing symbol 'U2:LM5002MA:SOIC127P599X175-8N'.
+Info: Processing symbol 'U1:footprints-DRIVER:MPQ24833-BGN-AEC1'.
+Info: Processing symbol 'TP19:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP18:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP17:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP16:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP15:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'R17:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'TP13:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP12:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP11:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP10:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP9:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP8:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP6:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP4:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'TP3:TestPoint:TestPoint_Pad_D1.5mm'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'D1:Diode_SMD:D_SMC'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C17:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C16:Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C14:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C13:Capacitor_SMD:CP_Elec_10x10.5'.
+Info: Processing symbol 'C12:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_0402_1005Metric'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C3:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'C1:Capacitor_SMD:C_1210_3225Metric'.
+Info: Processing symbol 'L1:Inductor_SMD:L_Taiyo-Yuden_NR-60xx'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'L4:Inductor_SMD:L_Bourns_SRR1260'.
+Info: Processing symbol 'L3:Inductor_SMD:L_Taiyo-Yuden_NR-60xx'.
+Info: Processing symbol 'L2:Inductor_SMD:L_Wuerth_WE-PD-Typ-7345'.
+Info: Processing symbol 'J5:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'J4:Connector_Molex:Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical'.
+Info: Processing symbol 'J3:Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical'.
+Info: Processing symbol 'D2:Diode_SMD:D_SOD-323F'.
+Info: Processing symbol 'D3:EAST1616:LED_EAST1616RGBA3'.
+Info: Processing symbol 'D4:Diode_SMD:D_SOD-323F'.
+Info: Processing symbol 'J1:Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal'.
+Info: Processing symbol 'J2:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Change 17 reference designator to TP17.
+Change 2 reference designator to TP2.
+Change 10 reference designator to TP10.
+Change 3 reference designator to TP3.
+Change 11 reference designator to TP11.
+Change 3V3 reference designator to TP19.
+Add TP4 (footprint 'TestPoint:TestPoint_Pad_D1.5mm').
+Change 18 reference designator to TP18.
+Change 9 reference designator to TP9.
+Change 13 reference designator to TP13.
+Change 6 reference designator to TP6.
+Change 16 reference designator to TP16.
+Change 12V reference designator to TP12.
+Change 15 reference designator to TP15.
+Change 8 reference designator to TP8.
+Change 14 reference designator to TP14.
+Change 1 reference designator to TP1.
+
+
+Info: Total warnings: 0, errors: 0.
