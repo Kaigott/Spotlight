@@ -3371,24 +3371,6 @@
     (pin "2" (uuid 0cc09c27-69e6-404f-89bc-d5119e6767eb))
   )
 
-  (symbol (lib_id "Connector:TestPoint_Small") (at 161.29 132.08 180) (unit 1)
-    (in_bom yes) (on_board yes)
-    (uuid 4f80d87d-aa01-41c3-bb90-72a04e459656)
-    (property "Reference" "TP2" (id 0) (at 156.845 132.08 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Value" "TestPoint_Small" (id 1) (at 139.7 132.08 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (id 2) (at 156.21 132.08 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (id 3) (at 156.21 132.08 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid ee19e7f6-d4a8-4b1a-8e44-5c81af511265))
-  )
-
   (symbol (lib_id "power:+3V3") (at 181.61 78.105 0) (unit 1)
     (in_bom yes) (on_board yes) (fields_autoplaced)
     (uuid 5189b0c1-4ed9-4af7-b5c9-41ebfe5d0bac)
@@ -3842,24 +3824,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (pin "1" (uuid ade5f453-ebc0-4d06-9990-8cff33354354))
-  )
-
-  (symbol (lib_id "Connector:TestPoint_Small") (at 161.29 129.54 0) (unit 1)
-    (in_bom yes) (on_board yes)
-    (uuid 8046c83c-c61c-41c3-b287-d5a54cd328b5)
-    (property "Reference" "TP1" (id 0) (at 160.02 129.54 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Value" "TestPoint_Small" (id 1) (at 154.94 129.54 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (id 2) (at 166.37 129.54 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (id 3) (at 166.37 129.54 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid c101d2fd-97dc-491f-b1b2-d6cd5f1d876a))
   )
 
   (symbol (lib_id "power:GND") (at 95.885 69.215 0) (unit 1)
@@ -4970,24 +4934,6 @@
     (pin "2" (uuid 7d4fa2e1-0459-4d71-9c55-a3ab1b236f02))
   )
 
-  (symbol (lib_id "Connector:TestPoint_Small") (at 265.43 114.3 180) (unit 1)
-    (in_bom yes) (on_board yes)
-    (uuid fdf1462c-06f7-4a5a-8aaf-cc7b8625f1e0)
-    (property "Reference" "TP6" (id 0) (at 266.7 114.3 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Value" "TestPoint_Small" (id 1) (at 271.78 114.3 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm" (id 2) (at 260.35 114.3 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (id 3) (at 260.35 114.3 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid ca4ade4b-071e-4766-bfd1-eee3b7fe162d))
-  )
-
   (sheet_instances
     (path "/" (page "1"))
   )
@@ -5305,12 +5251,6 @@
     (path "/79bfc858-48bb-446f-be1f-54f080518924"
       (reference "SW1") (unit 1) (value "SW_Push") (footprint "Button_Switch_SMD:SW_SPST_TL3305A")
     )
-    (path "/8046c83c-c61c-41c3-b287-d5a54cd328b5"
-      (reference "TP1") (unit 1) (value "TestPoint_Small") (footprint "TestPoint:TestPoint_Pad_D1.5mm")
-    )
-    (path "/4f80d87d-aa01-41c3-bb90-72a04e459656"
-      (reference "TP2") (unit 1) (value "TestPoint_Small") (footprint "TestPoint:TestPoint_Pad_D1.5mm")
-    )
     (path "/580feaa7-fe8d-43c9-a01d-bd8574a12e44"
       (reference "TP3") (unit 1) (value "TestPoint_Small") (footprint "TestPoint:TestPoint_Pad_D1.5mm")
     )
@@ -5319,9 +5259,6 @@
     )
     (path "/f47e9bad-28a8-4fe2-92ea-df64cab8f8c4"
       (reference "TP5") (unit 1) (value "TestPoint_Small") (footprint "TestPoint:TestPoint_Pad_D1.5mm")
-    )
-    (path "/fdf1462c-06f7-4a5a-8aaf-cc7b8625f1e0"
-      (reference "TP6") (unit 1) (value "TestPoint_Small") (footprint "TestPoint:TestPoint_Pad_D1.5mm")
     )
     (path "/9489114c-ebbb-4478-8ad5-656a00027e0e"
       (reference "TP7") (unit 1) (value "TestPoint_Small") (footprint "TestPoint:TestPoint_Pad_D1.5mm")
