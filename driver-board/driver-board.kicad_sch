@@ -3157,7 +3157,7 @@
     (property "Value" "150m" (id 1) (at 116.078 167.6016 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
-    (property "Footprint" "Diode_SMD:D_1206_3216Metric" (id 2) (at 116.078 165.735 90)
+    (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (id 2) (at 116.078 165.735 90)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 114.3 165.735 0)
@@ -4298,7 +4298,7 @@
     (property "Value" "0" (id 1) (at 125.603 167.6016 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
-    (property "Footprint" "Diode_SMD:D_1206_3216Metric" (id 2) (at 125.603 165.735 90)
+    (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (id 2) (at 125.603 165.735 90)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 123.825 165.735 0)
@@ -5249,7 +5249,7 @@
       (reference "R8") (unit 1) (value "1k") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/326e1c69-d6f3-4a30-b2de-e95613a6c202"
-      (reference "R9") (unit 1) (value "150m") (footprint "Diode_SMD:D_1206_3216Metric")
+      (reference "R9") (unit 1) (value "150m") (footprint "Resistor_SMD:R_1206_3216Metric")
     )
     (path "/51a8668c-5f65-464d-94eb-dca3aaf2cb20"
       (reference "R10") (unit 1) (value "10k") (footprint "Resistor_SMD:R_0603_1608Metric")
@@ -5258,7 +5258,7 @@
       (reference "R11") (unit 1) (value "220k") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/ac162e9c-a10d-4c7b-a040-3dd4c80c0ba3"
-      (reference "R12") (unit 1) (value "0") (footprint "Diode_SMD:D_1206_3216Metric")
+      (reference "R12") (unit 1) (value "0") (footprint "Resistor_SMD:R_1206_3216Metric")
     )
     (path "/cc5ea5d5-ebad-4149-a400-484b7f55ba97"
       (reference "R13") (unit 1) (value "11.5k") (footprint "Resistor_SMD:R_0603_1608Metric")
