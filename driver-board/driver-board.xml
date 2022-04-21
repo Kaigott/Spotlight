@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/kai/git/spotlight/driver-board/driver-board.kicad_sch</source>
-    <date>Sun 27 Feb 2022 08:49:38 PM PST</date>
+    <date>Wed 20 Apr 2022 07:40:52 PM PDT</date>
     <tool>Eeschema (6.0.1)</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -34,33 +34,6 @@
       <tstamps>e309c781-0853-4635-a8c2-aae57f84cee7</tstamps>
     </comp>
     <comp ref="C1">
-      <value>2.2uF</value>
-      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>dec59a80-be3a-45c6-ad2a-52679683f20e</tstamps>
-    </comp>
-    <comp ref="C2">
-      <value>2.2uF</value>
-      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>1d03ca5a-d770-47e9-b154-8d4841762162</tstamps>
-    </comp>
-    <comp ref="C3">
-      <value>NC</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>23dd5e3e-efc8-41a1-a108-2edb9d400ba2</tstamps>
-    </comp>
-    <comp ref="C4">
       <value>4.7uF</value>
       <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
@@ -69,7 +42,52 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>14b2f308-607d-4f4d-974d-5925cd320dba</tstamps>
     </comp>
+    <comp ref="C2">
+      <value>0.33uF</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c7048bb-4870-4084-9561-a98cdf841e77</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>0.01uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb72ac5b-40e4-4b6e-9292-b51406eaa9fc</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>1uF</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77edca39-667b-4552-9d60-83e2e0f95b92</tstamps>
+    </comp>
     <comp ref="C5">
+      <value>2.2nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dec59a80-be3a-45c6-ad2a-52679683f20e</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>4.7uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a12ecbe-ed5b-4222-bb6a-d986179378da</tstamps>
+    </comp>
+    <comp ref="C7">
       <value>4.7uF</value>
       <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
@@ -78,24 +96,6 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>107756ce-1fdf-4a31-9ca4-515449adc618</tstamps>
     </comp>
-    <comp ref="C6">
-      <value>0.1uF</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>eb72ac5b-40e4-4b6e-9292-b51406eaa9fc</tstamps>
-    </comp>
-    <comp ref="C7">
-      <value>1uF</value>
-      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>8a1675e5-fe5c-4d88-8e3a-3855f2026a65</tstamps>
-    </comp>
     <comp ref="C8">
       <value>4.7uF</value>
       <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
@@ -103,7 +103,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>739e0a6b-4eba-4ce9-94a8-eb259ec4a909</tstamps>
+      <tstamps>12540388-cde8-4cf2-9405-6e6f29bc86ac</tstamps>
     </comp>
     <comp ref="C9">
       <value>4.7uF</value>
@@ -112,36 +112,9 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b7ce3066-324a-4cb5-9b2d-eda9e3feb722</tstamps>
+      <tstamps>12a007ee-ceb4-49ee-9ee8-de3c5a1cd51e</tstamps>
     </comp>
     <comp ref="C10">
-      <value>0.015uF</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>85c07ff3-98ed-4e0a-95a9-52c3ca9eaf75</tstamps>
-    </comp>
-    <comp ref="C11">
-      <value>150pF</value>
-      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>67478e87-0a2e-4b74-886e-7f27b3de4176</tstamps>
-    </comp>
-    <comp ref="C12">
-      <value>22uF</value>
-      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>892d9872-5763-4ab1-a5d3-9fe349583c38</tstamps>
-    </comp>
-    <comp ref="C13">
       <value>47uF</value>
       <footprint>Capacitor_SMD:CP_Elec_10x10.5</footprint>
       <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
@@ -150,7 +123,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>c5bee1f6-ef50-46dc-b5d0-88f5fed12818</tstamps>
     </comp>
-    <comp ref="C14">
+    <comp ref="C11">
       <value>0.1uF</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
@@ -159,7 +132,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>17ec0da6-2181-48bc-a545-4c7980105b7a</tstamps>
     </comp>
-    <comp ref="C15">
+    <comp ref="C12">
       <value>0.1uF</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
@@ -168,7 +141,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>8b989d32-41a6-445e-b62f-5291b0f0026a</tstamps>
     </comp>
-    <comp ref="C16">
+    <comp ref="C13">
       <value>47uF</value>
       <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
       <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
@@ -177,16 +150,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>7f37dda3-db84-40e8-9bae-11df25d2ff05</tstamps>
     </comp>
-    <comp ref="C17">
-      <value>0.1uF</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
-      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>fd04340e-3a12-451b-bea0-7d61b430d7cb</tstamps>
-    </comp>
-    <comp ref="C18">
+    <comp ref="C14">
       <value>0.1uF</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
@@ -195,7 +159,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>aec2a2aa-218c-4a7b-a72f-88b21232ab86</tstamps>
     </comp>
-    <comp ref="C19">
+    <comp ref="C15">
       <value>4.7uF</value>
       <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
@@ -203,6 +167,15 @@
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>00805b98-73ee-44db-8676-431fb09eab4e</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd04340e-3a12-451b-bea0-7d61b430d7cb</tstamps>
     </comp>
     <comp ref="D1">
       <value>D</value>
@@ -214,15 +187,6 @@
       <tstamps>ce5b10f2-4dd7-474b-bd65-6d7361c131c4</tstamps>
     </comp>
     <comp ref="D2">
-      <value>50SQ100</value>
-      <footprint>Diode_SMD:D_SOD-323F</footprint>
-      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>604ab61c-7f98-4ccb-89d4-7650be6d8717</tstamps>
-    </comp>
-    <comp ref="D3">
       <value>LED_RGBA</value>
       <footprint>EAST1616:LED_EAST1616RGBA3</footprint>
       <libsource lib="Device" part="LED_RGBA" description="RGB LED, red/green/blue/anode"/>
@@ -231,7 +195,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>ebbeab7d-0898-4a65-b71c-8d4585228b33</tstamps>
     </comp>
-    <comp ref="D4">
+    <comp ref="D3">
       <value>50SQ100</value>
       <footprint>Diode_SMD:D_SOD-323F</footprint>
       <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
@@ -239,6 +203,15 @@
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>a04b415e-b89c-47bd-80ff-e18b5992710a</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ef6d76a-46ec-4508-b73b-670a1cca1fe5</tstamps>
     </comp>
     <comp ref="J1">
       <value>Screw_Terminal_01x02</value>
@@ -250,6 +223,15 @@
       <tstamps>791d03eb-65d6-4bee-a535-a955f394669b</tstamps>
     </comp>
     <comp ref="J2">
+      <value>Conn_01x04</value>
+      <footprint>Connector_Molex:Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5bbd721e-ab1b-4f93-bdb8-636bcb8ee55c</tstamps>
+    </comp>
+    <comp ref="J3">
       <value>Screw_Terminal_01x02</value>
       <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
       <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
@@ -258,7 +240,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>56480f3a-74b3-4f01-8c22-652aaff45308</tstamps>
     </comp>
-    <comp ref="J3">
+    <comp ref="J4">
       <value>Conn_01x04</value>
       <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
       <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
@@ -266,15 +248,6 @@
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>588d02ea-ceff-44f6-8c97-9246ea47b220</tstamps>
-    </comp>
-    <comp ref="J4">
-      <value>Conn_01x04</value>
-      <footprint>Connector_Molex:Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical</footprint>
-      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>5bbd721e-ab1b-4f93-bdb8-636bcb8ee55c</tstamps>
     </comp>
     <comp ref="J5">
       <value>Conn_01x02_Female</value>
@@ -285,158 +258,194 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>2db4c984-e331-4da7-a205-64026b45b359</tstamps>
     </comp>
-    <comp ref="L1">
-      <value>100uH</value>
-      <footprint>Inductor_SMD:L_Taiyo-Yuden_NR-60xx</footprint>
-      <libsource lib="Device" part="L" description="Inductor"/>
+    <comp ref="J6">
+      <value>Screw_Terminal_01x02</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <libsource lib="Connector" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>cab2c693-ab2e-448c-ab32-0ece91054c2c</tstamps>
+      <tstamps>7a6ca566-ae43-4884-97b1-8423326091d3</tstamps>
     </comp>
-    <comp ref="L2">
+    <comp ref="JP1">
+      <value>SolderJumper_2_Open</value>
+      <footprint>Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm</footprint>
+      <libsource lib="Jumper" part="SolderJumper_2_Open" description="Solder Jumper, 2-pole, open"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7eab8cbc-a126-49a9-80b4-6ca7cfa2bfb0</tstamps>
+    </comp>
+    <comp ref="L1">
       <value>47uH</value>
-      <footprint>Inductor_SMD:L_Wuerth_WE-PD-Typ-7345</footprint>
+      <footprint>125CDMCCDS:125CDMCCDS</footprint>
       <libsource lib="Device" part="L" description="Inductor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>21ec95bc-df9c-4616-853d-bdd4b14920a8</tstamps>
     </comp>
-    <comp ref="L3">
-      <value>100uH</value>
-      <footprint>Inductor_SMD:L_Taiyo-Yuden_NR-60xx</footprint>
-      <libsource lib="Device" part="L" description="Inductor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>d637645e-2644-4dd9-a797-095f0dccec86</tstamps>
-    </comp>
-    <comp ref="L4">
+    <comp ref="L2">
       <value>150uH</value>
-      <footprint>Inductor_SMD:L_Bourns_SRR1260</footprint>
+      <footprint>Inductor_SMD:L_Wuerth_WE-PD-Typ-LS_Handsoldering</footprint>
       <libsource lib="Device" part="L" description="Inductor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>7f07c428-65c7-4f51-80fd-01ba95ff6bb5</tstamps>
     </comp>
+    <comp ref="Q1">
+      <value>Q_NMOS_GDS</value>
+      <footprint>Package_TO_SOT_SMD:TO-252-2</footprint>
+      <libsource lib="Device" part="Q_NMOS_GDS" description="N-MOSFET transistor, gate/drain/source"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90b68565-f150-4668-9482-3b20a87dfc9f</tstamps>
+    </comp>
+    <comp ref="Q2">
+      <value>Q_PNP_BCE</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <libsource lib="Device" part="Q_PNP_BCE" description="PNP transistor, base/collector/emitter"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5e5a851-2c6b-4772-834c-e7d54ffce37c</tstamps>
+    </comp>
+    <comp ref="Q3">
+      <value>Q_NMOS_GSD</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <libsource lib="Device" part="Q_NMOS_GSD" description="N-MOSFET transistor, gate/source/drain"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9e49ef7-3b20-4324-996c-7a545b3ab8c2</tstamps>
+    </comp>
+    <comp ref="Q4">
+      <value>Q_NPN_BCE</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <libsource lib="Device" part="Q_NPN_BCE" description="NPN transistor, base/collector/emitter"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0e0ffaf-138e-497d-96d4-f8bc23379e6f</tstamps>
+    </comp>
     <comp ref="R1">
-      <value>0</value>
+      <value>1M</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4e10f4e5-e640-4cd9-8784-0d0f557a46b4</tstamps>
+      <tstamps>03a4810c-4573-45a2-bdb2-85e8c100825c</tstamps>
     </comp>
     <comp ref="R2">
-      <value>60.4k</value>
+      <value>185k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b98fe4b1-eeff-4027-85e0-a086a9cacb9d</tstamps>
+      <tstamps>acf5660a-4081-40a0-a09f-8adc13ea13be</tstamps>
     </comp>
     <comp ref="R3">
-      <value>6.04k</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>dfca6225-efe7-453d-b93a-4449e6ea1a92</tstamps>
-    </comp>
-    <comp ref="R4">
-      <value>10k</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>184ec8ca-db58-489c-8022-cbff77ed86ea</tstamps>
-    </comp>
-    <comp ref="R5">
-      <value>100</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>9e60aced-f697-44d7-a951-5c03cdc39c87</tstamps>
-    </comp>
-    <comp ref="R6">
-      <value>15.8k</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>ba10aceb-8947-43c8-bb07-dd6c83b2eff4</tstamps>
-    </comp>
-    <comp ref="R7">
-      <value>10</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>6fdc408e-40d9-401a-b4ac-d0ac6250035f</tstamps>
-    </comp>
-    <comp ref="R8">
       <value>1k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5de3e408-23cf-4ba5-81ce-34cee05eb723</tstamps>
+      <tstamps>336888cc-c125-43ec-abe3-99f94abaf9f5</tstamps>
     </comp>
-    <comp ref="R9">
-      <value>150m</value>
-      <footprint>Diode_SMD:D_1206_3216Metric</footprint>
+    <comp ref="R4">
+      <value>37.4k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>326e1c69-d6f3-4a30-b2de-e95613a6c202</tstamps>
+      <tstamps>28b4f96c-3ae5-4a6c-b9aa-6b0e59ca3e30</tstamps>
     </comp>
-    <comp ref="R10">
+    <comp ref="R5">
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>51a8668c-5f65-464d-94eb-dca3aaf2cb20</tstamps>
+      <tstamps>adc8caae-59c2-4408-9214-42b5d0803157</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ea03614-1619-4e1f-8e4a-873e61303f05</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>0.075</value>
+      <footprint>Resistor_SMD:R_2010_5025Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d6cbd70-7c51-43cf-96a6-4eabd6756cfe</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>0</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>632b2480-f079-4ce5-b2a5-6b2b2514fa68</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>0.0168</value>
+      <footprint>Resistor_SMD:R_2010_5025Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>487419b5-e309-48a4-9c87-c8cb64c96aaf</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bc87199-77a8-40e8-82cd-ad4e5ef4060e</tstamps>
     </comp>
     <comp ref="R11">
-      <value>220k</value>
+      <value>25k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ad5c983b-9945-4ae1-83f3-10750f15db08</tstamps>
+      <tstamps>321ff4ca-ea8a-45df-b293-829aa95e4e75</tstamps>
     </comp>
     <comp ref="R12">
-      <value>0</value>
-      <footprint>Diode_SMD:D_1206_3216Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>ac162e9c-a10d-4c7b-a040-3dd4c80c0ba3</tstamps>
-    </comp>
-    <comp ref="R13">
-      <value>11.5k</value>
+      <value>100</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>cc5ea5d5-ebad-4149-a400-484b7f55ba97</tstamps>
+      <tstamps>63ac745e-c124-4a3c-9396-0cb68c678100</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>84684dd0-00ad-472d-a60f-437f4b81abb9</tstamps>
     </comp>
     <comp ref="R14">
       <value>300</value>
@@ -448,42 +457,6 @@
       <tstamps>a63f4ab5-a1d0-49f0-b8de-073ff747f085</tstamps>
     </comp>
     <comp ref="R15">
-      <value>100</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>84684dd0-00ad-472d-a60f-437f4b81abb9</tstamps>
-    </comp>
-    <comp ref="R16">
-      <value>100</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>63ac745e-c124-4a3c-9396-0cb68c678100</tstamps>
-    </comp>
-    <comp ref="R17">
-      <value>11.5k</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>ec21c1ff-c4df-434e-849c-23c75b78294c</tstamps>
-    </comp>
-    <comp ref="R18">
-      <value>1.33k</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>7b14fea4-fa40-4e15-8c7f-a09772a30582</tstamps>
-    </comp>
-    <comp ref="R19">
       <value>20k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
@@ -492,7 +465,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>0367769f-d077-46f1-bd7a-2e3a5081dcd4</tstamps>
     </comp>
-    <comp ref="R20">
+    <comp ref="R16">
       <value>1k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
@@ -501,25 +474,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>e2a55948-c091-45ef-bdf4-60974f6b79e6</tstamps>
     </comp>
-    <comp ref="R21">
-      <value>1M</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>a871ecb9-b7f9-4e6e-9861-0b8e07c01681</tstamps>
-    </comp>
-    <comp ref="R22">
-      <value>384k</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>2495c9b3-3f2b-44d4-95ba-086c388d1db3</tstamps>
-    </comp>
-    <comp ref="R23">
+    <comp ref="R17">
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
@@ -528,7 +483,25 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>dd329717-34e1-4531-be03-a4c539f2f541</tstamps>
     </comp>
-    <comp ref="R24">
+    <comp ref="R18">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a871ecb9-b7f9-4e6e-9861-0b8e07c01681</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>384k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2495c9b3-3f2b-44d4-95ba-086c388d1db3</tstamps>
+    </comp>
+    <comp ref="R20">
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
@@ -537,7 +510,7 @@
       <sheetpath names="/" tstamps="/"/>
       <tstamps>38dd8667-8f32-4684-ac96-88745ccd24a9</tstamps>
     </comp>
-    <comp ref="R25">
+    <comp ref="R21">
       <value>10k</value>
       <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
       <libsource lib="Device" part="R" description="Resistor"/>
@@ -545,6 +518,33 @@
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>4476fe91-bbe6-47fb-a167-f6a72da8fd4e</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9beb782-d2f7-4761-ba99-dd398d52e876</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6bf5e8eb-0fdf-4a95-a48c-aaf666c9a265</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>R</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="driver-board.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2f544aa-e2f9-4390-a6fc-baefa2060754</tstamps>
     </comp>
     <comp ref="RV1">
       <value>R_Potentiometer</value>
@@ -571,7 +571,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8046c83c-c61c-41c3-b287-d5a54cd328b5</tstamps>
+      <tstamps>dafd9677-af65-491a-93b5-9dbe8829377b</tstamps>
     </comp>
     <comp ref="TP2">
       <value>TestPoint_Small</value>
@@ -580,7 +580,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4f80d87d-aa01-41c3-bb90-72a04e459656</tstamps>
+      <tstamps>38c7289b-0a6b-4aa8-8b32-0f54dfddee84</tstamps>
     </comp>
     <comp ref="TP3">
       <value>TestPoint_Small</value>
@@ -589,7 +589,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>580feaa7-fe8d-43c9-a01d-bd8574a12e44</tstamps>
+      <tstamps>7d31f923-8ff9-4802-bca6-01f86c6c40e8</tstamps>
     </comp>
     <comp ref="TP4">
       <value>TestPoint_Small</value>
@@ -598,7 +598,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>840ee086-71f5-4f5a-bf2a-112dc0e01075</tstamps>
+      <tstamps>d05848d9-b703-4f33-927a-33e1dbd422f2</tstamps>
     </comp>
     <comp ref="TP5">
       <value>TestPoint_Small</value>
@@ -607,7 +607,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f47e9bad-28a8-4fe2-92ea-df64cab8f8c4</tstamps>
+      <tstamps>04006a3b-e45e-4755-ba59-2e53d81dc15e</tstamps>
     </comp>
     <comp ref="TP6">
       <value>TestPoint_Small</value>
@@ -616,7 +616,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>fdf1462c-06f7-4a5a-8aaf-cc7b8625f1e0</tstamps>
+      <tstamps>c081b96e-0b0f-4ef0-bf28-677d9edbaf46</tstamps>
     </comp>
     <comp ref="TP7">
       <value>TestPoint_Small</value>
@@ -625,7 +625,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9489114c-ebbb-4478-8ad5-656a00027e0e</tstamps>
+      <tstamps>6a9c6cf9-1407-48e6-bfa8-f271899b5f1b</tstamps>
     </comp>
     <comp ref="TP8">
       <value>TestPoint_Small</value>
@@ -634,7 +634,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f3992523-44c3-41e5-b8e9-6903f1e761b6</tstamps>
+      <tstamps>7dca555c-aa64-4ff7-ba72-4737edb61dd6</tstamps>
     </comp>
     <comp ref="TP9">
       <value>TestPoint_Small</value>
@@ -643,7 +643,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6a9c6cf9-1407-48e6-bfa8-f271899b5f1b</tstamps>
+      <tstamps>f47e9bad-28a8-4fe2-92ea-df64cab8f8c4</tstamps>
     </comp>
     <comp ref="TP10">
       <value>TestPoint_Small</value>
@@ -652,7 +652,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7dca555c-aa64-4ff7-ba72-4737edb61dd6</tstamps>
+      <tstamps>64481622-026a-4d73-b295-d39fefb14e90</tstamps>
     </comp>
     <comp ref="TP11">
       <value>TestPoint_Small</value>
@@ -661,7 +661,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>61552163-4761-4a1c-b2d6-fa35886f0193</tstamps>
+      <tstamps>580feaa7-fe8d-43c9-a01d-bd8574a12e44</tstamps>
     </comp>
     <comp ref="TP12">
       <value>TestPoint_Small</value>
@@ -670,7 +670,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c64f8292-22aa-481b-9a56-fbf019fed7da</tstamps>
+      <tstamps>f3992523-44c3-41e5-b8e9-6903f1e761b6</tstamps>
     </comp>
     <comp ref="TP13">
       <value>TestPoint_Small</value>
@@ -679,7 +679,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d05848d9-b703-4f33-927a-33e1dbd422f2</tstamps>
+      <tstamps>9489114c-ebbb-4478-8ad5-656a00027e0e</tstamps>
     </comp>
     <comp ref="TP14">
       <value>TestPoint_Small</value>
@@ -688,7 +688,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8aadb536-0912-41b6-8947-16dafe2b9123</tstamps>
+      <tstamps>47bb64ed-d57a-417a-a69a-bd262b6393b7</tstamps>
     </comp>
     <comp ref="TP15">
       <value>TestPoint_Small</value>
@@ -697,7 +697,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>04006a3b-e45e-4755-ba59-2e53d81dc15e</tstamps>
+      <tstamps>f82072df-79d1-4fc3-ad21-3da4904854de</tstamps>
     </comp>
     <comp ref="TP16">
       <value>TestPoint_Small</value>
@@ -706,7 +706,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7d31f923-8ff9-4802-bca6-01f86c6c40e8</tstamps>
+      <tstamps>2c7901db-2c67-4c74-b40e-5ed76b87270b</tstamps>
     </comp>
     <comp ref="TP17">
       <value>TestPoint_Small</value>
@@ -715,7 +715,7 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>fc2a1509-ad5f-416f-96c7-14370948709b</tstamps>
+      <tstamps>61552163-4761-4a1c-b2d6-fa35886f0193</tstamps>
     </comp>
     <comp ref="TP18">
       <value>TestPoint_Small</value>
@@ -724,70 +724,26 @@
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c081b96e-0b0f-4ef0-bf28-677d9edbaf46</tstamps>
-    </comp>
-    <comp ref="TP19">
-      <value>TestPoint_Small</value>
-      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
-      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>64481622-026a-4d73-b295-d39fefb14e90</tstamps>
-    </comp>
-    <comp ref="TP20">
-      <value>TestPoint_Small</value>
-      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
-      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>47bb64ed-d57a-417a-a69a-bd262b6393b7</tstamps>
-    </comp>
-    <comp ref="TP21">
-      <value>TestPoint_Small</value>
-      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
-      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>f82072df-79d1-4fc3-ad21-3da4904854de</tstamps>
-    </comp>
-    <comp ref="TP22">
-      <value>TestPoint_Small</value>
-      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
-      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>2c7901db-2c67-4c74-b40e-5ed76b87270b</tstamps>
-    </comp>
-    <comp ref="TP23">
-      <value>TestPoint_Small</value>
-      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
-      <libsource lib="Connector" part="TestPoint_Small" description="test point"/>
-      <property name="Sheetname" value=""/>
-      <property name="Sheetfile" value="driver-board.kicad_sch"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>25f49fe5-0f81-4c00-8e20-e21db41e9cfd</tstamps>
+      <tstamps>cfd0319e-4128-4f1a-82b7-82597fc0cc81</tstamps>
     </comp>
     <comp ref="U1">
-      <value>MPQ24833-BGN-AEC1</value>
-      <footprint>footprints-DRIVER:MPQ24833-BGN-AEC1</footprint>
-      <libsource lib="2022-01-19_07-08-10" part="MPQ24833-BGN-AEC1" description=""/>
+      <value>lt3756eud-2-pbf</value>
+      <footprint>footprints-LED:lt3756eud-2-pbf</footprint>
+      <libsource lib="2022-04-20_04-42-10" part="lt3756eud-2-pbf" description=""/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8835cec0-2274-4239-8d4f-df4854cdbe54</tstamps>
+      <tstamps>3ad60494-e007-4b11-966f-be448f3a8f7a</tstamps>
     </comp>
     <comp ref="U2">
-      <value>LM5002MA</value>
-      <footprint>LM5002MA:SOIC127P599X175-8N</footprint>
-      <libsource lib="LM5002MA" part="LM5002MA" description=""/>
+      <value>L7812</value>
+      <footprint>Package_TO_SOT_SMD:TO-263-2</footprint>
+      <datasheet>http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf</datasheet>
+      <libsource lib="Regulator_Linear" part="L7812" description="Positive 1.5A 35V Linear Regulator, Fixed Output 12V, TO-220/TO-263/TO-252"/>
       <property name="Sheetname" value=""/>
       <property name="Sheetfile" value="driver-board.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4cd8d856-267e-4b4a-ae6a-5d03928ef124</tstamps>
+      <tstamps>30d28a26-9f48-4a45-888e-8981bb6e4ef0</tstamps>
     </comp>
     <comp ref="U3">
       <value>STM32G030F6P6</value>
@@ -809,29 +765,6 @@
     </comp>
   </components>
   <libparts>
-    <libpart lib="2022-01-19_07-08-10" part="MPQ24833-BGN-AEC1">
-      <footprints>
-        <fp>SOIC-8_MPQ24833-BGN-AEC1_MNP</fp>
-        <fp>SOIC-8_MPQ24833-BGN-AEC1_MNP-M</fp>
-        <fp>SOIC-8_MPQ24833-BGN-AEC1_MNP-L</fp>
-      </footprints>
-      <fields>
-        <field name="Reference">U?</field>
-        <field name="Value">MPQ24833-BGN-AEC1</field>
-        <field name="Footprint">SOIC-8_MPQ24833-BGN-AEC1_MNP</field>
-      </fields>
-      <pins>
-        <pin num="1" name="VDD" type="power_in"/>
-        <pin num="2" name="VSS" type="power_in"/>
-        <pin num="3" name="OVP" type="unspecified"/>
-        <pin num="4" name="FB" type="unspecified"/>
-        <pin num="5" name="EN/DIM" type="unspecified"/>
-        <pin num="6" name="INGND" type="power_in"/>
-        <pin num="7" name="BST" type="unspecified"/>
-        <pin num="8" name="SW" type="unspecified"/>
-        <pin num="EPAD" name="EPAD" type="unspecified"/>
-      </pins>
-    </libpart>
     <libpart lib="2022-01-21_08-03-39" part="STM32G030F6P6">
       <footprints>
         <fp>TSSOP20</fp>
@@ -864,6 +797,37 @@
         <pin num="18" name="PA13" type="bidirectional"/>
         <pin num="19" name="PA15/PA14-BOOT0" type="bidirectional"/>
         <pin num="20" name="PB3/PB4/PB5/PB6" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="2022-04-20_04-42-10" part="lt3756eud-2-pbf">
+      <footprints>
+        <fp>QFN-16_UD</fp>
+        <fp>QFN-16_UD-M</fp>
+        <fp>QFN-16_UD-L</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U?</field>
+        <field name="Value">lt3756eud-2-pbf</field>
+        <field name="Footprint">QFN-16_UD</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VREF" type="output"/>
+        <pin num="2" name="PWM" type="unspecified"/>
+        <pin num="3" name="SYNC/*OPENLED" type="bidirectional"/>
+        <pin num="4" name="SS" type="unspecified"/>
+        <pin num="5" name="RT" type="unspecified"/>
+        <pin num="6" name="*SHDN/UVLO" type="bidirectional"/>
+        <pin num="7" name="INTVCC" type="unspecified"/>
+        <pin num="8" name="VIN" type="input"/>
+        <pin num="9" name="SENSE" type="input"/>
+        <pin num="10" name="GATE" type="output"/>
+        <pin num="11" name="PWMOUT" type="output"/>
+        <pin num="12" name="FB" type="output"/>
+        <pin num="13" name="ISN" type="input"/>
+        <pin num="14" name="ISP" type="input"/>
+        <pin num="15" name="VC" type="output"/>
+        <pin num="16" name="CTRL" type="unspecified"/>
+        <pin num="17" name="EPAD" type="unspecified"/>
       </pins>
     </libpart>
     <libpart lib="Connector" part="Conn_01x02_Female">
@@ -1037,6 +1001,24 @@
         <pin num="2" name="2" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Device" part="LED_RGBA">
       <description>RGB LED, red/green/blue/anode</description>
       <docs>~</docs>
@@ -1046,8 +1028,9 @@
         <fp>LED_THT:*</fp>
       </footprints>
       <fields>
-        <field name="Reference">D</field>
+        <field name="Reference">D2</field>
         <field name="Value">LED_RGBA</field>
+        <field name="Footprint">EAST1616:LED_EAST1616RGBA3</field>
         <field name="Datasheet">~</field>
       </fields>
       <pins>
@@ -1055,6 +1038,62 @@
         <pin num="2" name="GK" type="passive"/>
         <pin num="3" name="BK" type="passive"/>
         <pin num="4" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Q_NMOS_GDS">
+      <description>N-MOSFET transistor, gate/drain/source</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GDS</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Q_NMOS_GSD">
+      <description>N-MOSFET transistor, gate/source/drain</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GSD</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Q_NPN_BCE">
+      <description>NPN transistor, base/collector/emitter</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NPN_BCE</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="C" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Q_PNP_BCE">
+      <description>PNP transistor, base/collector/emitter</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_PNP_BCE</field>
+        <field name="Datasheet">~</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="C" type="passive"/>
+        <pin num="3" name="E" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Device" part="R">
@@ -1090,21 +1129,20 @@
         <pin num="3" name="3" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="LM5002MA" part="LM5002MA">
+    <libpart lib="Jumper" part="SolderJumper_2_Open">
+      <description>Solder Jumper, 2-pole, open</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>SolderJumper*Open*</fp>
+      </footprints>
       <fields>
-        <field name="Reference">U?</field>
-        <field name="Value">LM5002MA</field>
-        <field name="Footprint">SOIC127P599X175-8N</field>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_2_Open</field>
+        <field name="Datasheet">~</field>
       </fields>
       <pins>
-        <pin num="1" name="SW" type="output"/>
-        <pin num="2" name="VIN" type="input"/>
-        <pin num="3" name="VCC" type="power_in"/>
-        <pin num="4" name="GND" type="power_in"/>
-        <pin num="5" name="RT" type="input"/>
-        <pin num="6" name="FB" type="bidirectional"/>
-        <pin num="7" name="COMP" type="output"/>
-        <pin num="8" name="EN" type="input"/>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="MAX5033AASA_T" part="MAX5033AASA+T">
@@ -1124,6 +1162,25 @@
         <pin num="8" name="LX" type="output"/>
       </pins>
     </libpart>
+    <libpart lib="Regulator_Linear" part="L7812">
+      <description>Positive 1.5A 35V Linear Regulator, Fixed Output 12V, TO-220/TO-263/TO-252</description>
+      <docs>http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf</docs>
+      <footprints>
+        <fp>TO?252*</fp>
+        <fp>TO?263*</fp>
+        <fp>TO?220*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">L7812</field>
+        <field name="Datasheet">http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
     <libpart lib="Switch" part="SW_Push">
       <description>Push button switch, generic, two pins</description>
       <docs>~</docs>
@@ -1139,11 +1196,11 @@
     </libpart>
   </libparts>
   <libraries>
-    <library logical="2022-01-19_07-08-10">
-      <uri>/home/kai/git/spotlight/libs/2022-01-19_07-08-10/2022-01-19_07-08-10.lib</uri>
-    </library>
     <library logical="2022-01-21_08-03-39">
       <uri>/home/kai/git/spotlight/libs/2022-01-21_08-03-39/2022-01-21_08-03-39.lib</uri>
+    </library>
+    <library logical="2022-04-20_04-42-10">
+      <uri>/home/kai/git/spotlight/libs/Ultralibrarian/ul_lt3756eud-2-pbf/KiCAD/2022-04-20_04-42-10/2022-04-20_04-42-10.lib</uri>
     </library>
     <library logical="Connector">
       <uri>/usr/share/kicad/symbols//Connector.kicad_sym</uri>
@@ -1154,11 +1211,14 @@
     <library logical="Device">
       <uri>/usr/share/kicad/symbols//Device.kicad_sym</uri>
     </library>
-    <library logical="LM5002MA">
-      <uri>/home/kai/git/spotlight/libs/LM5002MA/LM5002MA.lib</uri>
+    <library logical="Jumper">
+      <uri>/usr/share/kicad/symbols//Jumper.kicad_sym</uri>
     </library>
     <library logical="MAX5033AASA_T">
       <uri>/home/kai/git/spotlight/libs/MAX5033AASA/MAX5033AASA_T.lib</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>/usr/share/kicad/symbols//Regulator_Linear.kicad_sym</uri>
     </library>
     <library logical="Switch">
       <uri>/usr/share/kicad/symbols//Switch.kicad_sym</uri>
@@ -1166,293 +1226,305 @@
   </libraries>
   <nets>
     <net code="1" name="+3V3">
-      <node ref="C16" pin="1" pintype="passive"/>
-      <node ref="C18" pin="1" pintype="passive"/>
-      <node ref="C19" pin="1" pintype="passive"/>
-      <node ref="D3" pin="4" pinfunction="A" pintype="passive"/>
-      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="BZ1" pin="1" pinfunction="-" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="D2" pin="3" pinfunction="BK" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
       <node ref="J5" pin="2" pinfunction="Pin_2" pintype="passive"/>
-      <node ref="L4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="L2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
       <node ref="RV1" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="SW1" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="TP19" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="TP5" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="4" pinfunction="VDD/VDDA" pintype="power_in"/>
       <node ref="U4" pin="4" pinfunction="FB" pintype="input"/>
     </net>
     <net code="2" name="+12V">
-      <node ref="C12" pin="1" pintype="passive"/>
-      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
-      <node ref="R17" pin="2" pintype="passive"/>
-      <node ref="TP12" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="TP4" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="E" pintype="passive"/>
+      <node ref="TP18" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="OUT" pintype="power_out"/>
     </net>
     <net code="3" name="/BUZZ">
-      <node ref="BZ1" pin="1" pinfunction="-" pintype="passive"/>
-      <node ref="TP3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="Q4" pin="1" pinfunction="B" pintype="input"/>
+      <node ref="TP11" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="20" pinfunction="PB3/PB4/PB5/PB6" pintype="bidirectional"/>
     </net>
-    <net code="4" name="/FAN-C">
-      <node ref="J4" pin="4" pinfunction="Pin_4" pintype="passive"/>
+    <net code="4" name="/FAN">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="TP12" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="PB7/PB8" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="/FAN-C">
+      <node ref="J2" pin="4" pinfunction="Pin_4" pintype="passive"/>
       <node ref="U3" pin="16" pinfunction="PA11" pintype="bidirectional"/>
     </net>
-    <net code="5" name="/FAN-S">
-      <node ref="J4" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    <net code="6" name="/FAN-S">
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
       <node ref="U3" pin="17" pinfunction="PA12" pintype="bidirectional"/>
     </net>
-    <net code="6" name="/LED-">
-      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
-      <node ref="R12" pin="2" pintype="passive"/>
-      <node ref="R8" pin="2" pintype="passive"/>
-      <node ref="R9" pin="2" pintype="passive"/>
+    <net code="7" name="/LED+">
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="ISN" pintype="input"/>
     </net>
-    <net code="7" name="/LED-MAIN">
-      <node ref="R1" pin="2" pintype="passive"/>
-      <node ref="TP16" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="8" name="/LED-">
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="D" pintype="passive"/>
+    </net>
+    <net code="9" name="/LED-MAIN">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="11" pinfunction="PA4" pintype="bidirectional"/>
     </net>
-    <net code="8" name="/LEDB">
-      <node ref="R16" pin="2" pintype="passive"/>
-      <node ref="TP6" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="10" name="/LEDB">
+      <node ref="R12" pin="2" pintype="passive"/>
       <node ref="U3" pin="15" pinfunction="PB0/PB1/PB2/PA8" pintype="bidirectional"/>
     </net>
-    <net code="9" name="/LEDG">
-      <node ref="R15" pin="1" pintype="passive"/>
-      <node ref="TP1" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="11" name="/LEDG">
+      <node ref="R13" pin="1" pintype="passive"/>
       <node ref="U3" pin="13" pinfunction="PA6" pintype="bidirectional"/>
     </net>
-    <net code="10" name="/LEDR">
+    <net code="12" name="/LEDR">
       <node ref="R14" pin="2" pintype="passive"/>
-      <node ref="TP2" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="14" pinfunction="PA7" pintype="bidirectional"/>
     </net>
-    <net code="11" name="/POT">
+    <net code="13" name="/POT">
       <node ref="RV1" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="TP13" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="8" pinfunction="PA1" pintype="bidirectional"/>
     </net>
-    <net code="12" name="/SW">
-      <node ref="R25" pin="1" pintype="passive"/>
+    <net code="14" name="/SW">
+      <node ref="R21" pin="1" pintype="passive"/>
       <node ref="SW1" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="TP15" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="10" pinfunction="PA3" pintype="bidirectional"/>
     </net>
-    <net code="13" name="/SW-EXT">
+    <net code="15" name="/SW-EXT">
       <node ref="J5" pin="1" pinfunction="Pin_1" pintype="passive"/>
-      <node ref="R24" pin="1" pintype="passive"/>
-      <node ref="TP14" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
       <node ref="U3" pin="9" pinfunction="PA2" pintype="bidirectional"/>
     </net>
-    <net code="14" name="/SWCLK">
-      <node ref="J3" pin="3" pinfunction="Pin_3" pintype="passive"/>
-      <node ref="R23" pin="2" pintype="passive"/>
+    <net code="16" name="/SWCLK">
+      <node ref="J4" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
       <node ref="U3" pin="19" pinfunction="PA15/PA14-BOOT0" pintype="bidirectional"/>
     </net>
-    <net code="15" name="/SWDIO">
-      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    <net code="17" name="/SWDIO">
+      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
       <node ref="U3" pin="18" pinfunction="PA13" pintype="bidirectional"/>
     </net>
-    <net code="16" name="/VS">
-      <node ref="R19" pin="2" pintype="passive"/>
-      <node ref="R20" pin="1" pintype="passive"/>
-      <node ref="TP18" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="18" name="/THERM">
+      <node ref="J6" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="PA5" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="/VS">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="7" pinfunction="PA0" pintype="bidirectional"/>
     </net>
-    <net code="17" name="GND">
-      <node ref="BZ1" pin="2" pinfunction="+" pintype="passive"/>
-      <node ref="C12" pin="2" pintype="passive"/>
+    <net code="20" name="/pwmout">
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="PWMOUT" pintype="output"/>
+    </net>
+    <net code="21" name="GND">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
       <node ref="C13" pin="2" pintype="passive"/>
       <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
       <node ref="C16" pin="2" pintype="passive"/>
-      <node ref="C17" pin="2" pintype="passive"/>
-      <node ref="C18" pin="2" pintype="passive"/>
-      <node ref="C19" pin="2" pintype="passive"/>
       <node ref="C2" pin="2" pintype="passive"/>
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="C4" pin="2" pintype="passive"/>
       <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
       <node ref="C7" pin="2" pintype="passive"/>
-      <node ref="C9" pin="1" pintype="passive"/>
-      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
       <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
       <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
-      <node ref="J3" pin="4" pinfunction="Pin_4" pintype="passive"/>
-      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
-      <node ref="L2" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="L3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="E" pintype="passive"/>
       <node ref="R11" pin="2" pintype="passive"/>
-      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
       <node ref="R20" pin="2" pintype="passive"/>
-      <node ref="R22" pin="2" pintype="passive"/>
-      <node ref="R23" pin="1" pintype="passive"/>
-      <node ref="R24" pin="2" pintype="passive"/>
-      <node ref="R25" pin="2" pintype="passive"/>
-      <node ref="R3" pin="2" pintype="passive"/>
-      <node ref="R4" pin="1" pintype="passive"/>
-      <node ref="R5" pin="2" pintype="passive"/>
-      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
       <node ref="RV1" pin="3" pinfunction="3" pintype="passive"/>
-      <node ref="TP20" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="TP21" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="TP22" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="TP7" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U2" pin="4" pinfunction="GND" pintype="power_in"/>
+      <node ref="TP13" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP14" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP15" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="TP16" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="EPAD" pintype="unspecified"/>
+      <node ref="U2" pin="2" pinfunction="GND" pintype="power_in"/>
       <node ref="U3" pin="5" pinfunction="VSS/VSSA" pintype="power_in"/>
       <node ref="U4" pin="3" pinfunction="SGND" pintype="power_in"/>
       <node ref="U4" pin="6" pinfunction="GND" pintype="input"/>
     </net>
-    <net code="18" name="Net-(C3-Pad1)">
+    <net code="22" name="Net-(BZ1-Pad2)">
+      <node ref="BZ1" pin="2" pinfunction="+" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="C" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(C3-Pad1)">
       <node ref="C3" pin="1" pintype="passive"/>
-      <node ref="R1" pin="1" pintype="passive"/>
-      <node ref="R4" pin="2" pintype="passive"/>
-      <node ref="U1" pin="5" pinfunction="EN/DIM" pintype="unspecified"/>
+      <node ref="U1" pin="4" pinfunction="SS" pintype="unspecified"/>
     </net>
-    <net code="19" name="Net-(C6-Pad1)">
+    <net code="24" name="Net-(C5-Pad1)">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(C6-Pad1)">
       <node ref="C6" pin="1" pintype="passive"/>
-      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="INTVCC" pintype="unspecified"/>
     </net>
-    <net code="20" name="Net-(C6-Pad2)">
-      <node ref="C6" pin="2" pintype="passive"/>
-      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="L2" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U1" pin="8" pinfunction="SW" pintype="unspecified"/>
-    </net>
-    <net code="21" name="Net-(C7-Pad1)">
+    <net code="26" name="Net-(C7-Pad1)">
       <node ref="C7" pin="1" pintype="passive"/>
-      <node ref="U2" pin="3" pinfunction="VCC" pintype="power_in"/>
-    </net>
-    <net code="22" name="Net-(C8-Pad1)">
       <node ref="C8" pin="1" pintype="passive"/>
-      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
-      <node ref="L3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="ISP" pintype="input"/>
     </net>
-    <net code="23" name="Net-(C8-Pad2)">
-      <node ref="C8" pin="2" pintype="passive"/>
-      <node ref="L1" pin="2" pinfunction="2" pintype="passive"/>
-      <node ref="U2" pin="1" pinfunction="SW" pintype="output"/>
-    </net>
-    <net code="24" name="Net-(C10-Pad1)">
-      <node ref="C10" pin="1" pintype="passive"/>
-      <node ref="R13" pin="1" pintype="passive"/>
-    </net>
-    <net code="25" name="Net-(C10-Pad2)">
-      <node ref="C10" pin="2" pintype="passive"/>
-      <node ref="C11" pin="2" pintype="passive"/>
-      <node ref="U2" pin="7" pinfunction="COMP" pintype="output"/>
-    </net>
-    <net code="26" name="Net-(C11-Pad1)">
+    <net code="27" name="Net-(C11-Pad1)">
       <node ref="C11" pin="1" pintype="passive"/>
-      <node ref="R13" pin="2" pintype="passive"/>
-      <node ref="R17" pin="1" pintype="passive"/>
-      <node ref="R18" pin="2" pintype="passive"/>
-      <node ref="U2" pin="6" pinfunction="FB" pintype="bidirectional"/>
-    </net>
-    <net code="27" name="Net-(C14-Pad1)">
-      <node ref="C14" pin="1" pintype="passive"/>
       <node ref="U4" pin="2" pinfunction="VD" pintype="output"/>
     </net>
-    <net code="28" name="Net-(C15-Pad1)">
-      <node ref="C15" pin="1" pintype="passive"/>
-      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
-      <node ref="L4" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="28" name="Net-(C12-Pad1)">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="L2" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U4" pin="8" pinfunction="LX" pintype="output"/>
     </net>
-    <net code="29" name="Net-(C15-Pad2)">
-      <node ref="C15" pin="2" pintype="passive"/>
+    <net code="29" name="Net-(C12-Pad2)">
+      <node ref="C12" pin="2" pintype="passive"/>
       <node ref="U4" pin="1" pinfunction="BST" pintype="bidirectional"/>
     </net>
-    <net code="30" name="Net-(C17-Pad1)">
-      <node ref="C17" pin="1" pintype="passive"/>
-      <node ref="TP11" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="30" name="Net-(C16-Pad1)">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="TP17" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="6" pinfunction="NRST" pintype="bidirectional"/>
     </net>
-    <net code="31" name="Net-(D3-Pad1)">
-      <node ref="D3" pin="1" pinfunction="RK" pintype="passive"/>
+    <net code="31" name="Net-(D1-Pad2)">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="D" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(D2-Pad1)">
+      <node ref="D2" pin="1" pinfunction="RK" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(D2-Pad2)">
+      <node ref="D2" pin="2" pinfunction="GK" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(D2-Pad4)">
+      <node ref="D2" pin="4" pinfunction="A" pintype="passive"/>
       <node ref="R14" pin="1" pintype="passive"/>
     </net>
-    <net code="32" name="Net-(D3-Pad2)">
-      <node ref="D3" pin="2" pinfunction="GK" pintype="passive"/>
-      <node ref="R15" pin="2" pintype="passive"/>
+    <net code="35" name="Net-(D4-Pad2)">
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
     </net>
-    <net code="33" name="Net-(D3-Pad3)">
-      <node ref="D3" pin="3" pinfunction="BK" pintype="passive"/>
-      <node ref="R16" pin="1" pintype="passive"/>
+    <net code="36" name="Net-(J2-Pad2)">
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="C" pintype="passive"/>
     </net>
-    <net code="34" name="Net-(R2-Pad2)">
-      <node ref="R2" pin="2" pintype="passive"/>
-      <node ref="R3" pin="1" pintype="passive"/>
-      <node ref="U2" pin="8" pinfunction="EN" pintype="input"/>
+    <net code="37" name="Net-(JP1-Pad1)">
+      <node ref="JP1" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VREF" pintype="output"/>
     </net>
-    <net code="35" name="Net-(R5-Pad1)">
+    <net code="38" name="Net-(JP1-Pad2)">
+      <node ref="JP1" pin="2" pinfunction="B" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="CTRL" pintype="unspecified"/>
+    </net>
+    <net code="39" name="Net-(Q1-Pad1)">
+      <node ref="Q1" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="U1" pin="10" pinfunction="GATE" pintype="output"/>
+    </net>
+    <net code="40" name="Net-(Q1-Pad3)">
+      <node ref="Q1" pin="3" pinfunction="S" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="SENSE" pintype="input"/>
+    </net>
+    <net code="41" name="Net-(Q2-Pad1)">
+      <node ref="Q2" pin="1" pinfunction="B" pintype="input"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(Q3-Pad1)">
+      <node ref="Q3" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(R1-Pad1)">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="*SHDN/UVLO" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="Net-(R3-Pad2)">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="PWM" pintype="unspecified"/>
+    </net>
+    <net code="45" name="Net-(R4-Pad1)">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="RT" pintype="unspecified"/>
+    </net>
+    <net code="46" name="Net-(R5-Pad1)">
       <node ref="R5" pin="1" pintype="passive"/>
-      <node ref="U1" pin="6" pinfunction="INGND" pintype="power_in"/>
+      <node ref="U1" pin="15" pinfunction="VC" pintype="output"/>
     </net>
-    <net code="36" name="Net-(R6-Pad1)">
-      <node ref="R6" pin="1" pintype="passive"/>
-      <node ref="U2" pin="5" pinfunction="RT" pintype="input"/>
-    </net>
-    <net code="37" name="Net-(R7-Pad1)">
-      <node ref="R7" pin="1" pintype="passive"/>
-      <node ref="U1" pin="7" pinfunction="BST" pintype="unspecified"/>
-    </net>
-    <net code="38" name="Net-(R8-Pad1)">
-      <node ref="R8" pin="1" pintype="passive"/>
-      <node ref="U1" pin="4" pinfunction="FB" pintype="unspecified"/>
-    </net>
-    <net code="39" name="Net-(R10-Pad2)">
-      <node ref="R10" pin="2" pintype="passive"/>
+    <net code="47" name="Net-(R10-Pad1)">
+      <node ref="R10" pin="1" pintype="passive"/>
       <node ref="R11" pin="1" pintype="passive"/>
-      <node ref="U1" pin="3" pinfunction="OVP" pintype="unspecified"/>
+      <node ref="U1" pin="12" pinfunction="FB" pintype="output"/>
     </net>
-    <net code="40" name="Net-(R21-Pad2)">
-      <node ref="R21" pin="2" pintype="passive"/>
-      <node ref="R22" pin="1" pintype="passive"/>
+    <net code="48" name="Net-(R18-Pad2)">
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
       <node ref="U4" pin="5" pinfunction="ON/~{OFF}" pintype="input"/>
     </net>
-    <net code="41" name="Net-(TP8-Pad1)">
-      <node ref="TP8" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U3" pin="1" pinfunction="PB7/PB8" pintype="bidirectional"/>
+    <net code="49" name="Net-(TP1-Pad1)">
+      <node ref="TP1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="SYNC/*OPENLED" pintype="bidirectional"/>
     </net>
-    <net code="42" name="Net-(TP9-Pad1)">
-      <node ref="TP9" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="50" name="Net-(TP7-Pad1)">
+      <node ref="TP7" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="2" pinfunction="PB9/PC14-OSC32_IN" pintype="bidirectional"/>
     </net>
-    <net code="43" name="Net-(TP10-Pad1)">
-      <node ref="TP10" pin="1" pinfunction="1" pintype="passive"/>
+    <net code="51" name="Net-(TP8-Pad1)">
+      <node ref="TP8" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U3" pin="3" pinfunction="PC15-OSC32_OUT" pintype="bidirectional"/>
     </net>
-    <net code="44" name="Net-(TP17-Pad1)">
-      <node ref="TP17" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U3" pin="12" pinfunction="PA5" pintype="bidirectional"/>
-    </net>
-    <net code="45" name="VCC">
+    <net code="52" name="VCC">
       <node ref="C1" pin="1" pintype="passive"/>
-      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
       <node ref="C2" pin="1" pintype="passive"/>
-      <node ref="C4" pin="1" pintype="passive"/>
-      <node ref="C5" pin="1" pintype="passive"/>
       <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
       <node ref="L1" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="R19" pin="1" pintype="passive"/>
-      <node ref="R2" pin="1" pintype="passive"/>
-      <node ref="R21" pin="1" pintype="passive"/>
-      <node ref="TP23" pin="1" pinfunction="1" pintype="passive"/>
-      <node ref="U1" pin="1" pinfunction="VDD" pintype="power_in"/>
-      <node ref="U2" pin="2" pinfunction="VIN" pintype="input"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VIN" pintype="input"/>
+      <node ref="U2" pin="1" pinfunction="IN" pintype="power_in"/>
       <node ref="U4" pin="7" pinfunction="VIN" pintype="input"/>
-    </net>
-    <net code="46" name="VSS">
-      <node ref="C1" pin="2" pintype="passive"/>
-      <node ref="C9" pin="2" pintype="passive"/>
-      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
-      <node ref="R10" pin="1" pintype="passive"/>
-      <node ref="R12" pin="1" pintype="passive"/>
-      <node ref="R9" pin="1" pintype="passive"/>
-      <node ref="U1" pin="2" pinfunction="VSS" pintype="power_in"/>
-    </net>
-    <net code="47" name="unconnected-(U1-PadEPAD)">
-      <node ref="U1" pin="EPAD" pinfunction="EPAD" pintype="unspecified+no_connect"/>
     </net>
   </nets>
 </export>
