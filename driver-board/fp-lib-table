@@ -4,4 +4,6 @@
   (lib (name "footprints")(type "KiCad")(uri "/home/kai/git/spotlight/libs/2022-01-21_08-03-39/footprints.pretty")(options "")(descr ""))
   (lib (name "footprints-DRIVER")(type "KiCad")(uri "/home/kai/git/spotlight/libs/2022-01-19_07-08-10/footprints.pretty")(options "")(descr ""))
   (lib (name "EAST1616")(type "KiCad")(uri "/home/kai/git/spotlight/libs/EAST1616")(options "")(descr ""))
+  (lib (name "125CDMCCDS")(type "KiCad")(uri "/home/kai/git/spotlight/libs/125CDMCCDS.pretty")(options "")(descr ""))
+  (lib (name "footprints-LED")(type "KiCad")(uri "/home/kai/git/spotlight/libs/Ultralibrarian/ul_lt3756eud-2-pbf/KiCAD/2022-04-20_04-42-10/footprints.pretty")(options "")(descr ""))
 )
