@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "libs")(type "KiCad")(uri "/home/kai/git/spotlight/libs")(options "")(descr ""))
+  (lib (name "LH351B")(type "KiCad")(uri "/home/kai/git/spotlight/libs/LH351B.pretty")(options "")(descr ""))
+)

@@ -55,7 +55,10 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        "courtyards_overlap|115757889|128000000|0fca3895-05e6-435e-b9ac-4c2bc6958d08|d6ad4b65-0fe6-4ea2-b5be-f0af28ad0c8c",
+        "courtyards_overlap|115757889|132988110|0fca3895-05e6-435e-b9ac-4c2bc6958d08|9f2c7f55-8d76-4a57-ac52-e2fff1b8cd02"
+      ],
       "meta": {
         "version": 2
       },
@@ -110,10 +113,10 @@
         "min_microvia_diameter": 0.19999999999999998,
         "min_microvia_drill": 0.09999999999999999,
         "min_silk_clearance": 0.0,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.19999999999999998,
         "min_track_width": 0.127,
         "min_via_annular_width": 0.049999999999999996,
-        "min_via_diameter": 0.39999999999999997,
+        "min_via_diameter": 0.19999999999999998,
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
         "use_height_for_length_calcs": true
