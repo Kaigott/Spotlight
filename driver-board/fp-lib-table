@@ -6,4 +6,7 @@
   (lib (name "EAST1616")(type "KiCad")(uri "/home/kai/git/spotlight/libs/EAST1616")(options "")(descr ""))
   (lib (name "125CDMCCDS")(type "KiCad")(uri "/home/kai/git/spotlight/libs/125CDMCCDS.pretty")(options "")(descr ""))
   (lib (name "footprints-LED")(type "KiCad")(uri "/home/kai/git/spotlight/libs/Ultralibrarian/ul_lt3756eud-2-pbf/KiCAD/2022-04-20_04-42-10/footprints.pretty")(options "")(descr ""))
+  (lib (name "SIB456DK-T1-GE3")(type "KiCad")(uri "/home/kai/git/standard-libs/footprint/SIB456DK-T1-GE3.pretty")(options "")(descr ""))
+  (lib (name "Logos")(type "KiCad")(uri "/home/kai/git/standard-libs/footprint/Logos.pretty")(options "")(descr ""))
+  (lib (name "libs")(type "KiCad")(uri "/home/kai/git/spotlight/libs")(options "")(descr ""))
 )
