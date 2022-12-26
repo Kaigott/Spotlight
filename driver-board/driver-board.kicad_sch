@@ -2089,7 +2089,7 @@
     (property "Value" "0.075" (id 1) (at 123.063 146.0116 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "Resistor_SMD:R_2010_5025Metric" (id 2) (at 119.507 144.145 90)
+    (property "Footprint" "Resistor_SMD:R_2512_6332Metric" (id 2) (at 119.507 144.145 90)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 121.285 144.145 0)
@@ -2450,7 +2450,7 @@
     (property "Value" "0.025" (id 1) (at 118.745 163.83 0)
       (effects (font (size 1.27 1.27)) (justify left))
     )
-    (property "Footprint" "Resistor_SMD:R_2010_5025Metric" (id 2) (at 114.427 161.925 90)
+    (property "Footprint" "Resistor_SMD:R_2512_6332Metric" (id 2) (at 114.427 161.925 90)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 116.205 161.925 0)
@@ -3610,13 +3610,13 @@
       (reference "R6") (unit 1) (value "1k") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/0d6cbd70-7c51-43cf-96a6-4eabd6756cfe"
-      (reference "R7") (unit 1) (value "0.075") (footprint "Resistor_SMD:R_2010_5025Metric")
+      (reference "R7") (unit 1) (value "0.075") (footprint "Resistor_SMD:R_2512_6332Metric")
     )
     (path "/9613aa26-f3ce-4c48-854e-85724e8388b0"
       (reference "R8") (unit 1) (value "10k") (footprint "Resistor_SMD:R_0603_1608Metric")
     )
     (path "/487419b5-e309-48a4-9c87-c8cb64c96aaf"
-      (reference "R9") (unit 1) (value "0.025") (footprint "Resistor_SMD:R_2010_5025Metric")
+      (reference "R9") (unit 1) (value "0.025") (footprint "Resistor_SMD:R_2512_6332Metric")
     )
     (path "/d7f34c2e-48a3-461a-988b-f5811d270c8a"
       (reference "R10") (unit 1) (value "0") (footprint "Resistor_SMD:R_0603_1608Metric")
