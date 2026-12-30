@@ -1,0 +1,288 @@
+(footprint "L_Bourns_SRP1510CA_15.5x16.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Shielded Power Inductors, Bourns SRP1510CA series, 15.5x16.5x9.7mm (https://www.bourns.com/docs/product-datasheets/srp1510ca.pdf)")
+	(tags "Shielded Inductors Bourns SMD SRP1510CA SRP1510CA-100M")
+	(property "Reference" "REF**"
+		(at 0 -9.25 0)
+		(layer "F.SilkS")
+		(uuid "2927a614-fe87-4406-9028-ca18e2420511")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_Bourns_SRP1510CA_15.5x16.5mm"
+		(at 0 9.45 0)
+		(layer "F.Fab")
+		(uuid "1402a10a-9492-4259-987c-ff35f317e793")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/srp1510ca.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "385537cb-49d3-43a0-8643-b0859c2be895")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Bourns SRP1510CA shielded power inductor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1483f31b-0c0d-4d40-983d-1268035f1e2f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -7.86 -7.25)
+		(end -7.86 7.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3c6cf574-2fd8-40d8-9daf-3df98f0343ea")
+	)
+	(fp_line
+		(start -6.75 -8.36)
+		(end 6.75 -8.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1f68341b-5356-4f6a-9652-5db0cdcc9a3b")
+	)
+	(fp_line
+		(start -6.75 8.36)
+		(end 6.75 8.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2a065069-7ce2-43c2-9338-abc5668b02f1")
+	)
+	(fp_line
+		(start 7.86 -7.25)
+		(end 7.86 7.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f515543-5cbc-4177-aaf4-7c8159775497")
+	)
+	(fp_arc
+		(start -7.86 -7.25)
+		(mid -7.534889 -8.034889)
+		(end -6.75 -8.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "365df8d3-1069-42ba-b04c-83ba0a1acac3")
+	)
+	(fp_arc
+		(start -6.75 8.36)
+		(mid -7.534889 8.034889)
+		(end -7.86 7.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "40b9c395-c730-4be6-b6c6-5ac5cebd0733")
+	)
+	(fp_arc
+		(start 6.75 -8.36)
+		(mid 7.534889 -8.034889)
+		(end 7.86 -7.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b1665962-2a48-4649-a2bd-dcff3ea4bd7f")
+	)
+	(fp_arc
+		(start 7.86 7.25)
+		(mid 7.534889 8.034889)
+		(end 6.75 8.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "65d78734-a483-4e94-a349-c2740673c296")
+	)
+	(fp_line
+		(start -8 -8.5)
+		(end 8 -8.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a28d53cb-2838-4588-bc8b-55952fe6a319")
+	)
+	(fp_line
+		(start -8 8.5)
+		(end -8 -8.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "797a58f8-7f63-4636-8892-9a194b4f842e")
+	)
+	(fp_line
+		(start 8 -8.5)
+		(end 8 8.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4f60c5b1-5a05-4c63-92a4-9f08c123a451")
+	)
+	(fp_line
+		(start 8 8.5)
+		(end -8 8.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a143679-a8ab-40c2-8007-c587e31a9cee")
+	)
+	(fp_line
+		(start -7.75 -7.25)
+		(end -7.75 7.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "407bd726-c6b7-4c86-ba6f-1b03e6afca9a")
+	)
+	(fp_line
+		(start -6.75 -8.25)
+		(end 6.75 -8.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6dec2f6d-fd73-4b65-98a8-490ea84023cb")
+	)
+	(fp_line
+		(start -6.75 8.25)
+		(end 6.75 8.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a3dead63-dc0a-430a-b8bc-31994f5e6499")
+	)
+	(fp_line
+		(start 7.75 -7.25)
+		(end 7.75 7.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "98d66b28-5910-4c28-97eb-36a2cd39b475")
+	)
+	(fp_arc
+		(start -7.75 -7.25)
+		(mid -7.457107 -7.957107)
+		(end -6.75 -8.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f49e7aa-52eb-4c1e-bae0-4c1e2023e8fb")
+	)
+	(fp_arc
+		(start -6.75 8.25)
+		(mid -7.457107 7.957107)
+		(end -7.75 7.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8a2f1242-19ee-43b6-a504-f4fd3275a970")
+	)
+	(fp_arc
+		(start 6.75 -8.25)
+		(mid 7.457107 -7.957107)
+		(end 7.75 -7.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ff4b6686-fced-4623-bd71-17e3c8526d39")
+	)
+	(fp_arc
+		(start 7.75 7.25)
+		(mid 7.457107 7.957107)
+		(end 6.75 8.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d328431f-a040-43c5-9c13-ae008aebae23")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ec2e8abb-0e4d-4f13-81ee-0eeb5d14d082")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -5.25 0)
+		(size 4.5 15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b7cb13bc-8652-46c5-aa2f-c5bc6fae0b6d")
+	)
+	(pad "2" smd rect
+		(at 5.25 0)
+		(size 4.5 15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2da5e056-bf2c-4662-807c-ef7b7b7f5c01")
+	)
+	(embedded_fonts no)
+)

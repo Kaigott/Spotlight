@@ -1,0 +1,226 @@
+﻿Sheet,Reference,Field,Original,Rev J
+1,C1,Rating,,100 V
+1,C1,Value,47u 100V,47u
+1,C2,Rating,,100 V
+1,C2,Value,4u7 100V,4u7
+1,C3,Rating,,100 V
+1,C3,Value,4u7 100V,4u7
+1,C4,Description,100 V X7R. U2 pin 1 bypass.,100 V X7R bypass near U1.1.
+1,C4,Rating,,100 V
+1,C4,Value,100n 100V,100n
+1,C5,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C5,Rating,,100 V
+1,C5,Value,4u7 100V,4u7
+1,C6,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C6,Rating,,100 V
+1,C6,Value,4u7 100V,4u7
+1,C7,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C7,Rating,,100 V
+1,C7,Value,4u7 100V,4u7
+1,C8,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C8,Rating,,100 V
+1,C8,Value,4u7 100V,4u7
+1,C9,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C9,Rating,,100 V
+1,C9,Value,4u7 100V,4u7
+1,C10,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C10,Rating,,100 V
+1,C10,Value,4u7 100V,4u7
+1,C11,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C11,Rating,,100 V
+1,C11,Value,4u7 100V,4u7
+1,C12,Description,X7R input bypass.,100 V X7R boost output bypass. Check DC bias and ripple.
+1,C12,Rating,,100 V
+1,C12,Value,4u7 100V,4u7
+1,C13,Rating,,100 V
+1,C13,Value,47u 100V,47u
+1,C14,Description,C0G timing. Place at U2.5.,C0G timing capacitor at U1.5.
+1,C14,Rating,,50 V
+1,C14,Value,1n / 50V,1n
+1,C15,Description,CFS. Leave unpopulated. Select with nonzero R25 only after loop measurements.,CFS optional filter. Leave open unless R15 and the loop have been retuned.
+1,C16,Rating,,50 V
+1,C16,Value,47p / 50V,47p
+1,C17,Description,VCC bypass at U2.12.,VCC bypass at U1.12. Check total with C20 under bias.
+1,C17,Rating,,25 V
+1,C17,Value,3u3 / 25V,3u3
+1,C18,Position (mm),"118.11, 167.64","114.3, 167.64"
+1,C18,Rating,,25 V
+1,C18,Value,1u / 25V,1u
+2,C19,Description,X7R ceramic,ADIM filter at U2.3.
+2,C19,Rating,,25 V
+2,C20,Description,X7R ceramic,Local VCC bypass at U2.5.
+2,C20,Position (mm),"81.28, 146.05","132.08, 46.99"
+2,C20,Rating,,25 V
+2,C20,Value,100n / 25V,100n
+3,C21,Description,Unpolarized capacitor,"TIMER, 5% C0G."
+3,C21,Footprint,,Capacitor_SMD:C_0805_2012Metric
+3,C21,MPN,,C0805C183J3GACTU
+3,C21,Position (mm),"212.09, 116.84","205.74, 101.6"
+3,C21,Rating,,25 V
+3,C21,Tolerance,,5%
+3,C21,Value,18nF C0G,18n
+3,C22,Description,Unpolarized capacitor,"TIMER_OFF, X7R. Check effective capacitance."
+3,C22,Footprint,,Capacitor_SMD:C_0603_1608Metric
+3,C22,MPN,,C0603C105K3RACTU
+3,C22,Position (mm),"199.39, 118.11","193.04, 102.87"
+3,C22,Rating,,25 V
+3,C22,Value,1uF,1u
+3,C23,Description,Unpolarized capacitor,VCAP bypass. Maintain at least 1 uF effective.
+3,C23,Footprint,,Capacitor_SMD:C_0805_2012Metric
+3,C23,MPN,,GRM21BR71C225KA12L
+3,C23,Position (mm),"128.27, 119.38","121.92, 104.14"
+3,C23,Rating,,16 V
+1,C24,Description,100 V X7R. U2 pin 1 bypass.,EN reset filter across SW1.
+1,C24,Position (mm),"50.8, 247.65","50.8, 234.95"
+1,C24,Rating,,100 V
+1,D1,Description,,"Both anodes to SW, cathode tab to VBOOST."
+1,D2,Description,"1 K PWM input, 2 A nDIM.","PWM clamp. K to J1.1, A to UV_DIV."
+1,D3,Description,,"OVP steering diode. Tie TO-277A pins 1 and 2 to VBOOST, tab 3 to R10.1."
+1,D3,Footprint,Package_TO_SOT_SMD:TO-277A,lm3429:TO-277A_FSV8100V
+1,D3,Symbol,Device:D_Schottky,COB:FSV8100V
+3,D4,Datasheet,,https://www.littelfuse.com/assetdocs/littelfuse_tvs_diode_5_0smdj_datasheet.pdf?assetguid=2b2f4a8c-2e81-4894-8d41-3d748bb79e68
+3,D4,Description,,43 V bidirectional input TVS. Verify residual clamp voltage.
+3,D4,Position (mm),"66.04, 73.66","59.69, 58.42"
+1,J1,Value,CONTROL,JST XH
+3,J3,Position (mm),"44.45, 63.5","38.1, 48.26"
+1,L1,Description,,"Shielded boost inductor, Bourns SRP1510CA."
+2,Q3,Description,"1 gate VCC, 2 source to R16, 3 drain to J3.3. Blocks positive ADIM backfeed with VCC off.","Gate VCC, source to R22, drain to J1.3. Limits ADIM backfeed with VCC off."
+2,Q4,Description,,NPN servo transistor.
+3,Q6,Datasheet,,https://www.vishay.com/docs/73474/sum90p10.pdf
+3,Q6,Description,"P-MOSFET transistor, gate/drain/source","Reverse input protection, D to raw input, G to RPFG via R32."
+3,Q6,Footprint,Package_TO_SOT_SMD:TO-263-3_TabPin2,lm3429:TO-263-2_SUM90P10
+3,Q6,MPN,,SUM90P10-19L-E3
+3,Q6,Position (mm),"90.17, 66.04","83.82, 50.8"
+3,Q7,Datasheet,,https://www.vishay.com/docs/73474/sum90p10.pdf
+3,Q7,Description,"P-MOSFET transistor, gate/drain/source",Series pass device. Confirm hot linear SOA at 42 V before release.
+3,Q7,Footprint,Package_TO_SOT_SMD:TO-263-3_TabPin2,lm3429:TO-263-2_SUM90P10
+3,Q7,MPN,,SUM90P10-19L-E3
+3,Q7,Position (mm),"186.69, 66.04","180.34, 50.8"
+1,R1,Rating,,0.25 W
+1,R2,Tolerance,,0.1%
+1,R3,Tolerance,,0.1%
+1,R4,Tolerance,,0.1%
+1,R5,Tolerance,,0.1%
+1,R8,Description,,"UV hysteresis link, fit zero ohms. TP2 upstream."
+1,R8,MPN,,CRCW06030000Z0EA
+1,R8,Value,0,0R
+1,R9,Description,,18 milliohm 2 W peak switch sense shunt. Use Kelvin routing.
+1,R9,Rating,,2 W
+1,R9,Tolerance,,1%
+1,R9,Value,18m / 2W,18m
+1,R10,Tolerance,,0.1%
+1,R11,Tolerance,,0.1%
+1,R12,Footprint,Resistor_SMD:R_2512_6332Metric,lm3429:WSL2512_1.65x3.68_P5.71
+1,R12,Rating,,1 W
+1,R12,Tolerance,,1%
+1,R12,Value,150m / 1W,150m
+1,R13,Tolerance,,0.1%
+1,R14,Tolerance,,0.1%
+1,R18,Position (mm),"125.73, 167.64","121.92, 167.64"
+1,R18,Tolerance,,0.1%
+2,R19,Description,,"Q3 bypass, do not fit by default."
+2,R19,MPN,,CRCW06030000Z0EA
+2,R19,Value,0,0R
+2,R20,Tolerance,,0.1%
+2,R21,Tolerance,,0.1%
+2,R24,Description,Gate discharge for Q5.,VCC and Q3 gate discharge.
+2,R26,Tolerance,,0.1%
+3,R28,Datasheet,,https://www.vishay.com/docs/30122/wslp.pdf
+3,R28,Description,Resistor,5 milliohm 3 W input shunt. Kelvin sense to U3.15 and U3.14.
+3,R28,Footprint,,lm3429:WSLP2512_5m
+3,R28,MPN,,WSLP25125L000FEA
+3,R28,Position (mm),"165.1, 63.5","158.75, 48.26"
+3,R28,Rating,,3 W
+3,R28,Tolerance,,1%
+3,R28,Value,5m 3W,5m
+3,R29,Description,Resistor,UV upper arm.
+3,R29,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R29,MPN,,RT0603BRD0759KL
+3,R29,Position (mm),"119.38, 73.66","113.03, 58.42"
+3,R29,Tolerance,,0.1%
+3,R29,Value,59k 0.1%,59k0
+3,R30,Description,Resistor,FLB upper arm.
+3,R30,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R30,MPN,,RT0603BRD0745K3L
+3,R30,Position (mm),"243.84, 76.2","237.49, 60.96"
+3,R30,Tolerance,,0.1%
+3,R30,Value,45k3 0.1%,45k3
+3,R31,Description,Resistor,Q7 gate link.
+3,R31,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R31,MPN,,CRCW06030000Z0EA
+3,R31,Position (mm),"177.8, 77.47","171.45, 62.23"
+3,R31,Value,0,0R
+3,R32,Description,Resistor,Q6 gate link.
+3,R32,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R32,MPN,,CRCW06030000Z0EA
+3,R32,Position (mm),"90.17, 78.74","83.82, 63.5"
+3,R32,Value,0,0R
+3,R33,Description,Resistor,UV lower arm.
+3,R33,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R33,MPN,,RT0603BRD075K11L
+3,R33,Position (mm),"119.38, 86.36","113.03, 71.12"
+3,R33,Tolerance,,0.1%
+3,R34,Description,Resistor,FLB lower arm.
+3,R34,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R34,MPN,,RT0603BRD074K99L
+3,R34,Position (mm),"243.84, 88.9","237.49, 73.66"
+3,R34,Tolerance,,0.1%
+3,R34,Value,4k99 0.1%,4k99
+3,R35,Description,Resistor,OV upper arm.
+3,R35,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R35,MPN,,RT0603BRD0744K2L
+3,R35,Position (mm),"104.14, 90.17","97.79, 74.93"
+3,R35,Tolerance,,0.1%
+3,R35,Value,44k2 0.1%,44k2
+3,R36,Description,Resistor,FB_PG upper arm.
+3,R36,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R36,MPN,,RT0603BRD0759KL
+3,R36,Position (mm),"226.06, 90.17","219.71, 74.93"
+3,R36,Tolerance,,0.1%
+3,R36,Value,59k 0.1%,59k0
+3,R37,Description,Resistor,OV lower arm.
+3,R37,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R37,MPN,,RT0603BRD071KL
+3,R37,Position (mm),"104.14, 102.87","97.79, 87.63"
+3,R37,Tolerance,,0.1%
+3,R37,Value,1k0 0.1%,1k00
+3,R38,Description,Resistor,FB_PG lower arm.
+3,R38,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R38,MPN,,RT0603BRD074K99L
+3,R38,Position (mm),"226.06, 102.87","219.71, 87.63"
+3,R38,Tolerance,,0.1%
+3,R38,Value,4k99 0.1%,4k99
+3,R39,Description,Resistor,Tie ISET to VCAP for internal current reference.
+3,R39,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R39,MPN,,CRCW06030000Z0EA
+3,R39,Position (mm),"139.7, 107.95","133.35, 92.71"
+3,R39,Value,0,0R
+3,R40,Description,Resistor,Optional ISET divider. Leave open with R39 at 0R.
+3,R40,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R40,Position (mm),"139.7, 120.65","133.35, 105.41"
+3,R40,Value,R,DNP
+3,R41,Description,Resistor,EN pull-up to VCAP.
+3,R41,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R41,MPN,,CRCW0603150KFKEA
+3,R41,Position (mm),"54.61, 165.1","48.26, 149.86"
+3,R42,Description,Resistor,PWRGD pull-up to VCAP.
+3,R42,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R42,MPN,,CRCW0603150KFKEA
+3,R42,Position (mm),"90.17, 165.1","83.82, 149.86"
+3,R43,Description,Resistor,FAULT pull-up to VCAP.
+3,R43,Footprint,,Resistor_SMD:R_0603_1608Metric
+3,R43,MPN,,CRCW0603150KFKEA
+3,R43,Position (mm),"129.54, 165.1","123.19, 149.86"
+1,SW1,Description,"Push button switch, generic, two pins",Normally open momentary reset. Press to pull U3.5 low.
+1,SW1,Footprint,,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2
+1,SW1,MPN,,KMR221NG LFS
+1,SW1,Position (mm),"41.91, 243.84","41.91, 231.14"
+1,SW1,Value,SW_Push,RESET
+1,TH1,Value,10k  B3960,10k B3960
+1,TP2,Value,nDIM,UV_DIV
+3,TP4,Position (mm),"54.61, 58.42","48.26, 43.18"
+3,TP4,Value,VIN,VIN_RAW
+3,TP5,Position (mm),"41.91, 80.01","35.56, 64.77"
+2,U2,Datasheet,,https://www.ti.com/lit/ds/symlink/opa197.pdf
+3,U3,MPN,,ADM1270ACPZ-R7
+3,U3,Position (mm),"170.18, 99.06","163.83, 83.82"

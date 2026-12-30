@@ -1,0 +1,895 @@
+** Drc report for COB_LM3421.kicad_pcb **
+** Created on 2026-12-29T20:26:56 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Driver'
+    Local override; warning
+    @(174.7500 mm, 123.1000 mm): Footprint R7
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Driver'
+    Local override; warning
+    @(165.4000 mm, 103.4000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Driver'
+    Local override; warning
+    @(166.0000 mm, 126.2000 mm): Footprint C20
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Driver'
+    Local override; warning
+    @(148.3000 mm, 125.3000 mm): Footprint R9
+
+** Found 0 unconnected pads **
+
+** Found 297 Footprint errors **
+[footprint_symbol_mismatch]: Value (C1) doesn't match symbol value (47u 100V)
+    Local override; warning
+    @(126.6000 mm, 124.9200 mm): Footprint C1
+[footprint_symbol_mismatch]: Capacitor_THT:CP_Radial_D10.0mm_P5.00mm doesn't match footprint given by symbol (Capacitor_THT:CP_Radial_D8.0mm_P3.50mm)
+    Local override; warning
+    @(126.6000 mm, 124.9200 mm): Footprint C1
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'EEU-FC2A470', Schematic: '100ZLJ47M8X16')
+    Local override; warning
+    @(126.6000 mm, 124.9200 mm): Footprint C1
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VCC_PROT)
+    Local override; warning
+    @(126.6000 mm, 124.9200 mm): PTH pad 1 [/VIN] of C1
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(158.5000 mm, 114.2500 mm): Footprint C2
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(158.5000 mm, 114.2500 mm): Footprint C2
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/VCC_PROT)
+    Local override; warning
+    @(158.5000 mm, 111.7000 mm): Pad 1 [/VBOOST] of C2 on F.Cu
+[footprint_symbol_mismatch]: Value (C3) doesn't match symbol value (1n / 50V)
+    Local override; warning
+    @(157.8000 mm, 134.7800 mm): Footprint C3
+[footprint_symbol_mismatch]: Capacitor_SMD:C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(157.8000 mm, 134.7800 mm): Footprint C3
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C0603C102J5GACTU', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(157.8000 mm, 134.7800 mm): Footprint C3
+[net_conflict]: Pad net (/RCT) doesn't match net given by schematic (/VCC_PROT)
+    Local override; warning
+    @(157.8000 mm, 134.0050 mm): Pad 1 [/RCT] of C3 on F.Cu
+[footprint_symbol_mismatch]: Value (C4) doesn't match symbol value (1u / 25V)
+    Local override; warning
+    @(153.5000 mm, 134.7800 mm): Footprint C4
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C0603C105K3RACTU', Schematic: 'C0603C104J1RACTU')
+    Local override; warning
+    @(153.5000 mm, 134.7800 mm): Footprint C4
+[net_conflict]: Pad net (/COMP) doesn't match net given by schematic (/VCC_PROT)
+    Local override; warning
+    @(153.5000 mm, 134.0050 mm): Pad 1 [/COMP] of C4 on F.Cu
+[footprint_symbol_mismatch]: Value (C5) doesn't match symbol value (4u7 100V)
+    Local override; warning
+    @(132.4000 mm, 116.6500 mm): Footprint C5
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(132.4000 mm, 116.6500 mm): Footprint C5
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(132.4000 mm, 116.6500 mm): Footprint C5
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(132.4000 mm, 114.1000 mm): Pad 1 [/VIN] of C5 on F.Cu
+[footprint_symbol_mismatch]: Value (C6) doesn't match symbol value (4u7 100V)
+    Local override; warning
+    @(138.7000 mm, 116.6500 mm): Footprint C6
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(138.7000 mm, 116.6500 mm): Footprint C6
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(138.7000 mm, 116.6500 mm): Footprint C6
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(138.7000 mm, 114.1000 mm): Pad 1 [/VIN] of C6 on F.Cu
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(164.6500 mm, 114.2500 mm): Footprint C7
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(164.6500 mm, 114.2500 mm): Footprint C7
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(170.9000 mm, 117.0000 mm): Footprint C8
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(170.9000 mm, 117.0000 mm): Footprint C8
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(177.0500 mm, 117.0000 mm): Footprint C9
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(177.0500 mm, 117.0000 mm): Footprint C9
+[footprint_symbol_mismatch]: Value (C10) doesn't match symbol value (47u 100V)
+    Local override; warning
+    @(177.1000 mm, 104.2000 mm): Footprint C10
+[footprint_symbol_mismatch]: Capacitor_THT:CP_Radial_D8.0mm_P3.50mm doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(177.1000 mm, 104.2000 mm): Footprint C10
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: '100ZLJ47M8X16', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(177.1000 mm, 104.2000 mm): Footprint C10
+[footprint_symbol_mismatch]: Value (C11) doesn't match symbol value (100n 100V)
+    Local override; warning
+    @(151.1000 mm, 131.6000 mm): Footprint C11
+[footprint_symbol_mismatch]: Capacitor_SMD:C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(151.1000 mm, 131.6000 mm): Footprint C11
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C0603C104J1RACTU', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(151.1000 mm, 131.6000 mm): Footprint C11
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(151.8750 mm, 131.6000 mm): Pad 1 [/VIN] of C11 on F.Cu
+[footprint_symbol_mismatch]: Value (C12) doesn't match symbol value (47p / 50V)
+    Local override; warning
+    @(162.1700 mm, 134.7800 mm): Footprint C12
+[footprint_symbol_mismatch]: Capacitor_SMD:C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(162.1700 mm, 134.7800 mm): Footprint C12
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C0603C470J5GACTU', Schematic: 'CL32B475KCVZW6E')
+    Local override; warning
+    @(162.1700 mm, 134.7800 mm): Footprint C12
+[net_conflict]: Pad net (/OVP) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(162.1700 mm, 134.0050 mm): Pad 1 [/OVP] of C12 on F.Cu
+[footprint_symbol_mismatch]: Value (C13) doesn't match symbol value (3u3 / 25V)
+    Local override; warning
+    @(155.7000 mm, 121.1700 mm): Footprint C13
+[footprint_symbol_mismatch]: Capacitor_SMD:C_1206_3216Metric doesn't match footprint given by symbol (Capacitor_THT:CP_Radial_D8.0mm_P3.50mm)
+    Local override; warning
+    @(155.7000 mm, 121.1700 mm): Footprint C13
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C1206C335K3RACTU', Schematic: '100ZLJ47M8X16')
+    Local override; warning
+    @(155.7000 mm, 121.1700 mm): Footprint C13
+[net_conflict]: Pad net (/VCC) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(155.7000 mm, 122.6450 mm): Pad 1 [/VCC] of C13 on F.Cu
+[footprint_symbol_mismatch]: Value (C14) doesn't match symbol value (100n)
+    Local override; warning
+    @(143.6000 mm, 152.0000 mm): Footprint C14
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C0603C104K3RACTU', Schematic: 'C0603C102J5GACTU')
+    Local override; warning
+    @(143.6000 mm, 152.0000 mm): Footprint C14
+[net_conflict]: Pad net (/SET) doesn't match net given by schematic (/RCT)
+    Local override; warning
+    @(143.6000 mm, 152.7750 mm): Pad 1 [/SET] of C14 on F.Cu
+[footprint_symbol_mismatch]: Value (C15) doesn't match symbol value (100n / 25V)
+    Local override; warning
+    @(148.6000 mm, 150.0000 mm): Footprint C15
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(148.6000 mm, 150.0000 mm): Footprint C15
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: 'X7R ceramic', Schematic: 'CFS optional filter. Leave open unless R15 and the loop have been retuned.')
+    Local override; warning
+    @(148.6000 mm, 150.0000 mm): Footprint C15
+[net_conflict]: Pad net (/VCC) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(149.3750 mm, 150.0000 mm): Pad 1 [/VCC] of C15 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/FS)
+    Local override; warning
+    @(147.8250 mm, 150.0000 mm): Pad 2 [GND] of C15 on F.Cu
+[footprint_symbol_mismatch]: Value (C16) doesn't match symbol value (4u7)
+    Local override; warning
+    @(158.5000 mm, 90.2000 mm): Footprint C16
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(158.5000 mm, 90.2000 mm): Footprint C16
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'C0603C470J5GACTU')
+    Local override; warning
+    @(158.5000 mm, 90.2000 mm): Footprint C16
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/OVP)
+    Local override; warning
+    @(158.5000 mm, 92.7500 mm): Pad 1 [/VBOOST] of C16 on F.Cu
+[footprint_symbol_mismatch]: Value (C17) doesn't match symbol value (4u7)
+    Local override; warning
+    @(164.7000 mm, 90.2000 mm): Footprint C17
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1206_3216Metric)
+    Local override; warning
+    @(164.7000 mm, 90.2000 mm): Footprint C17
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'C1206C335K3RACTU')
+    Local override; warning
+    @(164.7000 mm, 90.2000 mm): Footprint C17
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/VCC)
+    Local override; warning
+    @(164.7000 mm, 92.7500 mm): Pad 1 [/VBOOST] of C17 on F.Cu
+[footprint_symbol_mismatch]: Value (C18) doesn't match symbol value (4u7)
+    Local override; warning
+    @(170.9000 mm, 90.2000 mm): Footprint C18
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(170.9000 mm, 90.2000 mm): Footprint C18
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'C0603C105K3RACTU')
+    Local override; warning
+    @(170.9000 mm, 90.2000 mm): Footprint C18
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (Net-(U1-COMP))
+    Local override; warning
+    @(170.9000 mm, 92.7500 mm): Pad 1 [/VBOOST] of C18 on F.Cu
+[missing_footprint]: Missing footprint C24 (100n)
+    Local override; warning
+[footprint_symbol_mismatch]: Driver:ST_D2PAK_AKA doesn't match footprint given by symbol (lm3429:ST_D2PAK_AKA)
+    Local override; warning
+    @(165.4000 mm, 103.4000 mm): Footprint D1
+[footprint_symbol_field_mismatch]: Field 'Description' differs (PCB: 'D²PAK 100 V. 1 and 3 anodes on SW. Tab 2 common cathode on VBOOST. ST figure 10.', Schematic: 'Both anodes to SW, cathode tab to VBOOST.')
+    Local override; warning
+    @(165.4000 mm, 103.4000 mm): Footprint D1
+[footprint_symbol_mismatch]: Value (D2) doesn't match symbol value (SMCJ43CA)
+    Local override; warning
+    @(123.9500 mm, 115.6500 mm): Footprint D2
+[footprint_symbol_mismatch]: Diode_SMD:D_SMC doesn't match footprint given by symbol (Diode_SMD:D_SOD-323)
+    Local override; warning
+    @(123.9500 mm, 115.6500 mm): Footprint D2
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'SMCJ43CA', Schematic: 'BAT54WS-TP')
+    Local override; warning
+    @(123.9500 mm, 115.6500 mm): Footprint D2
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/PWM_IN)
+    Local override; warning
+    @(120.5500 mm, 115.6500 mm): Pad 1 [GND] of D2 on F.Cu
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/UV_DIV)
+    Local override; warning
+    @(127.3500 mm, 115.6500 mm): Pad 2 [/VIN] of D2 on F.Cu
+[footprint_symbol_mismatch]: Value (D3) doesn't match symbol value (BAT54WS)
+    Local override; warning
+    @(133.6500 mm, 125.6600 mm): Footprint D3
+[footprint_symbol_mismatch]: Diode_SMD:D_SOD-323 doesn't match footprint given by symbol (lm3429:TO-277A_FSV8100V)
+    Local override; warning
+    @(133.6500 mm, 125.6600 mm): Footprint D3
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'BAT54WS-TP', Schematic: 'FSV8100V')
+    Local override; warning
+    @(133.6500 mm, 125.6600 mm): Footprint D3
+[net_conflict]: Pad net (/PWM_IN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(132.6000 mm, 125.6600 mm): Pad 1 [/PWM_IN] of D3 on F.Cu
+[net_conflict]: Pad net (/nDIM) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(134.7000 mm, 125.6600 mm): Pad 2 [/nDIM] of D3 on F.Cu
+[net_conflict]: No pad found for pin 3 (Net-(D3-K)) in schematic
+    Local override; warning
+    @(133.6500 mm, 125.6600 mm): Footprint D3
+[footprint_symbol_mismatch]: Value (J1) doesn't match symbol value (MKDS 3/2)
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): Footprint J1
+[footprint_symbol_mismatch]: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal doesn't match footprint given by symbol (Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical)
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): Footprint J1
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'MKDS 3/ 2-5,08', Schematic: 'B5B-XH-A')
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): Footprint J1
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/PWM_IN)
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): PTH pad 1 [/VIN] of J1
+[net_conflict]: No pad found for pin 3 (/ADIM) in schematic
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): Footprint J1
+[net_conflict]: No pad found for pin 4 (/NTC) in schematic
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): Footprint J1
+[net_conflict]: No pad found for pin 5 (/NTC_RET) in schematic
+    Local override; warning
+    @(119.0000 mm, 100.5000 mm): Footprint J1
+[footprint_symbol_mismatch]: Inductor_SMD:L_Coilcraft_XAL1510-103 doesn't match footprint given by symbol (lm3429:L_Bourns_SRP1510CA_15.5x16.5mm)
+    Local override; warning
+    @(144.0000 mm, 104.2500 mm): Footprint L1
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'XAL1510-103MED', Schematic: 'SRP1510CA-100M')
+    Local override; warning
+    @(144.0000 mm, 104.2500 mm): Footprint L1
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VCC_PROT)
+    Local override; warning
+    @(138.7000 mm, 104.2500 mm): Pad 1 [/VIN] of L1 on F.Cu
+[footprint_symbol_mismatch]: Value (R1) doesn't match symbol value (100k)
+    Local override; warning
+    @(137.6500 mm, 123.5500 mm): Footprint R1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(137.6500 mm, 123.5500 mm): Footprint R1
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'ERA-3AEB104V', Schematic: 'CRCW060347K0FKEAHP')
+    Local override; warning
+    @(137.6500 mm, 123.5500 mm): Footprint R1
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(137.6500 mm, 122.7250 mm): Pad 1 [/VIN] of R1 on F.Cu
+[net_conflict]: Pad net (/UV_DIV) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(137.6500 mm, 124.3750 mm): Pad 2 [/UV_DIV] of R1 on F.Cu
+[footprint_symbol_mismatch]: Value (R2) doesn't match symbol value (100k)
+    Local override; warning
+    @(165.6500 mm, 130.4000 mm): Footprint R2
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'TNPW0603100KBEEA', Schematic: 'TNPW060335K7BEEA')
+    Local override; warning
+    @(165.6500 mm, 130.4000 mm): Footprint R2
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/RCT_FEED)
+    Local override; warning
+    @(166.4750 mm, 130.4000 mm): Pad 1 [/VBOOST] of R2 on F.Cu
+[net_conflict]: Pad net (/OVP) doesn't match net given by schematic (/RCT)
+    Local override; warning
+    @(164.8250 mm, 130.4000 mm): Pad 2 [/OVP] of R2 on F.Cu
+[footprint_symbol_mismatch]: Value (R3) doesn't match symbol value (16k2)
+    Local override; warning
+    @(137.6500 mm, 127.7300 mm): Footprint R3
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'ERA-3AEB1622V', Schematic: 'TNPW060335K7BEEA')
+    Local override; warning
+    @(137.6500 mm, 127.7300 mm): Footprint R3
+[net_conflict]: Pad net (/UV_DIV) doesn't match net given by schematic (/SW)
+    Local override; warning
+    @(137.6500 mm, 126.9050 mm): Pad 1 [/UV_DIV] of R3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/RCT_FEED)
+    Local override; warning
+    @(137.6500 mm, 128.5550 mm): Pad 2 [GND] of R3 on F.Cu
+[footprint_symbol_mismatch]: Value (R4) doesn't match symbol value (2k00)
+    Local override; warning
+    @(163.0000 mm, 125.0000 mm): Footprint R4
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'ERA-3AEB202V', Schematic: 'ERA-3AEB104V')
+    Local override; warning
+    @(163.0000 mm, 125.0000 mm): Footprint R4
+[net_conflict]: Pad net (/HSP) doesn't match net given by schematic (/VCC_PROT)
+    Local override; warning
+    @(162.1750 mm, 125.0000 mm): Pad 1 [/HSP] of R4 on F.Cu
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/UV_DIV)
+    Local override; warning
+    @(163.8250 mm, 125.0000 mm): Pad 2 [/VBOOST] of R4 on F.Cu
+[footprint_symbol_mismatch]: Value (R5) doesn't match symbol value (2k10)
+    Local override; warning
+    @(164.6000 mm, 134.7800 mm): Footprint R5
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'RT0603BRD072K1L', Schematic: 'ERA-3AEB1622V')
+    Local override; warning
+    @(164.6000 mm, 134.7800 mm): Footprint R5
+[net_conflict]: Pad net (/OVP) doesn't match net given by schematic (/UV_DIV)
+    Local override; warning
+    @(164.6000 mm, 133.9550 mm): Pad 1 [/OVP] of R5 on F.Cu
+[footprint_symbol_mismatch]: Value (R6) doesn't match symbol value (2R2)
+    Local override; warning
+    @(152.2500 mm, 122.3400 mm): Footprint R6
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW06032R20FKEA', Schematic: 'CRCW06031K50FKEA')
+    Local override; warning
+    @(152.2500 mm, 122.3400 mm): Footprint R6
+[net_conflict]: Pad net (/GATE) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(152.2500 mm, 123.1650 mm): Pad 1 [/GATE] of R6 on F.Cu
+[net_conflict]: Pad net (Net-(Q1-G)) doesn't match net given by schematic (/PWM_IN)
+    Local override; warning
+    @(152.2500 mm, 121.5150 mm): Pad 2 [Net-(Q1-G)] of R6 on F.Cu
+[footprint_symbol_mismatch]: Value (R7) doesn't match symbol value (150m / 1W)
+    Local override; warning
+    @(174.7500 mm, 123.1000 mm): Footprint R7
+[footprint_symbol_mismatch]: Driver:WSL2512_1.65x3.68_P5.71 doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(174.7500 mm, 123.1000 mm): Footprint R7
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'WSL2512R1500FEA', Schematic: 'CRCW06032R20FKEA')
+    Local override; warning
+    @(174.7500 mm, 123.1000 mm): Footprint R7
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/GATE)
+    Local override; warning
+    @(171.8950 mm, 123.1000 mm): Pad 1 [/VBOOST] of R7 on F.Cu
+[net_conflict]: Pad net (/LED+) doesn't match net given by schematic (Net-(Q1-G))
+    Local override; warning
+    @(177.6050 mm, 123.1000 mm): Pad 2 [/LED+] of R7 on F.Cu
+[footprint_symbol_mismatch]: Value (R8) doesn't match symbol value (12k4)
+    Local override; warning
+    @(155.6500 mm, 134.7800 mm): Footprint R8
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'RT0603BRD0712K4L', Schematic: 'CRCW06030000Z0EA')
+    Local override; warning
+    @(155.6500 mm, 134.7800 mm): Footprint R8
+[net_conflict]: Pad net (/CSH) doesn't match net given by schematic (/nDIM)
+    Local override; warning
+    @(155.6500 mm, 133.9550 mm): Pad 1 [/CSH] of R8 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/UV_DIV)
+    Local override; warning
+    @(155.6500 mm, 135.6050 mm): Pad 2 [GND] of R8 on F.Cu
+[footprint_symbol_mismatch]: Value (R9) doesn't match symbol value (18m / 2W)
+    Local override; warning
+    @(148.3000 mm, 125.3000 mm): Footprint R9
+[footprint_symbol_mismatch]: Driver:WSL2512_1.65x3.68_P5.71 doesn't match footprint given by symbol (Resistor_SMD:R_2512_6332Metric)
+    Local override; warning
+    @(148.3000 mm, 125.3000 mm): Footprint R9
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'WSL2512R0180FEA18', Schematic: 'PE2512FKE7W0R018L')
+    Local override; warning
+    @(148.3000 mm, 125.3000 mm): Footprint R9
+[missing_footprint]: Missing footprint R10 (100k)
+    Local override; warning
+[footprint_symbol_mismatch]: Value (R11) doesn't match symbol value (35k7)
+    Local override; warning
+    @(159.9200 mm, 134.7800 mm): Footprint R11
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'TNPW060335K7BEEA', Schematic: 'ERA-3AEB202V')
+    Local override; warning
+    @(159.9200 mm, 134.7800 mm): Footprint R11
+[net_conflict]: Pad net (/RCT_FEED) doesn't match net given by schematic (/HSP)
+    Local override; warning
+    @(159.9200 mm, 135.6050 mm): Pad 1 [/RCT_FEED] of R11 on F.Cu
+[net_conflict]: Pad net (/RCT) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(159.9200 mm, 133.9550 mm): Pad 2 [/RCT] of R11 on F.Cu
+[footprint_symbol_mismatch]: Value (R12) doesn't match symbol value (2k00)
+    Local override; warning
+    @(163.0000 mm, 127.4000 mm): Footprint R12
+[footprint_symbol_mismatch]: Resistor_SMD:R_0603_1608Metric doesn't match footprint given by symbol (lm3429:WSL2512_1.65x3.68_P5.71)
+    Local override; warning
+    @(163.0000 mm, 127.4000 mm): Footprint R12
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'ERA-3AEB202V', Schematic: 'WSL2512R1500FEA')
+    Local override; warning
+    @(163.0000 mm, 127.4000 mm): Footprint R12
+[net_conflict]: Pad net (/HSN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(162.1750 mm, 127.4000 mm): Pad 1 [/HSN] of R12 on F.Cu
+[net_conflict]: Pad net (/FS) doesn't match net given by schematic (/LED+)
+    Local override; warning
+    @(163.8250 mm, 127.4000 mm): Pad 2 [/FS] of R12 on F.Cu
+[footprint_symbol_mismatch]: Value (R13) doesn't match symbol value (47k)
+    Local override; warning
+    @(168.0000 mm, 122.7000 mm): Footprint R13
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW060347K0FKEAHP', Schematic: 'RT0603BRD072K1L')
+    Local override; warning
+    @(168.0000 mm, 122.7000 mm): Footprint R13
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/OVP)
+    Local override; warning
+    @(167.1750 mm, 122.7000 mm): Pad 1 [/VBOOST] of R13 on F.Cu
+[footprint_symbol_mismatch]: Value (R14) doesn't match symbol value (10R)
+    Local override; warning
+    @(173.0000 mm, 145.8000 mm): Footprint R14
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW060310R0FKEA', Schematic: 'ERA-3AEB202V')
+    Local override; warning
+    @(173.0000 mm, 145.8000 mm): Footprint R14
+[net_conflict]: Pad net (/DDRV) doesn't match net given by schematic (/HSN)
+    Local override; warning
+    @(172.1750 mm, 145.8000 mm): Pad 1 [/DDRV] of R14 on F.Cu
+[net_conflict]: Pad net (/DIM_G) doesn't match net given by schematic (/FS)
+    Local override; warning
+    @(173.8250 mm, 145.8000 mm): Pad 2 [/DIM_G] of R14 on F.Cu
+[footprint_symbol_mismatch]: Value (R15) doesn't match symbol value (100k)
+    Local override; warning
+    @(173.0000 mm, 148.4000 mm): Footprint R15
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW0603100KFKEA', Schematic: 'CRCW06030000Z0EA')
+    Local override; warning
+    @(173.0000 mm, 148.4000 mm): Footprint R15
+[net_conflict]: Pad net (/DIM_G) doesn't match net given by schematic (/LED+)
+    Local override; warning
+    @(172.1750 mm, 148.4000 mm): Pad 1 [/DIM_G] of R15 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/FS)
+    Local override; warning
+    @(173.8250 mm, 148.4000 mm): Pad 2 [GND] of R15 on F.Cu
+[footprint_symbol_mismatch]: Value (R16) doesn't match symbol value (1k)
+    Local override; warning
+    @(139.5000 mm, 149.6000 mm): Footprint R16
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW06031K00FKEA', Schematic: 'CRCW060310R0FKEA')
+    Local override; warning
+    @(139.5000 mm, 149.6000 mm): Footprint R16
+[net_conflict]: Pad net (/A_PASS) doesn't match net given by schematic (/DDRV)
+    Local override; warning
+    @(138.6750 mm, 149.6000 mm): Pad 1 [/A_PASS] of R16 on F.Cu
+[net_conflict]: Pad net (/SET) doesn't match net given by schematic (/DIM_G)
+    Local override; warning
+    @(140.3250 mm, 149.6000 mm): Pad 2 [/SET] of R16 on F.Cu
+[net_conflict]: Pad net (/SET) doesn't match net given by schematic (/DIM_G)
+    Local override; warning
+    @(143.6000 mm, 148.8250 mm): Pad 1 [/SET] of R17 on F.Cu
+[footprint_symbol_mismatch]: Value (R18) doesn't match symbol value (1k)
+    Local override; warning
+    @(147.0000 mm, 143.6500 mm): Footprint R18
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW06031K00FKEA', Schematic: 'RT0603BRD0712K4L')
+    Local override; warning
+    @(147.0000 mm, 143.6500 mm): Footprint R18
+[net_conflict]: Pad net (Net-(R18-Pad1)) doesn't match net given by schematic (/CSH)
+    Local override; warning
+    @(146.1750 mm, 143.6500 mm): Pad 1 [Net-(R18-Pad1)] of R18 on F.Cu
+[net_conflict]: Pad net (Net-(Q3-B)) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(147.8250 mm, 143.6500 mm): Pad 2 [Net-(Q3-B)] of R18 on F.Cu
+[missing_footprint]: Missing footprint SW1 (RESET)
+    Local override; warning
+[footprint_symbol_mismatch]: Value (TH1) doesn't match symbol value (10k  B3960)
+    Local override; warning
+    @(144.0000 mm, 125.3000 mm): Footprint TH1
+[footprint_symbol_mismatch]: Value (TP1) doesn't match symbol value (VIN)
+    Local override; warning
+    @(144.2500 mm, 114.8000 mm): Footprint TP1
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (/VBOOST)
+    Local override; warning
+    @(144.2500 mm, 114.8000 mm): Pad 1 [/VIN] of TP1 on F.Cu
+[footprint_symbol_mismatch]: Value (TP2) doesn't match symbol value (VBOOST)
+    Local override; warning
+    @(174.7400 mm, 97.8000 mm): Footprint TP2
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/UV_DIV)
+    Local override; warning
+    @(174.7400 mm, 97.8000 mm): Pad 1 [/VBOOST] of TP2 on F.Cu
+[missing_footprint]: Missing footprint U1 (LM3421MH)
+    Local override; warning
+[footprint_symbol_mismatch]: Value (C19) doesn't match symbol value (4u7)
+    Local override; warning
+    @(177.1000 mm, 90.2000 mm): Footprint C19
+[footprint_symbol_mismatch]: Capacitor_SMD:C_2220_5750Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(177.1000 mm, 90.2000 mm): Footprint C19
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'C5750X7R2A475K230KA', Schematic: 'C0603C104K3RACTU')
+    Local override; warning
+    @(177.1000 mm, 90.2000 mm): Footprint C19
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/adim/SET)
+    Local override; warning
+    @(177.1000 mm, 92.7500 mm): Pad 1 [/VBOOST] of C19 on F.Cu
+[footprint_symbol_mismatch]: Value (C20) doesn't match symbol value (DNP)
+    Local override; warning
+    @(166.0000 mm, 126.2000 mm): Footprint C20
+[footprint_symbol_mismatch]: Driver:C_0603_DNP_NoPaste doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(166.0000 mm, 126.2000 mm): Footprint C20
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(166.0000 mm, 126.2000 mm): Footprint C20
+[footprint_symbol_field_mismatch]: Missing symbol field 'MPN' in footprint
+    Local override; warning
+    @(166.0000 mm, 126.2000 mm): Footprint C20
+[net_conflict]: Pad net (/VBOOST) doesn't match net given by schematic (/VCC)
+    Local override; warning
+    @(166.0000 mm, 125.4250 mm): Pad 1 [/VBOOST] of C20 on F.Cu
+[net_conflict]: Pad net (/FS) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(166.0000 mm, 126.9750 mm): Pad 2 [/FS] of C20 on F.Cu
+[footprint_symbol_mismatch]: Value (Q3) doesn't match symbol value (MMBT3904)
+    Local override; warning
+    @(151.6000 mm, 143.0000 mm): Footprint Q3
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'MMBT3904,215', Schematic: 'PMV20XNER')
+    Local override; warning
+    @(151.6000 mm, 143.0000 mm): Footprint Q3
+[net_conflict]: Pad net (Net-(Q3-B)) doesn't match net given by schematic (/VCC)
+    Local override; warning
+    @(150.6625 mm, 142.0500 mm): Pad 1 [Net-(Q3-B)] of Q3 on F.Cu
+[net_conflict]: Pad net (/FB_I) doesn't match net given by schematic (/adim/A_PASS)
+    Local override; warning
+    @(150.6625 mm, 143.9500 mm): Pad 2 [/FB_I] of Q3 on F.Cu
+[net_conflict]: Pad net (/MIR) doesn't match net given by schematic (/ADIM)
+    Local override; warning
+    @(152.5375 mm, 143.0000 mm): Pad 3 [/MIR] of Q3 on F.Cu
+[footprint_symbol_mismatch]: Value (Q4) doesn't match symbol value (BCM857BS)
+    Local override; warning
+    @(156.8000 mm, 143.0000 mm): Footprint Q4
+[footprint_symbol_mismatch]: Package_TO_SOT_SMD:SOT-363_SC-70-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)
+    Local override; warning
+    @(156.8000 mm, 143.0000 mm): Footprint Q4
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'BCM857BS,115', Schematic: 'MMBT3904,215')
+    Local override; warning
+    @(156.8000 mm, 143.0000 mm): Footprint Q4
+[net_conflict]: Pad net (Net-(Q4-E1)) doesn't match net given by schematic (Net-(Q4-B))
+    Local override; warning
+    @(157.6375 mm, 143.6500 mm): Pad 1 [Net-(Q4-E1)] of Q4 on F.Cu
+[net_conflict]: Pad net (/MIR) doesn't match net given by schematic (/adim/FB_I)
+    Local override; warning
+    @(157.6375 mm, 143.0000 mm): Pad 2 [/MIR] of Q4 on F.Cu
+[net_conflict]: Pad net (Net-(Q4-C2)) doesn't match net given by schematic (/adim/MIR)
+    Local override; warning
+    @(157.6375 mm, 142.3500 mm): Pad 3 [Net-(Q4-C2)] of Q4 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(155.9625 mm, 142.3500 mm): Pad 4 [Net-(Q4-E2)] of Q4 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(155.9625 mm, 143.0000 mm): Pad 5 [/MIR] of Q4 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(155.9625 mm, 143.6500 mm): Pad 6 [/MIR] of Q4 on F.Cu
+[footprint_symbol_mismatch]: Value (Q5) doesn't match symbol value (PMV20XNE)
+    Local override; warning
+    @(135.2500 mm, 148.0000 mm): Footprint Q5
+[footprint_symbol_mismatch]: Package_TO_SOT_SMD:SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-363_SC-70-6)
+    Local override; warning
+    @(135.2500 mm, 148.0000 mm): Footprint Q5
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'PMV20XNER', Schematic: 'BCM857BS,115')
+    Local override; warning
+    @(135.2500 mm, 148.0000 mm): Footprint Q5
+[net_conflict]: Pad net (/VCC) doesn't match net given by schematic (Net-(Q5-E1))
+    Local override; warning
+    @(136.1875 mm, 148.9500 mm): Pad 1 [/VCC] of Q5 on F.Cu
+[net_conflict]: Pad net (/A_PASS) doesn't match net given by schematic (/adim/MIR)
+    Local override; warning
+    @(136.1875 mm, 147.0500 mm): Pad 2 [/A_PASS] of Q5 on F.Cu
+[net_conflict]: Pad net (/ADIM) doesn't match net given by schematic (Net-(Q5-C2))
+    Local override; warning
+    @(134.3125 mm, 148.0000 mm): Pad 3 [/ADIM] of Q5 on F.Cu
+[net_conflict]: No pad found for pin 5 (/adim/MIR) in schematic
+    Local override; warning
+    @(135.2500 mm, 148.0000 mm): Footprint Q5
+[net_conflict]: No pad found for pin 6 (/adim/MIR) in schematic
+    Local override; warning
+    @(135.2500 mm, 148.0000 mm): Footprint Q5
+[net_conflict]: No pad found for pin 4 (Net-(Q5-E2)) in schematic
+    Local override; warning
+    @(135.2500 mm, 148.0000 mm): Footprint Q5
+[footprint_symbol_mismatch]: Value (R19) doesn't match symbol value (44k2)
+    Local override; warning
+    @(152.2000 mm, 146.5000 mm): Footprint R19
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(152.2000 mm, 146.5000 mm): Footprint R19
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'TNPW060344K2BEEA', Schematic: 'CRCW06030000Z0EA')
+    Local override; warning
+    @(152.2000 mm, 146.5000 mm): Footprint R19
+[net_conflict]: Pad net (/FB_I) doesn't match net given by schematic (/ADIM)
+    Local override; warning
+    @(152.2000 mm, 145.6750 mm): Pad 1 [/FB_I] of R19 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/adim/A_PASS)
+    Local override; warning
+    @(152.2000 mm, 147.3250 mm): Pad 2 [GND] of R19 on F.Cu
+[footprint_symbol_field_mismatch]: Missing symbol field 'Tolerance' in footprint
+    Local override; warning
+    @(160.4000 mm, 145.0000 mm): Footprint R20
+[net_conflict]: Pad net (Net-(Q4-E1)) doesn't match net given by schematic (Net-(Q5-E1))
+    Local override; warning
+    @(159.5750 mm, 145.0000 mm): Pad 2 [Net-(Q4-E1)] of R20 on F.Cu
+[footprint_symbol_field_mismatch]: Missing symbol field 'Tolerance' in footprint
+    Local override; warning
+    @(160.4000 mm, 141.0000 mm): Footprint R21
+[net_conflict]: Pad net (Net-(Q4-E2)) doesn't match net given by schematic (Net-(Q5-E2))
+    Local override; warning
+    @(159.5750 mm, 141.0000 mm): Pad 2 [Net-(Q4-E2)] of R21 on F.Cu
+[footprint_symbol_mismatch]: Value (R22) doesn't match symbol value (0R)
+    Local override; warning
+    @(155.4000 mm, 139.6000 mm): Footprint R22
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW06030000Z0EA', Schematic: 'CRCW06031K00FKEA')
+    Local override; warning
+    @(155.4000 mm, 139.6000 mm): Footprint R22
+[net_conflict]: Pad net (Net-(Q4-C2)) doesn't match net given by schematic (/adim/A_PASS)
+    Local override; warning
+    @(155.4000 mm, 140.4250 mm): Pad 1 [Net-(Q4-C2)] of R22 on F.Cu
+[net_conflict]: Pad net (/CSH) doesn't match net given by schematic (/adim/SET)
+    Local override; warning
+    @(155.4000 mm, 138.7750 mm): Pad 2 [/CSH] of R22 on F.Cu
+[footprint_symbol_mismatch]: Value (R23) doesn't match symbol value (7k15)
+    Local override; warning
+    @(134.2600 mm, 128.0500 mm): Footprint R23
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'ERA-3AEB7151V', Schematic: 'CRCW06031K00FKEA')
+    Local override; warning
+    @(134.2600 mm, 128.0500 mm): Footprint R23
+[net_conflict]: Pad net (/nDIM) doesn't match net given by schematic (Net-(R23-Pad1))
+    Local override; warning
+    @(133.4350 mm, 128.0500 mm): Pad 1 [/nDIM] of R23 on F.Cu
+[net_conflict]: Pad net (/UV_DIV) doesn't match net given by schematic (Net-(Q4-B))
+    Local override; warning
+    @(135.0850 mm, 128.0500 mm): Pad 2 [/UV_DIV] of R23 on F.Cu
+[footprint_symbol_mismatch]: Value (R24) doesn't match symbol value (1k50)
+    Local override; warning
+    @(120.2500 mm, 141.3000 mm): Footprint R24
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW06031K50FKEA', Schematic: 'CRCW0603100KFKEA')
+    Local override; warning
+    @(120.2500 mm, 141.3000 mm): Footprint R24
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/VCC)
+    Local override; warning
+    @(121.0750 mm, 141.3000 mm): Pad 1 [GND] of R24 on F.Cu
+[net_conflict]: Pad net (/PWM_IN) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(119.4250 mm, 141.3000 mm): Pad 2 [/PWM_IN] of R24 on F.Cu
+[footprint_symbol_mismatch]: Value (R25) doesn't match symbol value (0R)
+    Local override; warning
+    @(168.6000 mm, 127.4000 mm): Footprint R25
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW06030000Z0EA', Schematic: 'CRCW0603100KFKEA')
+    Local override; warning
+    @(168.6000 mm, 127.4000 mm): Footprint R25
+[net_conflict]: Pad net (/LED+) doesn't match net given by schematic (/adim/SET)
+    Local override; warning
+    @(169.4250 mm, 127.4000 mm): Pad 1 [/LED+] of R25 on F.Cu
+[net_conflict]: Pad net (/FS) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(167.7750 mm, 127.4000 mm): Pad 2 [/FS] of R25 on F.Cu
+[footprint_symbol_mismatch]: Value (R26) doesn't match symbol value (35k7)
+    Local override; warning
+    @(143.8000 mm, 119.6800 mm): Footprint R26
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'TNPW060335K7BEEA', Schematic: 'TNPW060344K2BEEA')
+    Local override; warning
+    @(143.8000 mm, 119.6800 mm): Footprint R26
+[net_conflict]: Pad net (/SW) doesn't match net given by schematic (/adim/FB_I)
+    Local override; warning
+    @(143.8000 mm, 118.8550 mm): Pad 1 [/SW] of R26 on F.Cu
+[net_conflict]: Pad net (/RCT_FEED) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(143.8000 mm, 120.5050 mm): Pad 2 [/RCT_FEED] of R26 on F.Cu
+[footprint_symbol_mismatch]: Value (R27) doesn't match symbol value (100k)
+    Local override; warning
+    @(136.2000 mm, 152.4000 mm): Footprint R27
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'CRCW0603100KFKEA', Schematic: 'CRCW06030000Z0EA')
+    Local override; warning
+    @(136.2000 mm, 152.4000 mm): Footprint R27
+[net_conflict]: Pad net (/VCC) doesn't match net given by schematic (Net-(Q5-C2))
+    Local override; warning
+    @(135.3750 mm, 152.4000 mm): Pad 1 [/VCC] of R27 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (/CSH)
+    Local override; warning
+    @(137.0250 mm, 152.4000 mm): Pad 2 [GND] of R27 on F.Cu
+[footprint_symbol_mismatch]: Value (U2) doesn't match symbol value (LM3421MH)
+    Local override; warning
+    @(155.6750 mm, 128.0000 mm): Footprint U2
+[footprint_symbol_mismatch]: Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3x3mm doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-5)
+    Local override; warning
+    @(155.6750 mm, 128.0000 mm): Footprint U2
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'LM3421MH/NOPB', Schematic: 'OPA197IDBVR')
+    Local override; warning
+    @(155.6750 mm, 128.0000 mm): Footprint U2
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (Net-(R23-Pad1))
+    Local override; warning
+    @(153.4000 mm, 130.8750 mm): Pad 1 [/VIN] of U2 on F.Cu
+[net_conflict]: Pad net (/VIN) doesn't match net given by schematic (GND)
+    Local override; warning
+    @(154.0500 mm, 130.8750 mm): Pad 2 [/VIN] of U2 on F.Cu
+[net_conflict]: Pad net (/COMP) doesn't match net given by schematic (/adim/SET)
+    Local override; warning
+    @(154.7000 mm, 130.8750 mm): Pad 3 [/COMP] of U2 on F.Cu
+[net_conflict]: Pad net (/CSH) doesn't match net given by schematic (/adim/FB_I)
+    Local override; warning
+    @(155.3500 mm, 130.8750 mm): Pad 4 [/CSH] of U2 on F.Cu
+[net_conflict]: Pad net (/RCT) doesn't match net given by schematic (/VCC)
+    Local override; warning
+    @(156.0000 mm, 130.8750 mm): Pad 5 [/RCT] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(156.6500 mm, 130.8750 mm): Pad 6 [GND] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(157.3000 mm, 130.8750 mm): Pad 7 [/OVP] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(157.9500 mm, 130.8750 mm): Pad 8 [/nDIM] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(157.9500 mm, 125.1250 mm): Pad 9 [/DDRV] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(157.3000 mm, 125.1250 mm): Pad 10 [GND] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(156.6500 mm, 125.1250 mm): Pad 11 [/GATE] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(156.0000 mm, 125.1250 mm): Pad 12 [/VCC] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(155.3500 mm, 125.1250 mm): Pad 13 [/SENSE] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(154.7000 mm, 125.1250 mm): Pad 14 [unconnected-(U2-RPD-Pad14)] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(154.0500 mm, 125.1250 mm): Pad 15 [/HSP] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(153.4000 mm, 125.1250 mm): Pad 16 [/HSN] of U2 on F.Cu
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(155.6750 mm, 128.0000 mm): Pad 17 [GND] of U2 on F.Cu
+[missing_footprint]: Missing footprint C21 (18n)
+    Local override; warning
+[missing_footprint]: Missing footprint C22 (1u)
+    Local override; warning
+[missing_footprint]: Missing footprint C23 (2u2)
+    Local override; warning
+[missing_footprint]: Missing footprint D4 (5.0SMDJ43CA)
+    Local override; warning
+[footprint_symbol_mismatch]: Value (J3) doesn't match symbol value (CONTROL)
+    Local override; warning
+    @(120.0000 mm, 147.4000 mm): Footprint J3
+[footprint_symbol_mismatch]: Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical doesn't match footprint given by symbol (TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal)
+    Local override; warning
+    @(120.0000 mm, 147.4000 mm): Footprint J3
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'B5B-XH-A', Schematic: 'MKDS 3/ 2-5,08')
+    Local override; warning
+    @(120.0000 mm, 147.4000 mm): Footprint J3
+[net_conflict]: Pad net (/PWM_IN) doesn't match net given by schematic (/input_protection/VIN_RAW)
+    Local override; warning
+    @(120.0000 mm, 147.4000 mm): PTH pad 1 [/PWM_IN] of J3
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(125.0000 mm, 147.4000 mm): PTH pad 3 [/ADIM] of J3
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(127.5000 mm, 147.4000 mm): PTH pad 4 [/NTC] of J3
+[net_conflict]: No corresponding pin found in schematic
+    Local override; warning
+    @(130.0000 mm, 147.4000 mm): PTH pad 5 [/NTC_RET] of J3
+[missing_footprint]: Missing footprint Q6 (SUM90P10-19L-E3)
+    Local override; warning
+[missing_footprint]: Missing footprint Q7 (SUM90P10-19L-E3)
+    Local override; warning
+[missing_footprint]: Missing footprint R28 (5m)
+    Local override; warning
+[missing_footprint]: Missing footprint R29 (59k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R30 (45k3)
+    Local override; warning
+[missing_footprint]: Missing footprint R31 (0R)
+    Local override; warning
+[missing_footprint]: Missing footprint R32 (0R)
+    Local override; warning
+[missing_footprint]: Missing footprint R33 (5k11)
+    Local override; warning
+[missing_footprint]: Missing footprint R34 (4k99)
+    Local override; warning
+[missing_footprint]: Missing footprint R35 (44k2)
+    Local override; warning
+[missing_footprint]: Missing footprint R36 (59k0)
+    Local override; warning
+[missing_footprint]: Missing footprint R37 (1k00)
+    Local override; warning
+[missing_footprint]: Missing footprint R38 (4k99)
+    Local override; warning
+[missing_footprint]: Missing footprint R39 (0R)
+    Local override; warning
+[missing_footprint]: Missing footprint R40 (DNP)
+    Local override; warning
+[missing_footprint]: Missing footprint R41 (150k)
+    Local override; warning
+[missing_footprint]: Missing footprint R42 (150k)
+    Local override; warning
+[missing_footprint]: Missing footprint R43 (150k)
+    Local override; warning
+[footprint_symbol_mismatch]: Value (TP4) doesn't match symbol value (nDIM)
+    Local override; warning
+    @(139.0000 mm, 133.6500 mm): Footprint TP4
+[net_conflict]: Pad net (/nDIM) doesn't match net given by schematic (/input_protection/VIN_RAW)
+    Local override; warning
+    @(139.0000 mm, 133.6500 mm): Pad 1 [/nDIM] of TP4 on F.Cu
+[footprint_symbol_mismatch]: Value (U3) doesn't match symbol value (OPA197)
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[footprint_symbol_mismatch]: Package_TO_SOT_SMD:SOT-23-5 doesn't match footprint given by symbol (Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.5x1.5mm)
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[footprint_symbol_field_mismatch]: Field 'MPN' differs (PCB: 'OPA197IDBVR', Schematic: 'ADM1270ACPZ-R7')
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: Pad net (Net-(R18-Pad1)) doesn't match net given by schematic (/input_protection/VCAP)
+    Local override; warning
+    @(148.7375 mm, 147.6500 mm): Pad 1 [Net-(R18-Pad1)] of U3 on F.Cu
+[net_conflict]: Pad net (GND) doesn't match net given by schematic (Net-(U3-ISET))
+    Local override; warning
+    @(148.7375 mm, 146.7000 mm): Pad 2 [GND] of U3 on F.Cu
+[net_conflict]: Pad net (/SET) doesn't match net given by schematic (Net-(U3-UV))
+    Local override; warning
+    @(148.7375 mm, 145.7500 mm): Pad 3 [/SET] of U3 on F.Cu
+[net_conflict]: Pad net (/FB_I) doesn't match net given by schematic (Net-(U3-OV))
+    Local override; warning
+    @(146.4625 mm, 145.7500 mm): Pad 4 [/FB_I] of U3 on F.Cu
+[net_conflict]: Pad net (/VCC) doesn't match net given by schematic (/input_protection/EN)
+    Local override; warning
+    @(146.4625 mm, 147.6500 mm): Pad 5 [/VCC] of U3 on F.Cu
+[net_conflict]: No pad found for pin 6 (/input_protection/FAULT) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 12 (/input_protection/PWRGD) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 16 (/input_protection/RPFG) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 15 (/input_protection/VIN_RP) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 14 (/input_protection/VSN) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 17 (GND) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 7 (GND) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 10 (Net-(U3-FB_PG)) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 11 (Net-(U3-FLB)) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 13 (Net-(U3-GATE)) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 8 (Net-(U3-TIMER)) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+[net_conflict]: No pad found for pin 9 (Net-(U3-TIMER_OFF)) in schematic
+    Local override; warning
+    @(147.6000 mm, 146.7000 mm): Footprint U3
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

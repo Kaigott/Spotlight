@@ -1,0 +1,232 @@
+﻿Pin,Original KiCad net,Rev J KiCad net,Change
+C1.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+C1.2,GND,GND,"Same pin, net membership updated"
+C2.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+C2.2,GND,GND,"Same pin, net membership updated"
+C3.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+C3.2,GND,GND,"Same pin, net membership updated"
+C4.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+C4.2,GND,GND,"Same pin, net membership updated"
+C5.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C5.2,GND,GND,"Same pin, net membership updated"
+C6.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C6.2,GND,GND,"Same pin, net membership updated"
+C7.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C7.2,GND,GND,"Same pin, net membership updated"
+C8.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C8.2,GND,GND,"Same pin, net membership updated"
+C9.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C9.2,GND,GND,"Same pin, net membership updated"
+C10.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C10.2,GND,GND,"Same pin, net membership updated"
+C11.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C11.2,GND,GND,"Same pin, net membership updated"
+C12.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C12.2,GND,GND,"Same pin, net membership updated"
+C13.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C13.2,GND,GND,"Same pin, net membership updated"
+C14.1,/RCT,/RCT,
+C14.2,GND,GND,"Same pin, net membership updated"
+C15.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+C15.2,/FS,/FS,
+C16.1,/OVP,/OVP,
+C16.2,GND,GND,"Same pin, net membership updated"
+C17.1,/VCC,/VCC,Sheet hierarchy
+C17.2,GND,GND,"Same pin, net membership updated"
+C18.1,Net-(U1-COMP),Net-(U1-COMP),
+C18.2,GND,GND,"Same pin, net membership updated"
+C19.1,/adim/SET,/adim/SET,
+C19.2,GND,GND,"Same pin, net membership updated"
+C20.1,/adim/VCC,/VCC,Sheet hierarchy
+C20.2,GND,GND,"Same pin, net membership updated"
+C21.1,Net-(U3-TIMER),Net-(U3-TIMER),
+C21.2,GND,GND,"Same pin, net membership updated"
+C22.1,Net-(U3-TIMER_OFF),Net-(U3-TIMER_OFF),
+C22.2,GND,GND,"Same pin, net membership updated"
+C23.1,/input_protection/VCAP,/input_protection/VCAP,
+C23.2,GND,GND,"Same pin, net membership updated"
+C24.1,/input_protection/EN,/input_protection/EN,
+C24.2,unconnected-(C24-Pad2),GND,Reset ground
+D1.1,/SW,/SW,
+D1.2,/VBOOST,/VBOOST,"Same pin, net membership updated"
+D1.3,/SW,/SW,
+D2.1,/PWM_IN,/PWM_IN,
+D2.2,/UV_DIV,/UV_DIV,
+D3.1,Net-(D3-K),/VBOOST,TO-277A pin map
+D3.2,/VBOOST,/VBOOST,TO-277A pin map
+D3.3,,Net-(D3-K),TO-277A pin map
+D4.1,GND,GND,"Same pin, net membership updated"
+D4.2,Net-(D4-A2),/input_protection/VIN_RAW,Net name only
+J1.1,/PWM_IN,/PWM_IN,
+J1.2,GND,GND,"Same pin, net membership updated"
+J1.3,/ADIM,/ADIM,Sheet hierarchy
+J1.4,/NTC,/NTC,
+J1.5,/NTC_RET,/NTC_RET,
+J2.1,/LED+,/LED+,
+J2.2,/LED-,/LED-,
+J3.1,Net-(D4-A2),/input_protection/VIN_RAW,Net name only
+J3.2,GND,GND,"Same pin, net membership updated"
+L1.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+L1.2,/SW,/SW,
+Q1.1,/SENSE,/SENSE,
+Q1.2,/SENSE,/SENSE,
+Q1.3,/SENSE,/SENSE,
+Q1.4,Net-(Q1-G),Net-(Q1-G),
+Q1.5,/SW,/SW,
+Q2.1,GND,GND,"Same pin, net membership updated"
+Q2.2,GND,GND,"Same pin, net membership updated"
+Q2.3,GND,GND,"Same pin, net membership updated"
+Q2.4,/DIM_G,/DIM_G,
+Q2.5,/LED-,/LED-,
+Q3.1,/adim/VCC,/VCC,Sheet hierarchy
+Q3.2,/adim/A_PASS,/adim/A_PASS,
+Q3.3,/adim/ADIM,/ADIM,Sheet hierarchy
+Q4.1,Net-(Q4-B),Net-(Q4-B),
+Q4.2,/adim/FB_I,/adim/FB_I,
+Q4.3,/adim/MIR,/adim/MIR,
+Q5.1,Net-(Q5-E1),Net-(Q5-E1),
+Q5.2,/adim/MIR,/adim/MIR,
+Q5.3,Net-(Q5-C2),Net-(Q5-C2),
+Q5.4,Net-(Q5-E2),Net-(Q5-E2),
+Q5.5,/adim/MIR,/adim/MIR,
+Q5.6,/adim/MIR,/adim/MIR,
+Q6.1,Net-(Q6-G),Net-(Q6-G),
+Q6.2,Net-(D4-A2),/input_protection/VIN_RAW,Net name only
+Q6.3,Net-(Q6-S),/input_protection/VIN_RP,Net name only
+Q7.1,Net-(Q7-G),Net-(Q7-G),
+Q7.2,/input_protection/VCC_PROT,/VCC_PROT,Sheet hierarchy
+Q7.3,Net-(Q7-S),/input_protection/VSN,Net name only
+R1.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+R1.2,GND,GND,"Same pin, net membership updated"
+R2.1,/RCT_FEED,/RCT_FEED,
+R2.2,/RCT,/RCT,
+R3.1,/SW,/SW,
+R3.2,/RCT_FEED,/RCT_FEED,
+R4.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+R4.2,/UV_DIV,/UV_DIV,
+R5.1,/UV_DIV,/UV_DIV,
+R5.2,GND,GND,"Same pin, net membership updated"
+R6.1,GND,GND,"Same pin, net membership updated"
+R6.2,/PWM_IN,/PWM_IN,
+R7.1,/GATE,/GATE,
+R7.2,Net-(Q1-G),Net-(Q1-G),
+R8.1,Net-(U1-nDIM),/nDIM,Net name only
+R8.2,/UV_DIV,/UV_DIV,
+R9.1,/SENSE,/SENSE,
+R9.2,GND,GND,"Same pin, net membership updated"
+R10.1,Net-(D3-K),Net-(D3-K),"Same pin, net membership updated"
+R10.2,/OVP,/OVP,
+R11.1,/HSP,/HSP,
+R11.2,/VBOOST,/VBOOST,"Same pin, net membership updated"
+R12.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+R12.2,/LED+,/LED+,
+R13.1,/OVP,/OVP,
+R13.2,GND,GND,"Same pin, net membership updated"
+R14.1,/HSN,/HSN,
+R14.2,/FS,/FS,
+R15.1,/LED+,/LED+,
+R15.2,/FS,/FS,
+R16.1,/DDRV,/DDRV,
+R16.2,/DIM_G,/DIM_G,
+R17.1,/DIM_G,/DIM_G,
+R17.2,GND,GND,"Same pin, net membership updated"
+R18.1,/CSH,/CSH,Sheet hierarchy
+R18.2,GND,GND,"Same pin, net membership updated"
+R19.1,/adim/ADIM,/ADIM,Sheet hierarchy
+R19.2,/adim/A_PASS,/adim/A_PASS,
+R20.1,/adim/VCC,/VCC,Sheet hierarchy
+R20.2,Net-(Q5-E1),Net-(Q5-E1),
+R21.1,/adim/VCC,/VCC,Sheet hierarchy
+R21.2,Net-(Q5-E2),Net-(Q5-E2),
+R22.1,/adim/A_PASS,/adim/A_PASS,
+R22.2,/adim/SET,/adim/SET,
+R23.1,Net-(R23-Pad1),Net-(R23-Pad1),
+R23.2,Net-(Q4-B),Net-(Q4-B),
+R24.1,/adim/VCC,/VCC,Sheet hierarchy
+R24.2,GND,GND,"Same pin, net membership updated"
+R25.1,/adim/SET,/adim/SET,
+R25.2,GND,GND,"Same pin, net membership updated"
+R26.1,/adim/FB_I,/adim/FB_I,
+R26.2,GND,GND,"Same pin, net membership updated"
+R27.1,Net-(Q5-C2),Net-(Q5-C2),
+R27.2,/adim/CSH,/CSH,Sheet hierarchy
+R28.1,Net-(Q6-S),/input_protection/VIN_RP,Net name only
+R28.2,Net-(Q7-S),/input_protection/VSN,Net name only
+R29.1,Net-(U3-UV),Net-(U3-UV),
+R29.2,Net-(Q6-S),/input_protection/VIN_RP,Net name only
+R30.1,Net-(U3-FLB),Net-(U3-FLB),
+R30.2,/input_protection/VCC_PROT,/VCC_PROT,Sheet hierarchy
+R31.1,Net-(U3-GATE),Net-(U3-GATE),
+R31.2,Net-(Q7-G),Net-(Q7-G),
+R32.1,Net-(Q6-G),Net-(Q6-G),
+R32.2,/input_protection/RPFG,/input_protection/RPFG,
+R33.1,GND,GND,"Same pin, net membership updated"
+R33.2,Net-(U3-UV),Net-(U3-UV),
+R34.1,GND,GND,"Same pin, net membership updated"
+R34.2,Net-(U3-FLB),Net-(U3-FLB),
+R35.1,Net-(U3-OV),Net-(U3-OV),
+R35.2,Net-(Q6-S),/input_protection/VIN_RP,Net name only
+R36.1,Net-(U3-FB_PG),Net-(U3-FB_PG),
+R36.2,/input_protection/VCC_PROT,/VCC_PROT,Sheet hierarchy
+R37.1,GND,GND,"Same pin, net membership updated"
+R37.2,Net-(U3-OV),Net-(U3-OV),
+R38.1,GND,GND,"Same pin, net membership updated"
+R38.2,Net-(U3-FB_PG),Net-(U3-FB_PG),
+R39.1,Net-(U3-ISET),Net-(U3-ISET),
+R39.2,/input_protection/VCAP,/input_protection/VCAP,
+R40.1,GND,GND,"Same pin, net membership updated"
+R40.2,Net-(U3-ISET),Net-(U3-ISET),
+R41.1,/input_protection/EN,/input_protection/EN,
+R41.2,/input_protection/VCAP,/input_protection/VCAP,
+R42.1,/input_protection/PWRGD,/input_protection/PWRGD,
+R42.2,/input_protection/VCAP,/input_protection/VCAP,
+R43.1,/input_protection/FAULT,/input_protection/FAULT,
+R43.2,/input_protection/VCAP,/input_protection/VCAP,
+SW1.1,unconnected-(SW1-Pad1),GND,Reset ground
+SW1.2,/input_protection/EN,/input_protection/EN,
+TH1.1,/NTC,/NTC,
+TH1.2,/NTC_RET,/NTC_RET,
+TP1.1,/VBOOST,/VBOOST,"Same pin, net membership updated"
+TP2.1,/UV_DIV,/UV_DIV,
+TP3.1,/VCC,/VCC,Sheet hierarchy
+TP4.1,Net-(D4-A2),/input_protection/VIN_RAW,Net name only
+TP5.1,GND,GND,"Same pin, net membership updated"
+U1.1,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+U1.2,/BATT_PROT,/VCC_PROT,Sheet hierarchy
+U1.3,Net-(U1-COMP),Net-(U1-COMP),
+U1.4,/CSH,/CSH,Sheet hierarchy
+U1.5,/RCT,/RCT,
+U1.6,GND,GND,"Same pin, net membership updated"
+U1.7,/OVP,/OVP,
+U1.8,Net-(U1-nDIM),/nDIM,Net name only
+U1.9,/DDRV,/DDRV,
+U1.10,GND,GND,"Same pin, net membership updated"
+U1.11,/GATE,/GATE,
+U1.12,/VCC,/VCC,Sheet hierarchy
+U1.13,/SENSE,/SENSE,
+U1.14,unconnected-(U1-RPD-Pad14),unconnected-(U1-RPD-Pad14),
+U1.15,/HSP,/HSP,
+U1.16,/HSN,/HSN,
+U1.17,GND,GND,"Same pin, net membership updated"
+U2.1,Net-(R23-Pad1),Net-(R23-Pad1),
+U2.2,GND,GND,"Same pin, net membership updated"
+U2.3,/adim/SET,/adim/SET,
+U2.4,/adim/FB_I,/adim/FB_I,
+U2.5,/adim/VCC,/VCC,Sheet hierarchy
+U3.1,/input_protection/VCAP,/input_protection/VCAP,
+U3.2,Net-(U3-ISET),Net-(U3-ISET),
+U3.3,Net-(U3-UV),Net-(U3-UV),
+U3.4,Net-(U3-OV),Net-(U3-OV),
+U3.5,/input_protection/EN,/input_protection/EN,
+U3.6,/input_protection/FAULT,/input_protection/FAULT,
+U3.7,GND,GND,"Same pin, net membership updated"
+U3.8,Net-(U3-TIMER),Net-(U3-TIMER),
+U3.9,Net-(U3-TIMER_OFF),Net-(U3-TIMER_OFF),
+U3.10,Net-(U3-FB_PG),Net-(U3-FB_PG),
+U3.11,Net-(U3-FLB),Net-(U3-FLB),
+U3.12,/input_protection/PWRGD,/input_protection/PWRGD,
+U3.13,Net-(U3-GATE),Net-(U3-GATE),
+U3.14,Net-(Q7-S),/input_protection/VSN,Net name only
+U3.15,Net-(Q6-S),/input_protection/VIN_RP,Net name only
+U3.16,/input_protection/RPFG,/input_protection/RPFG,
+U3.17,GND,GND,"Same pin, net membership updated"
