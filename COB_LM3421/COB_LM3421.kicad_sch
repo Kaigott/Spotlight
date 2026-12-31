@@ -3860,16 +3860,16 @@
 		(uuid "12b58c8e-c2ec-4769-bdcf-d4fdc6aeb2ff")
 	)
 	(junction
+		(at 125.73 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "130bd5c2-c25c-453d-91ce-f08fd88c7977")
+	)
+	(junction
 		(at 90.17 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13941f74-ff27-46c6-8e19-da28bf09e055")
-	)
-	(junction
-		(at 88.9 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c98ae84-26f3-4f9f-9dba-08c4b0ffb054")
 	)
 	(junction
 		(at 219.71 43.18)
@@ -3974,6 +3974,12 @@
 		(uuid "87259049-c1e2-4676-b874-0502c6855e01")
 	)
 	(junction
+		(at 114.3 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8732f40b-0662-4d65-b908-f7f44475eaf0")
+	)
+	(junction
 		(at 107.95 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4046,6 +4052,12 @@
 		(uuid "c9a69942-7d07-457e-a3f4-d7de78db4d16")
 	)
 	(junction
+		(at 173.99 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd51f810-6152-4e36-8afb-780fc1781c06")
+	)
+	(junction
 		(at 120.65 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4062,6 +4074,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e037741b-e681-46e4-9dd5-6bbf9d6f302c")
+	)
+	(junction
+		(at 309.88 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e24fd29b-c47d-4048-955f-9d55a0e58b1f")
 	)
 	(junction
 		(at 367.03 149.86)
@@ -4209,6 +4227,16 @@
 			(type default)
 		)
 		(uuid "02dfa3a9-435a-4810-acbc-2568199dee3f")
+	)
+	(wire
+		(pts
+			(xy 173.99 92.71) (xy 175.26 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03adeda9-6223-46c9-b966-1b3eda7cb53e")
 	)
 	(wire
 		(pts
@@ -4382,6 +4410,16 @@
 	)
 	(wire
 		(pts
+			(xy 309.88 35.56) (xy 312.42 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "157ff7c7-b585-4fdf-ad1d-39c27c926f1d")
+	)
+	(wire
+		(pts
 			(xy 121.92 171.45) (xy 121.92 173.99)
 		)
 		(stroke
@@ -4462,16 +4500,6 @@
 			(type default)
 		)
 		(uuid "1f27c7e5-46a0-4805-8196-06bf64cfaad6")
-	)
-	(wire
-		(pts
-			(xy 88.9 106.68) (xy 88.9 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fdfeed7-5064-4794-a819-0c250cd9d921")
 	)
 	(wire
 		(pts
@@ -4612,6 +4640,16 @@
 			(type default)
 		)
 		(uuid "3209f4f0-836d-5802-ba72-e095746621fb")
+	)
+	(wire
+		(pts
+			(xy 331.47 35.56) (xy 331.47 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c9cc6e-b39c-40c4-bd30-e05adc711d0d")
 	)
 	(wire
 		(pts
@@ -4866,7 +4904,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 92.71) (xy 175.26 92.71)
+			(xy 172.72 92.71) (xy 173.99 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5276,6 +5314,16 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 35.56) (xy 331.47 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86380012-7cfe-4041-a9f8-ba1bdc0e05a6")
+	)
+	(wire
+		(pts
 			(xy 59.69 43.18) (xy 76.2 43.18)
 		)
 		(stroke
@@ -5283,6 +5331,16 @@
 			(type default)
 		)
 		(uuid "874a17a8-fec4-4764-9d31-c40cb98effde")
+	)
+	(wire
+		(pts
+			(xy 294.64 35.56) (xy 309.88 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8766832c-9688-48a7-a363-4ae98c9f5ea6")
 	)
 	(wire
 		(pts
@@ -5324,6 +5382,16 @@
 			(color 91 143 160 1)
 		)
 		(uuid "8cd015a4-6d39-55ad-b3e1-9ee1ced6a959")
+	)
+	(wire
+		(pts
+			(xy 309.88 38.1) (xy 309.88 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f468e34-b373-4c1c-8919-fcc011986921")
 	)
 	(wire
 		(pts
@@ -5394,16 +5462,6 @@
 			(type default)
 		)
 		(uuid "9ede4e6f-c857-48f2-9554-2f2eccb7ede6")
-	)
-	(wire
-		(pts
-			(xy 86.36 106.68) (xy 88.9 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a04a34da-28ca-478c-b867-6033fb81c776")
 	)
 	(wire
 		(pts
@@ -5504,6 +5562,16 @@
 			(type default)
 		)
 		(uuid "ac89c32d-c6c8-4ff5-96a1-c9f7d1341df1")
+	)
+	(wire
+		(pts
+			(xy 312.42 38.1) (xy 309.88 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aebd7add-2de7-4b56-b2c7-13ea0a17867c")
 	)
 	(wire
 		(pts
@@ -5657,16 +5725,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 109.22) (xy 99.06 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c739e931-c426-4c45-a8ce-475af8d6e4d8")
-	)
-	(wire
-		(pts
 			(xy 85.09 121.92) (xy 85.09 127)
 		)
 		(stroke
@@ -5804,16 +5862,6 @@
 			(type default)
 		)
 		(uuid "e5ec97e4-cea8-4b06-a50c-4deb043b9533")
-	)
-	(wire
-		(pts
-			(xy 86.36 109.22) (xy 88.9 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6c235d4-123c-4f40-8610-bae6ca0b4df7")
 	)
 	(wire
 		(pts
@@ -6117,7 +6165,7 @@
 		(uuid "b23809f6-3759-5243-badc-c27c9139b293")
 	)
 	(label "VBOOST"
-		(at 99.06 109.22 180)
+		(at 77.47 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6225,6 +6273,16 @@
 			(justify left bottom)
 		)
 		(uuid "f5af5b4b-8738-49c2-80cc-077b5b71297a")
+	)
+	(label "VCC_PROT"
+		(at 294.64 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8fe8fea-edcf-455b-b218-f171fcd25461")
 	)
 	(label "ADIM"
 		(at 45.72 102.87 180)
@@ -6557,6 +6615,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 125.73 160.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1dab4d9b-f3e9-4ce2-84ea-28dd99379a85")
+		(property "Reference" "TP13"
+			(at 129.54 158.242 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 133.35 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 125.73 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 125.73 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b1dd73e-6caa-4e32-9db6-31479ebcab7f")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 48.26 90.17 0)
 		(unit 1)
@@ -6853,6 +6988,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 114.3 160.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2854d660-bf5b-4d81-9372-373af90cb20a")
+		(property "Reference" "TP12"
+			(at 110.998 158.242 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 106.68 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 114.3 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 114.3 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f09ab20e-6e31-422e-ba99-2e465aab15f0")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky_Dual_CommonCathode_AKA_Parallel")
 		(at 207.01 43.18 0)
 		(unit 1)
@@ -7070,7 +7282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "lm3429:WSL2512_1.65x3.68_P5.71"
 			(at 182.88 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7677,6 +7889,83 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 173.99 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a1590e0-2852-4f3a-ac5d-0dff8c38deaa")
+		(property "Reference" "TP10"
+			(at 173.99 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 173.99 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 173.99 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 173.99 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2942640a-0cc7-4aa8-a7a9-2cad06cd784f")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -8649,6 +8938,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky_AAK")
+		(at 317.5 35.56 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cdc6e65-fc53-4f0e-8e19-f7faf37280f8")
+		(property "Reference" "D3"
+			(at 316.611 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FSV8100V"
+			(at 316.611 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-277A"
+			(at 317.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/fsv8100v-d.pdf"
+			(at 317.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "OVP steering diode. Tie TO-277A pins 1 and 2 to VBOOST, tab 3 to R10.1."
+			(at 317.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "9d8c0d16-6b8d-4972-a635-de067f534515")
+		)
+		(pin "1"
+			(uuid "a67a1266-6bfd-4209-a64e-b88a452ea2eb")
+		)
+		(pin "2"
+			(uuid "92eac624-6e95-4bcc-bf2e-de373c0fa8a4")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 168.91 92.71 90)
 		(unit 1)
@@ -8990,6 +9362,83 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
 					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 120.65 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8209c8ff-0ae7-44ad-bcb7-49338165a5f0")
+		(property "Reference" "TP9"
+			(at 120.65 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 120.65 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 120.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 120.65 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ac28fa1-13df-40fc-919f-23c7cec31e06")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -10487,6 +10936,83 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 367.03 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c07438d6-75f2-4ec6-bb71-ea5161e12ba8")
+		(property "Reference" "TP11"
+			(at 367.03 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 367.03 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 367.03 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 367.03 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 367.03 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8631335e-c25c-436f-9d52-ccdcab8cab3d")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -12406,89 +12932,6 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
 					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky_AAK")
-		(at 81.28 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fdb0fc71-1866-4ff7-9b1f-49787bb869ff")
-		(property "Reference" "D3"
-			(at 82.169 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FSV8100V"
-			(at 82.169 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-277A"
-			(at 81.28 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/fsv8100v-d.pdf"
-			(at 81.28 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "OVP steering diode. Tie TO-277A pins 1 and 2 to VBOOST, tab 3 to R10.1."
-			(at 81.28 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "f81e455c-5fe0-4dd5-85f9-7e47e7533eff")
-		)
-		(pin "1"
-			(uuid "9cd43742-cade-454a-b424-dc41471cd074")
-		)
-		(pin "2"
-			(uuid "cdd58567-7bca-44a0-97b4-56cd5367c738")
-		)
-		(instances
-			(project "COB_LM3421"
-				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
-					(reference "D3")
 					(unit 1)
 				)
 			)

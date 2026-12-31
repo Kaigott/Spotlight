@@ -2038,6 +2038,12 @@
 		(uuid "34b01365-9cf9-4998-adbc-32c355c24c39")
 	)
 	(junction
+		(at 77.47 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43c82b8b-8da3-4c9a-ae53-fbd69926d15e")
+	)
+	(junction
 		(at 35.56 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2048,6 +2054,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c221b6a-89c7-42fc-9b10-ca1d6536580c")
+	)
+	(junction
+		(at 116.84 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f2f7fc7-21a5-4186-9ded-25521937a727")
 	)
 	(junction
 		(at 161.29 120.65)
@@ -2090,6 +2102,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7df53481-992c-427d-9d62-782dddace78d")
+	)
+	(junction
+		(at 38.1 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9288d871-6632-48d9-9d60-e444292fa0fe")
 	)
 	(junction
 		(at 237.49 48.26)
@@ -2317,6 +2335,26 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 156.21) (xy 69.85 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d3c414b-e532-48fc-8a3b-5d56ee51522d")
+	)
+	(wire
+		(pts
+			(xy 38.1 156.21) (xy 34.29 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20a67ec8-d4c9-4b1e-8fce-d6e8a9e5ee4a")
+	)
+	(wire
+		(pts
 			(xy 162.56 48.26) (xy 163.83 48.26)
 		)
 		(stroke
@@ -2398,7 +2436,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 156.21) (xy 69.85 156.21)
+			(xy 83.82 156.21) (xy 77.47 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2500,7 +2538,17 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 156.21) (xy 34.29 156.21)
+			(xy 243.84 33.02) (xy 237.49 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a8d856f-7dec-4a18-9a8d-d5c5edd6502d")
+	)
+	(wire
+		(pts
+			(xy 48.26 156.21) (xy 38.1 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2591,7 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 156.21) (xy 109.22 156.21)
+			(xy 123.19 156.21) (xy 116.84 156.21)
 		)
 		(stroke
 			(width 0)
@@ -2721,6 +2769,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 33.02) (xy 237.49 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd61405-3715-423c-af96-4ecd9c2a2de2")
+	)
+	(wire
+		(pts
 			(xy 205.74 105.41) (xy 205.74 120.65)
 		)
 		(stroke
@@ -2748,6 +2806,16 @@
 			(type default)
 		)
 		(uuid "72726fb0-0494-4ace-8a63-e4c9fa408327")
+	)
+	(wire
+		(pts
+			(xy 241.3 35.56) (xy 243.84 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "792289cb-89af-4b83-9f4e-dff22560147d")
 	)
 	(wire
 		(pts
@@ -2818,6 +2886,26 @@
 			(type default)
 		)
 		(uuid "90f8af46-2977-491f-9a17-5a4a9988ae37")
+	)
+	(wire
+		(pts
+			(xy 116.84 156.21) (xy 109.22 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9188881b-1c40-4150-a8ef-09f4555d30a0")
+	)
+	(wire
+		(pts
+			(xy 241.3 38.1) (xy 241.3 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92278ec8-ee22-421b-baec-b7eeedaf5f1c")
 	)
 	(wire
 		(pts
@@ -3598,6 +3686,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 38.1 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09d0cc1c-48db-4f9b-bca0-3f55798c23ec")
+		(property "Reference" "TP6"
+			(at 38.1 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 38.1 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 38.1 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 38.1 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b0ee490-2bea-4868-be51-08a480a886bd")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 205.74 48.26 0)
 		(unit 1)
@@ -4138,6 +4303,84 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
 					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 241.3 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a9b78d0-d0e8-4c28-8ede-5a93e9b12a75")
+		(property "Reference" "#PWR025"
+			(at 241.3 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 241.3 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0154de57-e61b-4fb4-8947-a36e733c4f30")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -4728,6 +4971,88 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 248.92 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64703628-d691-4110-85f5-880f2a035816")
+		(property "Reference" "J4"
+			(at 251.46 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 251.46 35.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0212_2x01_P3.00mm_Vertical"
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 248.92 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13f843a6-6ac2-4afc-b4c5-12cd763a1d6f")
+		)
+		(pin "2"
+			(uuid "8d3ed410-9676-4c74-855d-f11290ea4cbe")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -5507,6 +5832,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 116.84 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9874837e-dbbe-45fb-acd4-7e9d7dcc794c")
+		(property "Reference" "TP8"
+			(at 116.84 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 116.84 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 116.84 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 116.84 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47922322-6c78-4f45-b998-54995447d3b3")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 171.45 62.23 180)
 		(unit 1)
@@ -6279,6 +6681,83 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
 					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 77.47 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f27082fd-69c8-4b3f-b897-8ff316074fc9")
+		(property "Reference" "TP7"
+			(at 77.47 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBOOST"
+			(at 77.47 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 77.47 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.5 mm probe pad"
+			(at 77.47 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "368ecc99-7346-4df6-9305-c0f1d9a7d83c")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
