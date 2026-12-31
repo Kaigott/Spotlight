@@ -6,11 +6,11 @@
 	(paper "A")
 	(title_block
 		(title "Analog current trim")
-		(date "2026-12-29")
+		(date "2026-12-30")
 		(rev "J")
 		(company "COB driver   /   Bridgelux BXRE-40G6500-C-83")
 		(comment 1 "14–42 V DC    |    50.7 V at 1.33 A nominal")
-		(comment 2 "Schematic review only    |    PCB update required")
+		(comment 2 "PCB review copy    |    Bench validation pending")
 	)
 	(lib_symbols
 		(symbol "Amplifier_Operational:OPA197xDBV"
@@ -2234,6 +2234,16 @@
 			(type default)
 		)
 		(uuid "a496ddd3-dbcc-4c3d-857c-39f348bc2f62")
+	)
+	(wire
+		(pts
+			(xy 45.72 73.66) (xy 64.77 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad259ef7-7ae9-4098-a94f-6fd0da213162")
 	)
 	(wire
 		(pts

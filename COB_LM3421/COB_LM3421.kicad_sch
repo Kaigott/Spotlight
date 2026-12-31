@@ -6,11 +6,11 @@
 	(paper "B")
 	(title_block
 		(title "LM3421 boost and LED control")
-		(date "2026-12-29")
+		(date "2026-12-30")
 		(rev "J")
 		(company "COB driver   /   Bridgelux BXRE-40G6500-C-83")
 		(comment 1 "14–42 V DC    |    50.7 V at 1.33 A nominal")
-		(comment 2 "Schematic review only    |    PCB update required")
+		(comment 2 "PCB review copy    |    Bench validation pending")
 	)
 	(lib_symbols
 		(symbol "COB:LM3421MH"
@@ -3153,7 +3153,7 @@
 		)
 		(uuid "1eaa57de-e4fa-52a0-8b08-6847fcb46d98")
 	)
-	(text "Trip ≈ 60.3 V + Vf"
+	(text "Trip ≈ 60.3 V"
 		(exclude_from_sim no)
 		(at 63.5 156.591 0)
 		(effects
@@ -3380,7 +3380,7 @@
 		)
 		(uuid "6c81e6a1-2c4f-527b-9563-f3d07b36f09e")
 	)
-	(text "Reset ≈ 58.0 V + Vf"
+	(text "Reset ≈ 58.0 V"
 		(exclude_from_sim no)
 		(at 63.5 162.052 0)
 		(effects
@@ -3392,7 +3392,7 @@
 		)
 		(uuid "6df0791e-0ce7-5d73-9a11-710a774e6ee4")
 	)
-	(text "PWM low opens Q2. The battery can still charge VBOOST through L1 and D1."
+	(text "PWM low opens Q2. D3 and the L1–D1 path can still charge VBOOST."
 		(exclude_from_sim no)
 		(at 171.45 167.64 0)
 		(effects
@@ -3564,7 +3564,7 @@
 		)
 		(uuid "a91d593a-22be-5a1f-948a-96d63fe907c1")
 	)
-	(text "OVP with D3"
+	(text "OVP at TP1"
 		(exclude_from_sim no)
 		(at 63.5 151.13 0)
 		(effects
@@ -6635,7 +6635,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "CSH"
 			(at 133.35 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -6887,107 +6887,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:SiR696DP")
-		(at 381 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "255ef7a3-8ddf-4f49-a020-737f6c5ce5a3")
-		(property "Reference" "Q2"
-			(at 387.35 148.2725 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SiR606DP"
-			(at 387.35 151.4475 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:PowerPAK_SO-8_Single"
-			(at 381 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/65147/sir606dp.pdf"
-			(at 381 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100 V PWM disconnect. Isolate cathode. SiR696DP symbol shares the same pin map."
-			(at 381 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SIR606DP-T1-GE3"
-			(at 381 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e43c6299-e897-43d9-880e-532bc20f7f22")
-		)
-		(pin "2"
-			(uuid "769d356a-c82c-4864-b0e1-b3f591a41391")
-		)
-		(pin "3"
-			(uuid "e60a8622-d63c-498a-957e-e87af678f3ed")
-		)
-		(pin "4"
-			(uuid "04fb4c98-fc8c-4d74-9855-9a4518a142e8")
-		)
-		(pin "5"
-			(uuid "71edc8ce-ae02-4ab6-a211-8cacdc7e88de")
-		)
-		(instances
-			(project "COB_LM3421"
-				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
-					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 114.3 160.02 90)
 		(unit 1)
@@ -7008,7 +6907,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "COMP"
 			(at 106.68 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -7915,7 +7814,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "Q1_GATE"
 			(at 173.99 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8969,7 +8868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-277A"
+		(property "Footprint" "lm3429:TO-277A_FSV8100V"
 			(at 317.5 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -8991,7 +8890,7 @@
 				)
 			)
 		)
-		(property "Description" "OVP steering diode. Tie TO-277A pins 1 and 2 to VBOOST, tab 3 to R10.1."
+		(property "Description" "Boost bypass diode. Pins 1 and 2 to VCC_PROT, tab 3 to VBOOST."
 			(at 317.5 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9388,7 +9287,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "VCC_PROT"
 			(at 120.65 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -10772,7 +10671,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SiR606DP"
+		(property "Value" "SiR5110DP"
 			(at 186.69 94.2975 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10794,7 +10693,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/65147/sir606dp.pdf"
+		(property "Datasheet" "https://www.vishay.com/docs/62154/sir5110dp.pdf"
 			(at 180.34 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -10805,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Description" "100 V power switch. SiR696DP symbol shares the same pin map."
+		(property "Description" "100 V power switch."
 			(at 180.34 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -10816,7 +10715,7 @@
 				)
 			)
 		)
-		(property "MPN" "SIR606DP-T1-GE3"
+		(property "MPN" "SIR5110DP-T1-RE3"
 			(at 180.34 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -10962,7 +10861,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "DIM_G"
 			(at 367.03 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11216,6 +11115,107 @@
 			(project "COB_LM3421"
 				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:SiR696DP")
+		(at 381 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca8b6816-913e-4404-b3b6-46ca3a51bf8a")
+		(property "Reference" "Q2"
+			(at 387.35 148.2725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SiR5110DP"
+			(at 387.35 151.4475 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:PowerPAK_SO-8_Single"
+			(at 381 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/62154/sir5110dp.pdf"
+			(at 381 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V power switch."
+			(at 381 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SIR5110DP-T1-RE3"
+			(at 381 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "314064bd-2793-459b-95b4-c1fda24fd1da")
+		)
+		(pin "2"
+			(uuid "7a8f9929-b29f-4d29-83bd-f757625d5c85")
+		)
+		(pin "3"
+			(uuid "16545f8e-6012-4045-ae2e-f4620b0e1019")
+		)
+		(pin "4"
+			(uuid "34ee5ee7-3e4c-4af7-9267-6f8a088216b5")
+		)
+		(pin "5"
+			(uuid "ba9e3038-c3ac-4ec8-9a36-5e155fe81fcb")
+		)
+		(instances
+			(project "COB_LM3421"
+				(path "/60b946bd-6072-4d26-99b2-08bd8604fc8c"
+					(reference "Q2")
 					(unit 1)
 				)
 			)

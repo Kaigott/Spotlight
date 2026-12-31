@@ -1,0 +1,93 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-30T20:43:09",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/60b946bd-6072-4d26-99b2-08bd8604fc8c",
+            "violations": [
+                {
+                    "description": "Label not connected",
+                    "items": [
+                        {
+                            "description": "Label 'A_PASS'",
+                            "pos": {
+                                "x": 52.07,
+                                "y": 73.66
+                            },
+                            "uuid": "fbeab778-da94-44a1-99ec-24114aae3cc1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 5.08 mm",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 73.66
+                            },
+                            "uuid": "20cd225c-3811-46c5-9eb7-4f80e3fe106e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                }
+            ]
+        },
+        {
+            "path": "/adim/",
+            "uuid_path": "/60b946bd-6072-4d26-99b2-08bd8604fc8c/03ff02e1-32f4-488f-abb1-bf5f34369a98",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 Pin 2 [S, Passive, Line]",
+                            "pos": {
+                                "x": 45.72,
+                                "y": 73.66
+                            },
+                            "uuid": "d7d0d42a-4e2d-42e4-8552-73bf4954ff33"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        },
+        {
+            "path": "/input_protection/",
+            "uuid_path": "/60b946bd-6072-4d26-99b2-08bd8604fc8c/bb3a2c16-a586-4110-8edc-57bd89b11ca1",
+            "violations": []
+        }
+    ],
+    "source": "COB_LM3421.kicad_sch"
+}

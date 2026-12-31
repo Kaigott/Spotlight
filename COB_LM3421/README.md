@@ -1,13 +1,20 @@
-# COB driver • Rev J
+# COB LM3421 • Rev J • reviewed copy
+Open COB_LM3421.kicad_pro in KiCad 10 with the standard symbol and footprint libraries installed. Keep the local library tables, COB.kicad_sym and lm3429.pretty with the project. This is a separate working copy based on the uploaded driver ZIP. The controller PCB was outside the review. The input ZIP remains unchanged. Earlier reports, backup archives, generated outputs and editor state are omitted. The title blocks retain Rev J and identify this review copy.
 
-**Schematic only. Do not order the legacy PCB.** The active project contains the 14–42 V LM3421 driver, analog current trim and ADM1270 protection. The controller and a revised layout are outside this project.
+## Before applying power
+Read Review/COB_LM3421_review.pdf. This is an engineering prototype. Verify thermal protection and hot-swap stress before continuous full power. Check the panel cable, controller rating, wiring and branch protection. No fuse, heat spreader, firmware or fan control was added. Do not interchange the two Micro-Fit plugs.
 
-1. Extract the complete archive to a new directory. Keep it separate from the old board directory.
-2. Open `COB_LM3421.kicad_pro` with KiCad 10.0.8 and the standard KiCad 10 symbol and footprint libraries. Open the root schematic and double-click the two child sheet boxes to navigate.
-3. Review `RevJ_changes.md` and the files in `Review`. The BOM marks proposed additions. Reconcile parts by function and pin mapping before using any prior placement. A new layout or a dedicated migration of the prior board is necessary.
+* J3 takes fused battery power. Pin 1 is positive and pin 2 is ground.
+* J4 supplies protected, unregulated pack voltage. Pin 1 is VCC_PROT and pin 2 is GND. A proposed part number is included based on the footprint. The unit defaults to a separate controller powered from this rail. Confirm controller input capacitance, fan inrush, fuse coordination and reverse feed through USB or I/O.
+* J2 drives the COB. Pin 1 is the anode and pin 2 is the switched cathode. Keep the cathode isolated from ground. Do not connect or remove the load under power. Verify TP1 has discharged before service.
+* J1 is PWM, GND, ADIM, NTC, NTC_RET in pin order. Keep PWM low at startup. The controller must start and supervise cooling before enabling the lamp.
 
-J1 is the five-pin JST control port. J2 goes to the COB. J3 is the fused DC input. The legacy PCB exchanges the roles of J1 and J3. Do not connect a battery to the JST.
+## Records
+COB_LM3421_schematic.pdf was freshly exported from the three sheets. BOM_reviewed.csv retains earlier sourcing suggestions, reconciles current values and footprints and includes J4 and all test pads. It is a working BOM, without a new availability or supplier qualification review. The four PCB mounting holes are excluded. D3 uses the included local KiCad TO-277A adaptation for onsemi case 340BQ. The other five local footprints were retained.
 
-## Library attribution
+Review/Layout_changes.csv lists component changes, all modified or added tracks, vias, pad changes and the missing schematic wire in mm. Reference_positions.csv covers the independent silkscreen edits. Test_points.csv maps the corrected hidden values. The updated legends and group locator can be inspected in Front_silkscreen.png. DRC and ERC records include original and reviewed projects. The original DRC counted 11 copper or mask errors and six reported missing connections, plus 186 silkscreen warnings and the one U3 library warning. No custom rule exclusions were added. Changes to explanatory text cover D3, OVP, J4 and review status. No passive or semiconductor electrical value was changed.
 
-The project library includes derivatives of KiCad's Device D_Schottky symbol and TO-263-2, TO-277A and R_2512_6332Metric footprints. Original work by the KiCad Library team and contributors is under [CC BY-SA 4.0 with the KiCad libraries exception](https://www.kicad.org/libraries/license/). Adaptations use the same license and exception. Changes include stacked anodes, manufacturer-specific lands and package metadata. The project tables use relative paths. Optional KiCad 3D models are separate from these library files.
+## How to read the model files
+Copper_paths.csv uses mW and an equivalent mV obtained from loss divided by the sum of injected currents. It is not a point-to-point probe voltage on a branched net. Peak windows cover 1 mm². RAW, RP, VSN and PROT follow the battery feed from J3 through Q6, R28 and Q7. CTRLonly is a separate J4-only case. D3path is an alternate 10 A bypass charging pulse, not a continuous operating condition. SWon and SWoff use RMS phase currents. OUTac places the AC return in C5 and C6 as an example. Q2ret and R9ret are local returns to the vias. The single-plane approximation omits high-frequency loop inductance, via resistance, connection resistance and current sharing through the other ground layers. The J4-only return check is an alternative case. Avoid adding those alternatives into the operating total.
+
+Thermal_scenarios.csv gives rises above local ambient in K. The h values in W/(m² K) are illustrative heat transfer coefficients. The backplate flag is 1 for a 20 mm square insulating pad and separate heat sink as described in the report. No mechanical changes have been made. Copper on the face of the board was averaged in 0.5 mm cells with a copper fraction exponent of 1.3. The approximation has no enclosure or 3D air model and omits package junctions, contact resistances and some secondary losses. It is useful for ranking hot spots. No numerical model can establish the actual junction temperatures without power, airflow and temperature measurements.

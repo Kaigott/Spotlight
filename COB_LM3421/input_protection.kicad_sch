@@ -6,11 +6,11 @@
 	(paper "A")
 	(title_block
 		(title "ADM1270 battery protection")
-		(date "2026-12-29")
+		(date "2026-12-30")
 		(rev "J")
 		(company "COB driver   /   Bridgelux BXRE-40G6500-C-83")
 		(comment 1 "14–42 V DC    |    50.7 V at 1.33 A nominal")
-		(comment 2 "Schematic review only    |    PCB update required")
+		(comment 2 "PCB review copy    |    Bench validation pending")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -1708,7 +1708,7 @@
 		)
 		(uuid "0b9b89e2-bfc0-5467-930d-d99796272160")
 	)
-	(text "Q7 feeds VCC_PROT on sheet 1."
+	(text "J4    /    1 VCC_PROT    2 GND"
 		(exclude_from_sim no)
 		(at 195.58 34.29 0)
 		(effects
@@ -3706,7 +3706,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "EN"
 			(at 38.1 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -5852,7 +5852,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "FAULT"
 			(at 116.84 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6707,7 +6707,7 @@
 				)
 			)
 		)
-		(property "Value" "VBOOST"
+		(property "Value" "PWRGD"
 			(at 77.47 148.59 0)
 			(hide yes)
 			(show_name no)
