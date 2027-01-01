@@ -1,0 +1,13 @@
+DMX control Rev K | 01 Jan 2027 | KiCad 10.0.8
+Incoming report 1 error, 5 warnings, 37 PCB parity issues. See Incoming.erc and Incoming.drc.
+Final ERC 0 errors and 0 warnings with project rules. See ignored checks in Controller.erc.
+Final DRC 0 violations, 0 footprint parity errors, 432 intentionally unconnected items.
+0 copper tracks, arcs and vias. 6 keepouts. 197 footprints including 4 mounting holes.
+All 556 logical pins matched with PCB pad numbers and nets. Excludes unnumbered drills and SH anchors.
+All 32 U7 / U8 terminals passed expected net, pitch, pad size and pad center tests based on TI DBQ0016A.
+All 33 U2 pads match the uploaded pin nets. All 7 driver contact assignments matched driver export.
+No overlapping bounding rectangles on the same side across studies A, B and C. Study C installed.
+Run inside this directory's parent, with standard KiCad 10 symbols and footprints installed
+  kicad-cli sch erc --severity-all -o new.erc DMX_Control.kicad_sch
+  kicad-cli pcb drc --schematic-parity --severity-all --all-track-errors --refill-zones -o new.drc DMX_Control.kicad_pcb
+No routing, firmware validation, fabrication, EMC, safety or thermal qualification. See review for open issues.

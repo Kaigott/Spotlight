@@ -1,0 +1,14 @@
+COB_LM3421_latest(1).zip     |     KiCad 10.0.8
+Compared with the original using parsed S-expressions, removing only footprint model records.
+All remaining PCB data agree. 117 footprints, 390 track segments and 112 vias.
+SHA-256 of the common serialized board without models
+988673cc2c51926b2ea97a9fa65b88197e8fc85fe3a8be5b549acdf3488f9ec7
+
+Source and delivered schematics, byte-for-byte identical
+9f1a7784588e43708f8c4ef64af1f1da3bea87aa15a55ba3ec3d152a005645d7  COB_LM3421.kicad_sch
+211d60a67086c7a7fe9a1094ec9054a750e192fcbe3a92cfdf2ef43a88272b5f  adim.kicad_sch
+20bd8640347bfce085944c1c00498ada7bf2b09ebf00d71043671573e770c12b  input_protection.kicad_sch
+
+All 88 component footprints have local STEP references, including 4 DNP parts.
+The 13 test pads, 10 holes, two compliance symbols and two artwork footprints do not need solid models.
+U3 vs KiCad 10 installed LFCSP land pattern: after accounting for rotation and per-board teardrop settings, all 21 pad records match, including paste apertures. The silkscreen pin-1 indicator and corner marks differ.

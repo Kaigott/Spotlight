@@ -1,0 +1,86 @@
+** Drc report for COB_LM3421.kicad_pcb **
+** Created on 2026-12-31T13:06:58 **
+** Report includes: Errors **
+
+** Found 17 DRC violations **
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1805 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(152.4000 mm, 67.6500 mm): Track [/input_protection/RPFG] on F.Cu, length 4.5500 mm
+    @(150.2500 mm, 67.8992 mm): Zone [/input_protection/VIN_RP] on F.Cu, priority 7
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1805 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(151.9000 mm, 67.1500 mm): Track [/input_protection/RPFG] on F.Cu, length 0.7071 mm
+    @(150.2500 mm, 67.8992 mm): Zone [/input_protection/VIN_RP] on F.Cu, priority 7
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(137.0410 mm, 122.3050 mm): Track [/VCC] on F.Cu, length 5.4590 mm
+    @(140.4125 mm, 121.4500 mm): Pad 2 [/VBOOST] of R11 on F.Cu
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(133.9000 mm, 104.6000 mm): Track [/NTC_RET] on B.Cu, length 18.1500 mm
+    @(138.8000 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 6.2367 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(143.1300 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 4.4742 mm
+    @(146.8738 mm, 115.2035 mm): Track [/VCC_PROT] on B.Cu, length 3.3727 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(143.1300 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 4.4742 mm
+    @(143.3702 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 4.9547 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(135.8800 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 7.2500 mm
+    @(143.3702 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 4.9547 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(135.8800 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 7.2500 mm
+    @(138.8000 mm, 111.7000 mm): Via [/VCC_PROT] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(146.2937 mm, 115.4437 mm): Via [/RCT] on F.Cu - B.Cu
+    @(146.8738 mm, 115.2035 mm): Track [/VCC_PROT] on B.Cu, length 3.3727 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(146.2937 mm, 115.4437 mm): Via [/RCT] on F.Cu - B.Cu
+    @(143.3702 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 4.9547 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(142.7684 mm, 120.6518 mm): Track [/VBOOST] on F.Cu, length 7.9798 mm
+    @(143.7859 mm, 121.4318 mm): Pad 1 [/LED+] of R15 on F.Cu
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(134.3900 mm, 107.2900 mm): Track [/VCC_PROT] on B.Cu, length 14.7000 mm
+    @(133.9000 mm, 104.6000 mm): Track [/NTC_RET] on B.Cu, length 18.1500 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(134.3900 mm, 107.2900 mm): Track [/VCC_PROT] on B.Cu, length 14.7000 mm
+    @(133.2000 mm, 103.9000 mm): Track [/NTC_RET] on B.Cu, length 0.9899 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1971 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(142.7684 mm, 120.6518 mm): Track [/VBOOST] on F.Cu, length 7.9798 mm
+    @(144.6609 mm, 121.6318 mm): Teardrop [/LED+] on F.Cu
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(138.8000 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 6.2367 mm
+    @(135.8800 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 7.2500 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(138.8000 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 4.5702 mm
+    @(143.1300 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 4.4742 mm
+[clearance]: Clearance violation (rule '0.20 mm power separation screen' clearance 0.2000 mm; actual 0.1800 mm)
+    Rule: 0.20 mm power separation screen; error
+    @(138.8000 mm, 111.7000 mm): Track [/VCC_PROT] on B.Cu, length 4.5702 mm
+    @(135.8800 mm, 112.2800 mm): Track [/RCT] on B.Cu, length 7.2500 mm
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

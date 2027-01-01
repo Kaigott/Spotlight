@@ -1,0 +1,4 @@
+ROM product ID 0x453
+Expected STM32C031 family response. No flash was changed.
+Re-enter ROM before connecting in STM32CubeProgrammer.
+ 

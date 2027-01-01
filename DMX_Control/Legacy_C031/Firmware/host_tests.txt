@@ -1,0 +1,3 @@
+PB5 DMX status passed. Start slot 1 passed. All 65536 levels, timeout, wrap, rejects and mock AMC setup, ADC, 4096 DAC codes and light guards including zero battery, J11 enabled, disabled, stale, hot, open, short and invalid threshold.
+PB5 DMX status passed. Start slot 247 passed. All 65536 levels, timeout, wrap, rejects and mock AMC setup, ADC, 4096 DAC codes and light guards including zero battery, J11 enabled, disabled, stale, hot, open, short and invalid threshold.
+PB5 DMX status passed. Start slot 511 passed. All 65536 levels, timeout, wrap, rejects and mock AMC setup, ADC, 4096 DAC codes and light guards including zero battery, J11 enabled, disabled, stale, hot, open, short and invalid threshold.

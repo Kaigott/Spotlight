@@ -1,0 +1,14 @@
+﻿Metric,A,B,C,Scope
+HPWL,1649.57,1580.19,1519.82,See review for measurement definitions
+rear,40,40,45,See review for measurement definitions
+overlaps,0,0,0,See review for measurement definitions
+min gap,0.14,0.17,0.17,See review for measurement definitions
+sub02,29,2,2,See review for measurement definitions
+Fan clamps,43.92,34.88,17.2,J5.3-D18.1 J5.4-D20.1 J7.3-D19.1 J7.4-D21.1 J6.1-D14.1 J6.2-D15.1 J8.1-D16.1 J8.2-D17.1
+Fan bypass,22.19,19.68,19.6,U7.6-C22.1 U8.6-C25.1 U7.5-C22.2 U8.5-C25.2 U7.9-C23.2 U7.10-C23.1 U8.9-C26.2 U8.10-C26.1
+MCU,15.93,10.24,9.85,U2.4-C15.1 U2.5-C15.2 Y1.3-R23.1 R23.2-U2.2
+Buck input,7.25,7.25,7.34,C42.1-U13.3 C42.2-U13.4 C48.1-U14.3 C48.2-U14.4
+Switching,21.55,18.65,18.65,U13.5-L3.1 U14.5-L4.1 U13.5-C49.2 U13.6-C49.1 U14.5-C56.2 U14.6-C56.1
+Driver,33.9,16.73,15.78,J3.1-D8.1 J3.3-D9.1 J3.4-D10.1 J3.6-D11.1
+Fan rails,73.26,57.85,49.66,J5.2-C24.1 J7.2-C27.1 J5.2-F2.2 J7.2-F3.2 J5.2-D25.1 J7.2-D26.1
+Analog,41.76,27.94,27.94,R34.2-U2.9 R28.2-U2.12 R29.2-U2.13 R30.2-U2.14 R32.1-U2.8

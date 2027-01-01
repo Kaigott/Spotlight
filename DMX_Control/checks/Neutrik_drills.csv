@@ -1,0 +1,17 @@
+﻿Ref,Order code,Hole,Type,Pin net,Drawing lateral mm,Drawing depth mm,Drawing diameter mm,KiCad lateral mm,KiCad depth mm,KiCad drill mm,Center delta mm,KiCad X from left mm,KiCad Y from top mm,Drawing
+J2,NC5MAH1,1,thru_hole,/Ports/GND_ISO,6.98,17.78,1.6,6.98,17.78,1.6,0.0,17.78,16.0,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,2,thru_hole,/Ports/DMX_N,3.81,12.7,1.2,3.81,12.7,1.2,0.0,12.7,19.17,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,3,thru_hole,/Ports/DMX_P,0,17.78,1.2,0.0,17.78,1.2,0.0,17.78,22.98,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,4,thru_hole,/Ports/AUX_N,-3.81,12.7,1.2,-3.81,12.7,1.2,0.0,12.7,26.79,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,5,thru_hole,/Ports/AUX_P,-6.98,17.78,1.6,-6.98,17.78,1.6,0.0,17.78,29.96,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,G,thru_hole,/Ports/CHASSIS,0,12.7,1.2,0.0,12.7,1.2,0.0,12.7,22.98,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,Locator A,np_thru_hole,,3.81,8.89,1.6,3.81,8.89,1.6,0.0,8.89,19.17,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J2,NC5MAH1,Locator B,np_thru_hole,,-3.81,3.81,1.6,-3.81,3.81,1.6,0.0,3.81,26.79,https://www.neutrik.com/media/20013/download/Drawing%20NC5MAH1.pdf?v=1
+J9,NC5FAH1,1,thru_hole,/Ports/GND_ISO,-3.81,17.15,1.6,-3.81,17.15,1.6,0.0,17.15,61.79,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,2,thru_hole,/Ports/DMX_N,0,13.34,1.2,0.0,13.335,1.2,0.005,13.335,57.98,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,3,thru_hole,/Ports/DMX_P,0,17.15,1.2,0.0,17.15,1.2,0.0,17.15,57.98,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,4,thru_hole,/Ports/AUX_N,6.98,13.34,1.2,6.98,13.335,1.2,0.005,13.335,51.0,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,5,thru_hole,/Ports/AUX_P,3.81,17.15,1.6,3.81,17.15,1.6,0.0,17.15,54.17,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,G,thru_hole,/Ports/CHASSIS,-8.25,6.98,1.2,-8.25,6.98,1.2,0.0,6.98,66.23,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,Locator A,np_thru_hole,,3.81,8.89,1.6,3.81,8.89,1.6,0.0,8.89,54.17,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1
+J9,NC5FAH1,Locator B,np_thru_hole,,-3.81,3.81,1.6,-3.81,3.81,1.6,0.0,3.81,61.79,https://www.neutrik.com/media/19982/download/Drawing%20NC5FAH1.pdf?v=1

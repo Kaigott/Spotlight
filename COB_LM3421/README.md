@@ -1,20 +1,19 @@
-# COB LM3421 • Rev J • reviewed copy
-Open COB_LM3421.kicad_pro in KiCad 10 with the standard symbol and footprint libraries installed. Keep the local library tables, COB.kicad_sym and lm3429.pretty with the project. This is a separate working copy based on the uploaded driver ZIP. The controller PCB was outside the review. The input ZIP remains unchanged. Earlier reports, backup archives, generated outputs and editor state are omitted. The title blocks retain Rev J and identify this review copy.
+# COB LM3421 • Rev J • model-linked copy
 
-## Before applying power
-Read Review/COB_LM3421_review.pdf. This is an engineering prototype. Verify thermal protection and hot-swap stress before continuous full power. Check the panel cable, controller rating, wiring and branch protection. No fuse, heat spreader, firmware or fan control was added. Do not interchange the two Micro-Fit plugs.
+Open COB_LM3421.kicad_pro in KiCad 10. Keep models, graphics.pretty, lm3429.pretty, COB.kicad_sym and the project tables with the board. The three schematic files match the upload byte for byte. Only model records changed in the PCB data. The footprint table now resolves the existing artwork locally and locates the standard MountingHole and Symbol libraries. See checks/Identity.txt.
 
-* J3 takes fused battery power. Pin 1 is positive and pin 2 is ground.
-* J4 supplies protected, unregulated pack voltage. Pin 1 is VCC_PROT and pin 2 is GND. A proposed part number is included based on the footprint. The unit defaults to a separate controller powered from this rail. Confirm controller input capacitance, fan inrush, fuse coordination and reverse feed through USB or I/O.
-* J2 drives the COB. Pin 1 is the anode and pin 2 is the switched cathode. Keep the cathode isolated from ground. Do not connect or remove the load under power. Verify TP1 has discharged before service.
-* J1 is PWM, GND, ADIM, NTC, NTC_RET in pin order. Keep PWM low at startup. The controller must start and supervise cooling before enabling the lamp.
+## 3D and STEP
 
-## Records
-COB_LM3421_schematic.pdf was freshly exported from the three sheets. BOM_reviewed.csv retains earlier sourcing suggestions, reconciles current values and footprints and includes J4 and all test pads. It is a working BOM, without a new availability or supplier qualification review. The four PCB mounting holes are excluded. D3 uses the included local KiCad TO-277A adaptation for onsemi case 340BQ. The other five local footprints were retained.
+All 88 component locations, including four DNP options, have local colored STEP bodies. These are custom package approximations made for visualization. They do not establish fit, latch engagement, connector mating, lead tolerances, insulation, or cooling clearance. Test pads, bare holes and artwork need no added parts. Driver_render.png is a KiCad render. Driver_assembly.step excludes DNP components. For another export, use KiCad's STEP export with DNP parts excluded. A matching command from the project directory is
 
-Review/Layout_changes.csv lists component changes, all modified or added tracks, vias, pad changes and the missing schematic wire in mm. Reference_positions.csv covers the independent silkscreen edits. Test_points.csv maps the corrected hidden values. The updated legends and group locator can be inspected in Front_silkscreen.png. DRC and ERC records include original and reviewed projects. The original DRC counted 11 copper or mask errors and six reported missing connections, plus 186 silkscreen warnings and the one U3 library warning. No custom rule exclusions were added. Changes to explanatory text cover D3, OVP, J4 and review status. No passive or semiconductor electrical value was changed.
+    kicad-cli pcb export step --no-dnp --include-pads -o Assembly.step COB_LM3421.kicad_pcb
 
-## How to read the model files
-Copper_paths.csv uses mW and an equivalent mV obtained from loss divided by the sum of injected currents. It is not a point-to-point probe voltage on a branched net. Peak windows cover 1 mm². RAW, RP, VSN and PROT follow the battery feed from J3 through Q6, R28 and Q7. CTRLonly is a separate J4-only case. D3path is an alternate 10 A bypass charging pulse, not a continuous operating condition. SWon and SWoff use RMS phase currents. OUTac places the AC return in C5 and C6 as an example. Q2ret and R9ret are local returns to the vias. The single-plane approximation omits high-frequency loop inductance, via resistance, connection resistance and current sharing through the other ground layers. The J4-only return check is an alternative case. Avoid adding those alternatives into the operating total.
+The board uses Red Hat Display. KiCad substituted OpenAI Sans Bold here. Proof the actual artwork with the intended font. The two graphics footprints were copied from the board so the project has no dependency on the original Windows path.
 
-Thermal_scenarios.csv gives rises above local ambient in K. The h values in W/(m² K) are illustrative heat transfer coefficients. The backplate flag is 1 for a 20 mm square insulating pad and separate heat sink as described in the report. No mechanical changes have been made. Copper on the face of the board was averaged in 0.5 mm cells with a copper fraction exponent of 1.3. The approximation has no enclosure or 3D air model and omits package junctions, contact resistances and some secondary losses. It is useful for ranking hot spots. No numerical model can establish the actual junction temperatures without power, airflow and temperature measurements.
+## Engineering status
+
+Read Stack_review.pdf before energizing. No electrical, artwork, protection, placement or routing recommendation was applied to the driver. The fresh electrical and board checks are in checks. Exploratory_020mm.txt applies a separate, stricter screen to a scratch copy with saved fills. The matching rule is included as text only. This screen is outside the project rules.
+
+Use Population_and_models.csv for the current schematic values and its separate prior-BOM column for reconciliation. Q1 and Q2 are SiR5110DP in the upload. The earlier SiR606DP analysis is historical. J4 and D3 still need purchasing field confirmation. This package omits stale release files. The source archive remains unchanged.
+
+Use fused power on J3, pin 1 positive. J4 carries protected pack voltage. J2 is the COB output with switched cathode. Both use the same Micro-Fit pattern. Mechanically prevent interchange. Never hot-plug J2. With power removed confirm TP1 has discharged before handling. R1 is DNP and PWM low does not isolate the output capacitors.

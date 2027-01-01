@@ -1,0 +1,101 @@
+** Drc report for COB_LM3421.kicad_pcb **
+** Created on 2026-12-31T13:04:58 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 8 DRC violations **
+[lib_footprint_mismatch]: Footprint 'LFCSP-16-1EP_3x3mm_P0.5mm_EP1.5x1.5mm' does not match copy in library 'Package_CSP'
+    Local override; warning
+    @(148.5000 mm, 64.9625 mm): Footprint U3
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(113.9000 mm, 124.2000 mm): PCB text 'harness
+' on F.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(161.7500 mm, 118.2500 mm): PCB text 'harness
+' on F.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(117.8000 mm, 113.4500 mm): PCB text 'harness
+' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.3125 mm, 86.9222 mm): Polygon of G*** on F.Silkscreen
+    @(172.8985 mm, 96.7537 mm): Polygon of G*** on F.Mask
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.3125 mm, 86.9222 mm): Polygon of G*** on F.Silkscreen
+    @(176.1514 mm, 96.7802 mm): Polygon of G*** on F.Mask
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.3125 mm, 86.9222 mm): Polygon of G*** on F.Silkscreen
+    @(172.2823 mm, 90.5099 mm): Polygon of G*** on F.Mask
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(175.3125 mm, 86.9222 mm): Polygon of G*** on F.Silkscreen
+    @(176.7181 mm, 90.4823 mm): Polygon of G*** on F.Mask
+
+** Found 0 unconnected pads **
+
+** Found 15 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(170.3162 mm, 117.3982 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(122.5162 mm, 123.3982 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(117.0982 mm, 104.9036 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(111.6000 mm, 123.4000 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(117.1000 mm, 115.8198 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(131.9000 mm, 127.7500 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(145.8000 mm, 131.8500 mm): Footprint REF**
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(159.4000 mm, 117.4000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(170.3162 mm, 117.3982 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(122.5162 mm, 123.3982 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(117.0982 mm, 104.9036 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(111.6000 mm, 123.4000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(117.1000 mm, 115.8198 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(131.9000 mm, 127.7500 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(145.8000 mm, 131.8500 mm): Footprint REF**
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

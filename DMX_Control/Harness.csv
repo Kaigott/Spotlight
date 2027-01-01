@@ -1,0 +1,63 @@
+﻿Controller,MPN,Pin,Signal,Net,Other end,Peer pin,Peer net,Notes
+J1,0430450212,1,PACK+,PACK,Driver J4,1,VCC_PROT,Driver J4 / protected pack only. Separate cable fuse at source.
+J1,0430450212,2,RTN,GND,Driver J4,2,GND,Driver J4 / protected pack only. Separate cable fuse at source.
+J2,NC5MAH1,1,COM,GND_ISO,Controller J9,1,GND_ISO,Male input. Last node only termination.
+J2,NC5MAH1,2,DATA−,DMX_N,Controller J9,2,DMX_N,Male input. Last node only termination.
+J2,NC5MAH1,3,DATA+,DMX_P,Controller J9,3,DMX_P,Male input. Last node only termination.
+J2,NC5MAH1,4,AUX−,AUX_N,Controller J9,4,AUX_N,Male input. Last node only termination.
+J2,NC5MAH1,5,AUX+,AUX_P,Controller J9,5,AUX_P,Male input. Last node only termination.
+J2,NC5MAH1,G,SHELL,CHASSIS,Controller J9,G,CHASSIS,Male input. Last node only termination.
+J3,B6B-XH-A(LF)(SN),1,PWM,PWM,Driver J1,1,PWM_IN,Driver J1 / pin 5 carries TH1 return to logic GND.
+J3,B6B-XH-A(LF)(SN),2,GND,GND,Driver J1,2,GND,Driver ground and LED branch cathode. Never use pin 5 for LED.
+J3,B6B-XH-A(LF)(SN),3,ADIM,ADIM,Driver J1,3,ADIM,Driver J1 / pin 5 carries TH1 return to logic GND.
+J3,B6B-XH-A(LF)(SN),4,NTC,NTC_PWR,Driver J1,4,NTC,Driver J1 / pin 5 carries TH1 return to logic GND.
+J3,B6B-XH-A(LF)(SN),5,RETURN,GND,Driver J1,5,NTC_RET,Driver J1 / pin 5 carries TH1 return to logic GND.
+J3,B6B-XH-A(LF)(SN),6,ANODE,LED_EXT,External status LED,A,LED_EXT,Branch LED cathode to pin 2. R56 on controller. Leave J13 open when using J3.6.
+J4,USB4105-GF-A-120,A1,GND,GND,,,,USB device and UART service
+J4,USB4105-GF-A-120,A4,VBUS,VBUS,,,,USB device and UART service
+J4,USB4105-GF-A-120,A5,CC1,CC1,,,,USB device and UART service
+J4,USB4105-GF-A-120,A6,D+,D+,,,,USB device and UART service
+J4,USB4105-GF-A-120,A7,D-,D-,,,,USB device and UART service
+J4,USB4105-GF-A-120,A8,SBU1,NC,,,,USB device and UART service
+J4,USB4105-GF-A-120,A9,VBUS,VBUS,,,,USB device and UART service
+J4,USB4105-GF-A-120,A12,GND,GND,,,,USB device and UART service
+J4,USB4105-GF-A-120,B1,GND,GND,,,,USB device and UART service
+J4,USB4105-GF-A-120,B4,VBUS,VBUS,,,,USB device and UART service
+J4,USB4105-GF-A-120,B5,CC2,CC2,,,,USB device and UART service
+J4,USB4105-GF-A-120,B6,D+,D+,,,,USB device and UART service
+J4,USB4105-GF-A-120,B7,D-,D-,,,,USB device and UART service
+J4,USB4105-GF-A-120,B8,SBU2,NC,,,,USB device and UART service
+J4,USB4105-GF-A-120,B9,VBUS,VBUS,,,,USB device and UART service
+J4,USB4105-GF-A-120,B12,GND,GND,,,,USB device and UART service
+J4,USB4105-GF-A-120,SH,SHIELD,GND,,,,USB device and UART service
+J5,0470531000,1,GND,GND,,,,"Fan A, four wire, open-collector tach"
+J5,0470531000,2,12V,FAN12_A,,,,"Fan A, four wire, open-collector tach"
+J5,0470531000,3,TACH,TA_IN,,,,"Fan A, four wire, open-collector tach"
+J5,0470531000,4,PWM,PWM_A,,,,"Fan A, four wire, open-collector tach"
+J6,B2B-PH-K-S(LF)(SN),1,B+C,A_P,,,,Remote NPN A. Base and collector tied on pin 1.
+J6,B2B-PH-K-S(LF)(SN),2,E,A_N,,,,Remote NPN A. Base and collector tied on pin 1.
+J7,0470531000,1,GND,GND,,,,"Fan B, four wire, open-collector tach"
+J7,0470531000,2,12V,FAN12_B,,,,"Fan B, four wire, open-collector tach"
+J7,0470531000,3,TACH,TB_IN,,,,"Fan B, four wire, open-collector tach"
+J7,0470531000,4,PWM,PWM_B,,,,"Fan B, four wire, open-collector tach"
+J8,B2B-PH-K-S(LF)(SN),1,B+C,B_P,,,,Remote NPN B. Base and collector tied on pin 1.
+J8,B2B-PH-K-S(LF)(SN),2,E,B_N,,,,Remote NPN B. Base and collector tied on pin 1.
+J9,NC5FAH1,1,COM,GND_ISO,Controller J2,1,GND_ISO,"Female thru / passive, no RDM"
+J9,NC5FAH1,2,DATA−,DMX_N,Controller J2,2,DMX_N,"Female thru / passive, no RDM"
+J9,NC5FAH1,3,DATA+,DMX_P,Controller J2,3,DMX_P,"Female thru / passive, no RDM"
+J9,NC5FAH1,4,AUX−,AUX_N,Controller J2,4,AUX_N,"Female thru / passive, no RDM"
+J9,NC5FAH1,5,AUX+,AUX_P,Controller J2,5,AUX_P,"Female thru / passive, no RDM"
+J9,NC5FAH1,G,SHELL,CHASSIS,Controller J2,G,CHASSIS,"Female thru / passive, no RDM"
+J10,B2B-XH-A(LF)(SN),1,NTC,NTC_EXT,,,,COB thermistor 10k B3960
+J10,B2B-XH-A(LF)(SN),2,RTN,GND,,,,COB thermistor 10k B3960
+J11,B2B-XH-A(LF)(SN),1,NTC,NTC_AUX,,,,Optional thermistor 10k B3960
+J11,B2B-XH-A(LF)(SN),2,RTN,GND,,,,Optional thermistor 10k B3960
+J12,B2P-VH(LF)(SN),1,12V,AUX12,,,,Switched 12 V out only. JST VHR-2N.
+J12,B2P-VH(LF)(SN),2,RTN,GND,,,,Switched 12 V out only. JST VHR-2N.
+J13,B2B-ZR(LF)(SN),1,ANODE,LED_EXT,,,,Alternate for J3.6 and J3.2. Connect only one external LED.
+J13,B2B-ZR(LF)(SN),2,K,GND,,,,Alternate for J3.6 and J3.2. Connect only one external LED.
+J14,BM05B-SRSS-TB(LF)(SN),1,VTREF,3V3,Probe via custom SH cable,,VTREF,Sense only. Do not feed power from probe.
+J14,BM05B-SRSS-TB(LF)(SN),2,SWDIO,SWDIO,Probe via custom SH cable,,SWDIO,SWD service only. Release BOOT.
+J14,BM05B-SRSS-TB(LF)(SN),3,GND,GND,Probe via custom SH cable,,GND,SWD service only. Release BOOT.
+J14,BM05B-SRSS-TB(LF)(SN),4,SWCLK,SWCLK,Probe via custom SH cable,,SWCLK,SWD service only. Release BOOT.
+J14,BM05B-SRSS-TB(LF)(SN),5,NRST,NRST,Probe via custom SH cable,,NRST,SWD service only. Release BOOT.
